@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idec229436-4261-4be6-9078-48a3c359f7b2" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id048b4213-a984-4535-91c4-90ed623bd1a5">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20170123305</AccessionNumber>
+    <DocumentId>AA010395</DocumentId>
+    <UniqueDocumentId>194657</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om regulering af erstatnings- og godtgørelsesbeløb i henhold til lov om erstatningsansvar</DocumentTitle>
+    <Year>2017</Year>
+    <DiesSigni>2017-11-22</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2017-11-28</StartDate>
+    <EndDate REFid="submit_1">2025-09-05</EndDate>
+    <Status>Valid</Status>
+    <Number>1233</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2017-11-28</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20250108029</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2025-08-30</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om erstatningsansvar</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Søren Pape Poulsen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Helene Bendtsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2017-702-0013</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="idc8e79713-2076-4e2f-9fac-05c17b7666cf">
+    <Titel id="id9bac02b3-9ec5-46df-91df-931be367203d">
+      <Linea>
+        <Char>Bekendtgørelse om regulering af erstatnings- og godtgørelsesbeløb i henhold til lov om erstatningsansvar</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id447a9d28-6c29-43ec-b6e1-846bc2aa4dfe">
+    <Indledning id="idbc9475f6-1c79-44b7-af87-756764a8b21d">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 15, stk. 1 og 2, i lov om erstatningsansvar, jf. lovbekendtgørelse nr. 266 af 21. marts 2014, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id0d39c499-d5d6-478e-ab64-0aeb8eacfb08" localId="1">
+      <Kapitel id="id7a5a30b8-707c-4de0-a516-820a11effc23" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id717252b8-22c2-485c-a8d3-8f5dacc03c2e" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id7341f419-45d4-4e48-8733-4634c4a5582d">
+              <Exitus>
+                <Linea>
+                  <Char>Efter § 15, stk. 1, i lov om erstatningsansvar reguleres de i lovens § 3, § 4, stk. 1, § 6, stk. 2, § 8, § 13, stk. 1, 2. pkt., og § 14 a nævnte beløb med 2,0 pct. tillagt tilpasningsprocenten for det pågældende finansår, jf. lov om en satsreguleringsprocent.</Char>
+                </Linea>
+                <Linea>
+                  <Char>De herefter fremkomne beløb afrundes til nærmeste med 500 delelige kronebeløb, for det i § 3, 1. pkt., nævnte beløb dog til nærmeste med 5 delelige kronebeløb.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Reguleringen sker på grundlag af de på reguleringstidspunktet gældende beløb før afrunding.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idc7e30931-965a-48c3-abe3-c42c512488e6">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2018 udgør 0,2, jf. § 2 i bekendtgørelse nr. 1015 af 25. august 2017 om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2018.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id27e01160-2466-4cff-925c-0ae93a6fe8ad" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="idbd137f06-c34c-4ae9-85c4-d9651d76b22b">
+              <Exitus>
+                <Linea>
+                  <Char>For erstatninger og godtgørelser, der efter erstatningsansvarslovens § 16, stk. 1, kan kræves betalt helt eller delvis i perioden 1. januar 2018 – 31. december 2018, gælder følgende:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="idcf23e017-6670-489c-9444-11e30634da1e">
+                <Index>
+                  <Indentatio id="iddd4737d0-a437-4b95-9b77-366929593fe4" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 3, 1. pkt., nævnte beløb udgør 200 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id937bf8a4-d1e8-4a86-ad4f-c6494557060a" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 3, 3. pkt., nævnte beløb udgør 76.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id469b17a4-d782-49ad-8b73-eabbac229e1c" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 4, stk. 1, 2. pkt., nævnte beløb udgør 879.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id87538a14-f929-4e23-aed4-9bb891823867" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 4, stk. 1, 4. pkt., nævnte beløb udgør 1.054.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idec2eeced-c24a-4e7f-8f47-707b96c8f9bd" formaInd="Nummer">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 6, stk. 2, nævnte beløb udgør 9.227.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idc59a0fe9-daed-48a2-acb8-621806d4a01d" formaInd="Nummer">
+                    <Explicatus>6)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 8 nævnte beløb udgør 423.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id2af938ed-8557-4fe6-9388-03a26662599b" formaInd="Nummer">
+                    <Explicatus>7)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 13, stk. 1, 2. pkt., nævnte beløb udgør 987.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id7cf7bb5a-60c7-4aaa-92a5-2bd853515f96" formaInd="Nummer">
+                    <Explicatus>8)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 14 a nævnte beløb udgør 165.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idf093ffb7-e4c2-44a9-83c4-9acc8a5c70e9" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id4521f6eb-224e-42b7-bf95-8fe719b7da14">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2018.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="idfbcbd90a-4aaf-4b05-8c31-9be4bb5f00ef">
+    <UnderskriftStedDato id="id0b8fadff-389d-4a2a-9059-bce75817ce1a" />
+    <Underskriver id="idfc144135-b8f2-48c8-b3b9-e1ab82ab173b" />
+  </UnderskriftGruppe>
+</Dokument>

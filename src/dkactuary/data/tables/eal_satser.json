@@ -1,0 +1,436 @@
+{
+ "titel": "Erstatnings- og godtgørelsesbeløb efter erstatningsansvarsloven (EAL § 15)",
+ "note": "Beløbene gælder for erstatning og godtgørelse, der efter EAL § 16, stk. 1, kan kræves betalt i det pågældende kalenderår (EAL § 15, stk. 3). Reguleringsprocent = 2,0 + tilpasningsprocenten.",
+ "bestemmelser": {
+  "svie_smerte_pr_dag": "§ 3, 1. pkt.",
+  "svie_smerte_max": "§ 3, 3. pkt.",
+  "men_100_pct": "§ 4, stk. 1, 2. pkt.",
+  "men_max": "§ 4, stk. 1, 4. pkt.",
+  "erhvervsevnetab_max": "§ 6, stk. 2",
+  "normalaarsloen_under_15": "§ 8",
+  "forsoergertab_min": "§ 13, stk. 1, 2. pkt.",
+  "overgangsbeloeb": "§ 14 a"
+ },
+ "aar": [
+  {
+   "aar": 2008,
+   "gyldig_fra": "2008-01-01",
+   "tilpasningsprocent": "1.2",
+   "reguleringsprocent": "3.2",
+   "beloeb": {
+    "svie_smerte_pr_dag": 160,
+    "svie_smerte_max": 61000,
+    "men_100_pct": 699000,
+    "men_max": 838000,
+    "erhvervsevnetab_max": 7339000,
+    "normalaarsloen_under_15": 336500,
+    "forsoergertab_min": 785000,
+    "overgangsbeloeb": 131500
+   },
+   "kilde": {
+    "navn": "BEK nr 1420 af 11/12/2007",
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1420",
+    "sha256": "bd1f2fef930cd18f3f400de9a67d9131886576e634a690004e470cafa110eab8"
+   }
+  },
+  {
+   "aar": 2009,
+   "gyldig_fra": "2009-01-01",
+   "tilpasningsprocent": "1.4",
+   "reguleringsprocent": "3.4",
+   "beloeb": {
+    "svie_smerte_pr_dag": 165,
+    "svie_smerte_max": 63000,
+    "men_100_pct": 723000,
+    "men_max": 866500,
+    "erhvervsevnetab_max": 7588500,
+    "normalaarsloen_under_15": 348000,
+    "forsoergertab_min": 812000,
+    "overgangsbeloeb": 136000
+   },
+   "kilde": {
+    "navn": "BEK nr 1110 af 20/11/2008",
+    "url": "https://www.retsinformation.dk/eli/lta/2008/1110",
+    "sha256": "1789a7b6f52787aba9e07da98e4d140d621e15f38369b7eb15767bbde2106f8d"
+   }
+  },
+  {
+   "aar": 2010,
+   "gyldig_fra": "2010-01-01",
+   "tilpasningsprocent": "2.0",
+   "reguleringsprocent": "4.0",
+   "beloeb": {
+    "svie_smerte_pr_dag": 170,
+    "svie_smerte_max": 65500,
+    "men_100_pct": 752000,
+    "men_max": 901500,
+    "erhvervsevnetab_max": 7892000,
+    "normalaarsloen_under_15": 362000,
+    "forsoergertab_min": 844500,
+    "overgangsbeloeb": 141500
+   },
+   "kilde": {
+    "navn": "BEK nr 1127 af 25/11/2009",
+    "url": "https://www.retsinformation.dk/eli/lta/2009/1127",
+    "sha256": "f09b587e2e064fe3f7d4f4311cf058cb91d22c2916a2e44c3a92881bc4d3689c"
+   }
+  },
+  {
+   "aar": 2011,
+   "gyldig_fra": "2011-01-01",
+   "tilpasningsprocent": "-0.1",
+   "reguleringsprocent": "1.9",
+   "beloeb": {
+    "svie_smerte_pr_dag": 175,
+    "svie_smerte_max": 67000,
+    "men_100_pct": 766000,
+    "men_max": 918500,
+    "erhvervsevnetab_max": 8042000,
+    "normalaarsloen_under_15": 368500,
+    "forsoergertab_min": 860500,
+    "overgangsbeloeb": 144500
+   },
+   "kilde": {
+    "navn": "BEK nr 1298 af 18/11/2010",
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1298",
+    "sha256": "56c5b9128aef4ea6b9a6aa4f3c56f58b0511ef9b51cb5264d7f81d61c5fa4487"
+   }
+  },
+  {
+   "aar": 2012,
+   "gyldig_fra": "2012-01-01",
+   "tilpasningsprocent": "1.2",
+   "reguleringsprocent": "3.2",
+   "beloeb": {
+    "svie_smerte_pr_dag": 180,
+    "svie_smerte_max": 69000,
+    "men_100_pct": 790500,
+    "men_max": 948000,
+    "erhvervsevnetab_max": 8299000,
+    "normalaarsloen_under_15": 380500,
+    "forsoergertab_min": 888000,
+    "overgangsbeloeb": 149000
+   },
+   "kilde": {
+    "navn": "BEK nr 1119 af 29/11/2011",
+    "url": "https://www.retsinformation.dk/eli/lta/2011/1119",
+    "sha256": "5fbeb75db76a77642e8e6e3efd3dfe62f41eae6a9648e2f0da2369ab610dc92d"
+   }
+  },
+  {
+   "aar": 2013,
+   "gyldig_fra": "2013-01-01",
+   "tilpasningsprocent": "-0.4",
+   "reguleringsprocent": "1.6",
+   "beloeb": {
+    "svie_smerte_pr_dag": 180,
+    "svie_smerte_max": 70000,
+    "men_100_pct": 803500,
+    "men_max": 963000,
+    "erhvervsevnetab_max": 8432000,
+    "normalaarsloen_under_15": 386500,
+    "forsoergertab_min": 902000,
+    "overgangsbeloeb": 151500
+   },
+   "kilde": {
+    "navn": "BEK nr 1059 af 13/11/2012",
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1059",
+    "sha256": "24a0b85b56b29ad73c3edb50a7c9370d92f774a54045ffa6e3cea3f0964768b6"
+   }
+  },
+  {
+   "aar": 2014,
+   "gyldig_fra": "2014-01-01",
+   "tilpasningsprocent": "-0.2",
+   "reguleringsprocent": "1.8",
+   "beloeb": {
+    "svie_smerte_pr_dag": 185,
+    "svie_smerte_max": 71500,
+    "men_100_pct": 817500,
+    "men_max": 980500,
+    "erhvervsevnetab_max": 8584000,
+    "normalaarsloen_under_15": 393500,
+    "forsoergertab_min": 918500,
+    "overgangsbeloeb": 154000
+   },
+   "kilde": {
+    "navn": "BEK nr 1167 af 03/10/2013",
+    "url": "https://www.retsinformation.dk/eli/lta/2013/1167",
+    "sha256": "1c8d09aa5369efff498f1b0f2f20bd7793e61b41acd0a6346861c79528081996"
+   }
+  },
+  {
+   "aar": 2015,
+   "gyldig_fra": "2015-01-01",
+   "tilpasningsprocent": "-0.5",
+   "reguleringsprocent": "1.5",
+   "beloeb": {
+    "svie_smerte_pr_dag": 190,
+    "svie_smerte_max": 72500,
+    "men_100_pct": 830000,
+    "men_max": 995000,
+    "erhvervsevnetab_max": 8712500,
+    "normalaarsloen_under_15": 399500,
+    "forsoergertab_min": 932000,
+    "overgangsbeloeb": 156500
+   },
+   "kilde": {
+    "navn": "BEK nr 1185 af 06/11/2014",
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1185",
+    "sha256": "52edabf582633fcaef0a500e32c5d90ddb581cad48f2cddcbd04c72e7e0df15f"
+   }
+  },
+  {
+   "aar": 2016,
+   "gyldig_fra": "2016-01-01",
+   "tilpasningsprocent": "-0.6",
+   "reguleringsprocent": "1.4",
+   "beloeb": {
+    "svie_smerte_pr_dag": 190,
+    "svie_smerte_max": 73500,
+    "men_100_pct": 841500,
+    "men_max": 1009000,
+    "erhvervsevnetab_max": 8834500,
+    "normalaarsloen_under_15": 405000,
+    "forsoergertab_min": 945000,
+    "overgangsbeloeb": 158500
+   },
+   "kilde": {
+    "navn": "BEK nr 1393 af 01/12/2015",
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1393",
+    "sha256": "97d563fddfcd28b234c14f1ca67c86c3be75ec9bae72d92aecfa8ed7d174df14"
+   }
+  },
+  {
+   "aar": 2017,
+   "gyldig_fra": "2017-01-01",
+   "tilpasningsprocent": "0.2",
+   "reguleringsprocent": "2.2",
+   "beloeb": {
+    "svie_smerte_pr_dag": 195,
+    "svie_smerte_max": 75000,
+    "men_100_pct": 860000,
+    "men_max": 1031000,
+    "erhvervsevnetab_max": 9029000,
+    "normalaarsloen_under_15": 414000,
+    "forsoergertab_min": 966000,
+    "overgangsbeloeb": 162000
+   },
+   "kilde": {
+    "navn": "BEK nr 1416 af 25/11/2016",
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1416",
+    "sha256": "7700ab34c8bad7745449ab1866b1a0a65a1b18bb3f1bc0131f44d10132e8af09"
+   }
+  },
+  {
+   "aar": 2018,
+   "gyldig_fra": "2018-01-01",
+   "tilpasningsprocent": "0.2",
+   "reguleringsprocent": "2.2",
+   "beloeb": {
+    "svie_smerte_pr_dag": 200,
+    "svie_smerte_max": 76500,
+    "men_100_pct": 879000,
+    "men_max": 1054000,
+    "erhvervsevnetab_max": 9227500,
+    "normalaarsloen_under_15": 423000,
+    "forsoergertab_min": 987000,
+    "overgangsbeloeb": 165500
+   },
+   "kilde": {
+    "navn": "BEK nr 1233 af 22/11/2017",
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1233",
+    "sha256": "a96b903009a150e04d3d22c54bf8fa6239db6503a3a2bebb121e643e059eb113"
+   }
+  },
+  {
+   "aar": 2019,
+   "gyldig_fra": "2019-01-01",
+   "tilpasningsprocent": "0.2",
+   "reguleringsprocent": "2.2",
+   "beloeb": {
+    "svie_smerte_pr_dag": 205,
+    "svie_smerte_max": 78500,
+    "men_100_pct": 898500,
+    "men_max": 1077000,
+    "erhvervsevnetab_max": 9430500,
+    "normalaarsloen_under_15": 432500,
+    "forsoergertab_min": 1009000,
+    "overgangsbeloeb": 169000
+   },
+   "kilde": {
+    "navn": "BEK nr 1379 af 28/11/2018",
+    "url": "https://www.retsinformation.dk/eli/lta/2018/1379",
+    "sha256": "5e43cf1e8333583c67c661693aea4e50bacbbf43a987ae27fd6de749c0fc78b1"
+   }
+  },
+  {
+   "aar": 2020,
+   "gyldig_fra": "2020-01-01",
+   "tilpasningsprocent": "0.2",
+   "reguleringsprocent": "2.2",
+   "beloeb": {
+    "svie_smerte_pr_dag": 210,
+    "svie_smerte_max": 80000,
+    "men_100_pct": 918000,
+    "men_max": 1100500,
+    "erhvervsevnetab_max": 9638000,
+    "normalaarsloen_under_15": 442000,
+    "forsoergertab_min": 1031000,
+    "overgangsbeloeb": 173000
+   },
+   "kilde": {
+    "navn": "BEK nr 1130 af 15/11/2019",
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1130",
+    "sha256": "7ac390077354ab782d7d810d2b1c6cfa21e9ec988aa1a95218cbf5d03314793c"
+   }
+  },
+  {
+   "aar": 2021,
+   "gyldig_fra": "2021-01-01",
+   "tilpasningsprocent": "0.3",
+   "reguleringsprocent": "2.3",
+   "beloeb": {
+    "svie_smerte_pr_dag": 215,
+    "svie_smerte_max": 82000,
+    "men_100_pct": 939500,
+    "men_max": 1126000,
+    "erhvervsevnetab_max": 9859500,
+    "normalaarsloen_under_15": 452000,
+    "forsoergertab_min": 1055000,
+    "overgangsbeloeb": 177000
+   },
+   "kilde": {
+    "navn": "BEK nr 1839 af 07/12/2020",
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1839",
+    "sha256": "fec9a556b28f8d763034d2e1c7e62cb29d1cc7cd61879a26f30501bdab54c4be"
+   }
+  },
+  {
+   "aar": 2022,
+   "gyldig_fra": "2022-01-01",
+   "tilpasningsprocent": "-0.8",
+   "reguleringsprocent": "1.2",
+   "beloeb": {
+    "svie_smerte_pr_dag": 215,
+    "svie_smerte_max": 83000,
+    "men_100_pct": 950500,
+    "men_max": 1139500,
+    "erhvervsevnetab_max": 9978000,
+    "normalaarsloen_under_15": 457500,
+    "forsoergertab_min": 1067500,
+    "overgangsbeloeb": 179000
+   },
+   "kilde": {
+    "navn": "BEK nr 2173 af 25/11/2021",
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2173",
+    "sha256": "67cf64fd439bf4830abe7c816fa9ac9527b3a5d79ca8310f3e4d4ea14f5f1128"
+   }
+  },
+  {
+   "aar": 2023,
+   "gyldig_fra": "2023-01-01",
+   "tilpasningsprocent": "1.0",
+   "reguleringsprocent": "3.0",
+   "beloeb": {
+    "svie_smerte_pr_dag": 220,
+    "svie_smerte_max": 85500,
+    "men_100_pct": 979000,
+    "men_max": 1173500,
+    "erhvervsevnetab_max": 10277500,
+    "normalaarsloen_under_15": 471000,
+    "forsoergertab_min": 1099500,
+    "overgangsbeloeb": 184500
+   },
+   "kilde": {
+    "navn": "BEK nr 1488 af 30/11/2022",
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1488",
+    "sha256": "96aac740f5f64050128d18d51eaf8aec1b549e7d3cdb8344dedb2d4e8e6e95bb"
+   }
+  },
+  {
+   "aar": 2024,
+   "gyldig_fra": "2024-01-01",
+   "tilpasningsprocent": "1.5",
+   "reguleringsprocent": "3.5",
+   "beloeb": {
+    "svie_smerte_pr_dag": 230,
+    "svie_smerte_max": 88500,
+    "men_100_pct": 1013500,
+    "men_max": 1215000,
+    "erhvervsevnetab_max": 10637000,
+    "normalaarsloen_under_15": 487500,
+    "forsoergertab_min": 1138000,
+    "overgangsbeloeb": 191000
+   },
+   "kilde": {
+    "navn": "BEK nr 1390 af 29/11/2023",
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1390",
+    "sha256": "be0fa654c7d33a3321571acb9040aedc7e0b1a7cc4dbee8f70588e8163eef311"
+   }
+  },
+  {
+   "aar": 2025,
+   "gyldig_fra": "2025-01-01",
+   "tilpasningsprocent": "1.9",
+   "reguleringsprocent": "3.9",
+   "beloeb": {
+    "svie_smerte_pr_dag": 240,
+    "svie_smerte_max": 92000,
+    "men_100_pct": 1053000,
+    "men_max": 1262000,
+    "erhvervsevnetab_max": 11052000,
+    "normalaarsloen_under_15": 506500,
+    "forsoergertab_min": 1182500,
+    "overgangsbeloeb": 198500
+   },
+   "kilde": {
+    "navn": "BEK nr 1347 af 02/12/2024",
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1347",
+    "sha256": "e813f12c9f558a2988d190df12d6daf8903397862dc3a3eb80c3ae87b1c7375d"
+   }
+  },
+  {
+   "aar": 2026,
+   "gyldig_fra": "2026-01-01",
+   "tilpasningsprocent": "2.8",
+   "reguleringsprocent": "4.8",
+   "beloeb": {
+    "svie_smerte_pr_dag": 250,
+    "svie_smerte_max": 96000,
+    "men_100_pct": 1103500,
+    "men_max": 1322500,
+    "erhvervsevnetab_max": 11582500,
+    "normalaarsloen_under_15": 531000,
+    "forsoergertab_min": 1239000,
+    "overgangsbeloeb": 208000
+   },
+   "kilde": {
+    "navn": "BEK nr 1428 af 30/11/2025",
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1428",
+    "sha256": "e350411da6541eb05ceb322c051232d0288e680011bfe15db4cc630efa939b9e"
+   }
+  },
+  {
+   "aar": 2027,
+   "gyldig_fra": "2027-01-01",
+   "tilpasningsprocent": "0.9",
+   "reguleringsprocent": "2.9",
+   "beloeb": {
+    "svie_smerte_pr_dag": 255,
+    "svie_smerte_max": 99000,
+    "men_100_pct": 1135500,
+    "men_max": 1361000,
+    "erhvervsevnetab_max": 11918500,
+    "normalaarsloen_under_15": 546500,
+    "forsoergertab_min": 1275000,
+    "overgangsbeloeb": 214000
+   },
+   "kilde": {
+    "navn": "BEK nr 1140 af 02/12/2026",
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1140",
+    "sha256": "31aa8feb4dfa45d4a7cf906831878f1b28bf025abf72cb16550947f860da0028"
+   }
+  }
+ ]
+}

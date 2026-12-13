@@ -1,0 +1,1320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idde753ceb-883c-419e-99cf-f69b03fe58b3" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/LBKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id2b985053-3342-44e3-abef-4b24f9a66e27">
+    <DocumentType>LBK H#LOKDOK03</DocumentType>
+    <Rank>A</Rank>
+    <AccessionNumber>A20250140029</AccessionNumber>
+    <DocumentId>AA014973</DocumentId>
+    <UniqueDocumentId>251971</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse af lov om erstatning fra staten til ofre for forbrydelser</DocumentTitle>
+    <Year>2025</Year>
+    <DiesSigni>2025-11-26</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2025-11-28</StartDate>
+    <EndDate REFid="submit_1">2026-12-04</EndDate>
+    <Status>Valid</Status>
+    <Number>1400</Number>
+    <PopularTitle>Offererstatningsloven</PopularTitle>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-11-28</DiesEdicti>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Peter Hummelgaard</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Morten Schaumburg-Müller</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2025-12326</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="idf2e473f5-236f-4581-a7f5-c38a5fd0f7ab">
+    <Titel id="idf89af17f-ab03-4e5c-9460-cecadd23aaed">
+      <Linea>
+        <Char>Bekendtgørelse af lov om erstatning fra staten til ofre for forbrydelser</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id18ec6931-1d0c-4b37-8a08-5b60bab24b8f">
+    <Indledning id="idff215291-2bb8-48db-b12f-e3fcb12d67c3">
+      <Exitus>
+        <Linea>
+          <Char>Herved bekendtgøres lov om erstatning fra staten til ofre for forbrydelser, jf. lovbekendtgørelse nr. 1209 af 18. november 2014, med de ændringer, der følger af § 14 i lov nr. 285 af 29. marts 2017, § 4 i lov nr. 140 af 28. februar 2018, lov nr. 486 af 30. april 2019, § 2 i lov nr. 895 af 21. juni 2022, § 35 i lov nr. 753 af 13. juni 2023, § 8 i lov nr. 1541 af 12. december 2023, lov nr. 1551 af 12. december 2023, § 5 i lov nr. 665 af 11. juni 2024 og § 3 i lov nr. 726 af 20. juni 2025.</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Bog id="id80c8f127-36cd-4027-8819-0f5e58317569">
+      <Afsnit id="id200dc18e-e04b-4095-a88e-a8c0474a5c8c" localId="1">
+        <Kapitel id="id897e6d9a-9ad3-4390-b472-a8b263206928" localId="1">
+          <Explicatus>Kapitel 1</Explicatus>
+          <Rubrica id="id61f18fa0-a387-4936-811b-fb1143c026a7">
+            <Linea>
+              <Char>Personskade</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id6861b4a8-ac73-4bcd-a6ac-a9c1139d7826" localId="1">
+              <Explicatus>§ 1.</Explicatus>
+              <Stk id="id99560eed-42ae-4a0f-879c-d1ff741d8a6f">
+                <Exitus>
+                  <Linea>
+                    <Char>Staten yder erstatning og godtgørelse for personskade, der forvoldes ved overtrædelse af borgerlig straffelov eller lov om tilhold, opholdsforbud og bortvisning, hvis overtrædelsen er begået i den danske stat.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Det samme gælder personskade, der indtræder i forbindelse med hjælp til politiet under anholdelse eller i forbindelse med handlinger, der foretages med henblik på lovlig privat anholdelse eller forhindring af strafbare handlinger.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id38e3fc59-95c0-4c96-843e-1e2ce66ff3bb">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning ydes endvidere for skade på tøj og andre sædvanlige personlige ejendele, herunder mindre kontantbeløb, som skadelidte havde på sig, da personskaden blev forvoldt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id0c76f281-0c7a-47cf-8339-a74896883c90">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning kan i særlige tilfælde ydes for skader, der forvoldes ved handlinger begået uden for den danske stat, hvis skadelidte har bopæl i Danmark, har dansk indfødsret eller på gerningstidspunktet gjorde tjeneste for en udsendt dansk udenrigsrepræsentation.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Erstatning kan endvidere ydes, når sådanne handlinger er begået mod skadelidte med bopæl i Danmark under dennes erhvervsudøvelse uden for den danske stat.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>1. og 2. pkt. gælder ikke for personskade, der forvoldes ved terror eller terrorlignende handlinger begået uden for den danske stat, jf. stk. 4.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ida580cd19-2e62-4711-9888-2a90fbeecd22">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Staten yder erstatning og godtgørelse for personskade, der forvoldes ved terror eller terrorlignende handlinger begået uden for den danske stat, hvis skadelidte er omfattet af personkredsen i stk. 3, jf. dog stk. 5.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idf7e43125-c7a5-4190-9dc6-6ace2c1a3721">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er der rimelig grund til at antage, at skadelidte under opholdet i udlandet har udvist en handlemåde, der er kriminaliseret i straffelovens § 101 a eller §§ 114-114 j, finder stk. 4 ikke anvendelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id68e62245-7fa8-40d8-8371-fde713828168">
+                <Explicatus>Stk. 6.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatningsnævnet indhenter i forbindelse med afgørelse om erstatning og godtgørelse efter stk. 4 en udtalelse fra politiet om, hvorvidt der er rimelig grund til at antage, at skadelidte under opholdet i udlandet har udvist en handlemåde som nævnt i stk. 5.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id7b41198f-89c2-45f6-ac2a-258fbd3bd667" localId="2">
+              <Explicatus>§ 2.</Explicatus>
+              <Stk id="idd7a3651d-4dc1-411a-a587-a17108d33599">
+                <Exitus>
+                  <Linea>
+                    <Char>Afgår skadelidte ved døden, ydes der erstatning m.v. efter erstatningsansvarslovens §§ 12-14 a og § 26 a.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="idf39deeb0-9f7b-4d91-8a36-f1c378b053e3" localId="2">
+          <Explicatus>Kapitel 2</Explicatus>
+          <Rubrica id="id5c45fa39-a2bf-44b0-a696-68f3840b63c6">
+            <Linea>
+              <Char>Tingsskade</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id4f9ed5f4-3e4e-425e-b230-d67a7de8f263" localId="3">
+              <Explicatus>§ 3.</Explicatus>
+              <Stk id="id9b5d7848-8980-42a2-9f61-ce0b4e0e5d01">
+                <Exitus>
+                  <Linea>
+                    <Char>Staten yder erstatning for tingsskade, der ved overtrædelse af borgerlig straffelov forvoldes i den danske stat af personer, der</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="idcb173d02-f4e2-4a14-ba5e-26a78cffeb76">
+                  <Index>
+                    <Indentatio id="id00393ba9-79db-4b18-962c-0050e198d2d4" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>er tvangsanbragt på institution under kriminalforsorgen,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id633c4cf2-ca85-41fc-aaf5-66fe3a581d49" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>er anholdt med henblik på fængsling eller er varetægtsfængslet,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id032b81b1-3a79-43aa-8b55-817b770b7586" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>efter straffelovens § 49, stk. 2, er overført til institution uden for kriminalforsorgen,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id235e1808-9e74-4b4d-99c6-24bd7776461b" formaInd="Nummer">
+                      <Explicatus>4)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>er optaget i døgninstitution for børn og unge efter barnets lov,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id427b5ece-de5f-472c-83da-14d614a7f43d" formaInd="Nummer">
+                      <Explicatus>5)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>på grund af mental retardering er optaget i længerevarende botilbud til personer med betydelig nedsat fysisk eller psykisk funktionsevne, jf. § 92 i lov om social service, eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id255f70df-705c-47f7-8e4b-5802e61e36f9" formaInd="Nummer">
+                      <Explicatus>6)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>er indlagt eller tilbageholdt mod deres vilje på de hospitaler m.v., der er nævnt i § 1 i lov om sindssyge personers hospitalsophold.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="id60ae9ea3-490e-4372-ac37-f67ebccbbdb0">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning ydes for skade, der forvoldes på institutionens område eller under ophold uden for dette med tilladelse eller i forbindelse med udeblivelse eller undvigelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id3f95ce64-c8ab-440b-a69e-fff465a18bde">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren kan fastsætte regler om, at erstatning ydes for skader forvoldt af personer, der frivilligt har ophold på institutioner under kriminalforsorgen, hvis skaden er forvoldt på institutionens område eller i institutionens umiddelbare nærhed.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idc0d90254-930c-410e-ac95-1fff495808ca">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren kan efter forhandling med vedkommende minister fastsætte regler om, at erstatning ydes for skade forvoldt af personer, der er anbragt i familiepleje.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idd26f111e-0d17-4b97-9f67-2d21f9cc77be" localId="4">
+              <Explicatus>§ 4.</Explicatus>
+              <Stk id="id784ab57b-52b3-407d-a479-8aa0702dac8e">
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren kan fastsætte regler, hvorefter staten kan erstatte den i § 3, stk. 1, nævnte skade, der forvoldes af personer, som i Finland, Island, Norge eller Sverige er undveget fra institutioner svarende til dem, der er omtalt i § 3, stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id1a599031-4c1c-427c-9baf-b712294c41e6" localId="5">
+              <Explicatus>§ 5.</Explicatus>
+              <Stk id="idd35ade48-a76c-43ab-8536-50c4ab70b0ed">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning ydes ikke til offentlige myndigheder eller institutioner.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id17895be7-d4d6-433b-8428-44e1d27d3c82" localId="3">
+          <Explicatus>Kapitel 3</Explicatus>
+          <Rubrica id="idea66a35f-c8ba-4a10-bf97-5149c71fb7c3">
+            <Linea>
+              <Char>Fælles bestemmelser m.v.</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id0b4cf2ed-41be-42d6-a9f6-45378432471b" localId="6">
+              <Explicatus>§ 6.</Explicatus>
+              <Stk id="id9e75afc0-f5e5-4ca0-be43-3791952099b0">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning ydes, selv om skadevolderen er</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="id7ef1210c-7512-4dcc-b8c9-c57ef4adc6e1">
+                  <Index>
+                    <Indentatio id="idfa6875b8-6630-4b71-bd84-a68655ba516a" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ukendt eller ikke kan findes,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id5715b948-203b-401f-8d78-c7f2f0901aa1" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>under 15 år eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id2d5052b7-9810-4107-ab15-545349b375af" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>utilregnelig.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="idd94f61fd-dbb2-4f03-b9eb-bd36bccf0adb">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning ydes, selv om tiltalte under straffesagen frifindes, hvis lovens betingelser i øvrigt er opfyldt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id1b7d45aa-7f10-4443-b8ca-63d3cb5034fe" localId="6a">
+              <Explicatus>§ 6 a.</Explicatus>
+              <Stk id="id6c81ea6a-a9de-4c99-88e5-04a35bdac93c">
+                <Exitus>
+                  <Linea>
+                    <Char>Ved afgørelser om erstatning efter denne lov finder dansk rets almindelige regler om skadevolderens erstatningsansvar, herunder om nedsættelse eller bortfald af erstatning på grund af skadelidtes eller afdødes medvirken til skaden eller accept af risikoen for skade, tilsvarende anvendelse, jf. dog stk. 2 og §§ 6 b og 6 c.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id1a548cf5-9055-4903-bfd6-be168c99b8fa">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning kan nedsættes eller bortfalde, hvis skadelidte gennem sin adfærd har udsat sig for en særlig risiko for den pågældende skade.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id8c3bcb11-bf0a-4dd2-afba-4749a6bc8538" localId="6b">
+              <Explicatus>§ 6 b.</Explicatus>
+              <Stk id="idf31d6ae1-e4a2-49ea-a88f-5a11dfa92b22">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatnings- og godtgørelsesbeløb efter § 3, § 4, stk. 1, § 6, stk. 2, § 8, § 13, stk. 1, 2. pkt., og § 14 a i lov om erstatningsansvar, der tilkendes efter denne lov, fastsættes på grundlag af de beløb, der er gældende på afgørelsestidspunktet, jf. dog stk. 4.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idfe93ff6b-c53f-4847-9f9f-1027251652e4">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Årslønnen efter § 7 i lov om erstatningsansvar og erstatningen efter § 14 i lov om erstatningsansvar, der tilkendes efter denne lov, reguleres i perioden mellem skadens indtræden og afgørelsestidspunktet efter reglerne i § 15, stk. 1, i lov om erstatningsansvar, jf. dog stk. 4.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id5d4e1a4a-4d72-43d1-aaeb-9b11699daf12">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatnings- og godtgørelsesbeløb efter § 1, stk. 2, og § 3 i denne lov samt §§ 1, 2 og 12 i lov om erstatningsansvar, der tilkendes efter denne lov, reguleres efter reglerne i § 15, stk. 1, 1. pkt., i lov om erstatningsansvar og fastsættes på grundlag af de regulerede beløb, der er gældende på afgørelsestidspunktet, jf. dog stk. 4.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id256c2fb3-b7b4-4b6b-8977-228f69ea1083">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Stk. 1-3 omfatter ikke krav mod skadevolder på erstatning og godtgørelse, som er afgjort ved dom, jf. § 11 a.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idf9e409e5-db75-4090-9115-d7e75abb61ac" localId="6c">
+              <Explicatus>§ 6 c. </Explicatus>
+              <Stk id="id78deea1a-f591-4c99-8e82-7e9887d02585">
+                <Exitus>
+                  <Linea>
+                    <Char>Udbetales erstatning og godtgørelse senere end 14 dage efter afgørelsestidspunktet, forrentes beløbet fra udløbet af 14-dagesfristen med en årlig rente svarende til renten i rentelovens § 5, jf. dog stk. 2 og 3.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id388bdff4-33d9-4a21-9569-89f5eea1d699">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Krav på tort- og krænkelsesgodtgørelse og godtgørelse til efterladte, der tilkendes af Erstatningsnævnet, forrentes efter reglerne i § 16 i lov om erstatningsansvar.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id53845234-da7e-4b48-ad15-26627539ef31">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Stk. 1 og 2 omfatter ikke krav mod skadevolder på erstatning og godtgørelse, som er afgjort ved dom, jf. § 11 a.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id152c741a-979e-46d2-812d-c45fcfcc9c17" localId="7">
+              <Explicatus>§ 7.</Explicatus>
+              <Stk id="id49d7a19a-39ae-4da5-8d01-6790351d5674">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning ydes ikke, i det omfang skaden godtgøres af skadevolderen eller dækkes af forsikringsydelser eller andre ydelser, der har karakter af virkelig skadeserstatning.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id81643588-71d1-4dc5-bbe7-407b03c3e0ff">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning ydes ikke til dækning af regreskrav mod skadevolderen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="ideb7e9dcd-069d-4e58-b54d-7ea5245147d3" localId="8">
+              <Explicatus>§ 8.</Explicatus>
+              <Stk id="id5261e5cb-1fc9-4daf-8acd-87debd9e86d2">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning efter § 3 kan nedsættes eller bortfalde, hvis skadelidte har undladt at træffe sædvanlige sikkerhedsforanstaltninger, herunder tegning af forsikring.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id16841932-a2ac-43ea-94fd-890c9a8ca998" localId="9">
+              <Explicatus>§ 9.</Explicatus>
+              <Stk id="idebc85fe2-b830-44ec-bd45-b7f303fa584a">
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren kan fastsætte regler om, at krav under et bestemt beløb ikke erstattes.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idead1f85e-0db2-4d81-9265-773a40ea6499">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Der ydes erstatning og godtgørelse for krav indtil 3.500 kr., hvis forholdet er omfattet af § 1 og kravet er fremsat rettidigt, jf. § 13, medmindre det er åbenbart, at lovens øvrige betingelser ikke er opfyldt.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Beløbet reguleres efter reglerne i § 15 i lov om erstatningsansvar.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Erstatning og godtgørelse efter 1. pkt. er betinget af, at skadelidte fremsætter sit samlede krav vedrørende samme lovovertrædelse, i det omfang skadelidte er bekendt med kravets eksistens på tidspunktet for indgivelse af ansøgningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id1877e2e9-68eb-452d-b3aa-23079f18cba0">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren kan efter forhandling med vedkommende minister fastsætte regler om, at der ydes erstatning efter § 3, stk. 1–3, for skader forvoldt i institutionens umiddelbare nærhed, selv om skaden er mindre end det beløb, der fastsættes efter stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id4ef91aaa-c0d5-4285-a2c6-87147bd8b91f" localId="9a">
+              <Explicatus>§ 9 a.</Explicatus>
+              <Stk id="id8539d940-3805-4104-83ff-2a454db8c3f7">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning for tingsskade, jf. §§ 3-4, kan ikke overstige 50.000 kr. Beløbet reguleres efter reglerne i § 15 i lov om erstatningsansvar.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idc68f6529-92f0-475f-8beb-6881be494d2a" localId="10">
+              <Explicatus>§ 10.</Explicatus>
+              <Stk id="id7510a1ec-de4f-4b6b-8a9e-6649bb0310c3">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning er betinget af, at lovovertrædelsen er anmeldt til politiet inden 72 timer, og at skadelidte under en eventuel straffesag mod skadevolderen nedlægger påstand om erstatning.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idef3fcf39-7a75-41fa-9db2-8446d065b201">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Kravet om anmeldelse inden 72 timer gælder dog ikke for sager om overtrædelse af straffelovens §§ 210, 216, 222-224, § 225, jf. §§ 216 og 222-224, § 226 og § 227, stk. 1, og sager om overtrædelse af straffelovens §§ 218-221 og § 225, jf. §§ 218-221, der begås over for en person under 18 år.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idd6910925-c976-4ee7-a038-5c0939b7b337">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bestemmelsen i stk. 1 fraviges i sager, hvor pleje- og omsorgspersonale m.v. har været udsat for en straffelovsovertrædelse på arbejdet, når generelle pædagogiske eller behandlingsmæssige hensyn på den pågældende institution taler imod indgivelse af en politianmeldelse, eller når konkrete pædagogiske eller behandlingsmæssige hensyn taler imod indgivelse af en politianmeldelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idb5d35775-787f-41e4-843a-69ba72cd4833">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bestemmelsen i stk. 1 kan fraviges, hvis forholdene taler for det.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id4e95aa79-31f4-476c-a63f-5f82f820dc3a">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Politiet vejleder skadelidte om retten til at få erstatning efter denne lov.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idf970886e-4428-47b5-8a90-5397206848b8" localId="10a">
+              <Explicatus>§ 10 a.</Explicatus>
+              <Stk id="id9e0f5d9d-7b29-496b-8467-b939c00baad8">
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren kan fastsætte regler om, at ansøgning om erstatning og godtgørelse skal indgives ved anvendelse af den digitale løsning, som Civilstyrelsen stiller til rådighed (digital selvbetjening).</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id65d157eb-fb6e-47e4-b214-046bdcae21f3" localId="11">
+              <Explicatus>§ 11.</Explicatus>
+              <Stk id="id88ba3698-4f04-40a2-949d-dde7f0012684">
+                <Exitus>
+                  <Linea>
+                    <Char>Afgørelse om erstatning træffes af et nævn, der nedsættes af justitsministeren.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id81eccffa-80d6-4645-b066-b93456e0a931">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatningsnævnet består af 1 formand og 1 eller flere næstformænd, der tilsammen udgør formandskabet, og et antal yderligere medlemmer.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Erstatningsnævnets formand og næstformænd skal være landsdommere.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Nævnets øvrige medlemmer udnævnes efter indstilling fra henholdsvis den minister, som Ankestyrelsen hører under, og Advokatrådet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idb2810278-df50-4ea9-8777-d07711f418c2">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren bestemmer antallet af næstformænd og øvrige medlemmer.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id36588a01-565f-4a90-82fa-f8f73975ce21">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatningsnævnets formand, næstformænd og øvrige medlemmer udnævnes for en periode på 4 år.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Genudnævnelse kan finde sted.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id33d945b2-1d18-4910-a565-b07523cad3b4">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Der beskikkes en suppleant for hvert af nævnets medlemmer.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Stk. 2-4 finder tilsvarende anvendelse på beskikkelse af suppleanter.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idf3d87d5e-91c1-4033-8b1c-388643950ae6">
+                <Explicatus>Stk. 6.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren fastsætter nævnets forretningsorden og regler om indgivelse af ansøgning.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="ide2bfc428-5183-4cd6-b46e-9444e6d246fe" localId="11a">
+              <Explicatus>§ 11 a.</Explicatus>
+              <Stk id="ida1431a98-b19d-4667-a70b-cdce5c52f0e3">
+                <Exitus>
+                  <Linea>
+                    <Char>Er skadelidtes krav på erstatning og godtgørelse fra skadevolderen afgjort ved dom, ydes erstatning efter denne lov med det beløb, som er fastsat ved dommen, jf. dog § 6 a, stk. 2, og §§ 7–10.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ida64ad0fb-7873-459e-bd22-25c13cf9287e">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Reglen i stk. 1 gælder ikke, for så vidt skadevolderen under sagen må anses for at have anerkendt kravet eller dets størrelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idf3ec8627-29fd-4717-962a-b09d9ca2ca62">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Taler særlige omstændigheder derfor, kan nævnet uanset reglen i stk. 1 tilkende skadelidte en højere erstatning eller godtgørelse end fastsat ved dommen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idef3b4de3-fd5a-4a2e-9038-55fa27276546" localId="11b">
+              <Explicatus>§ 11 b.</Explicatus>
+              <Stk id="id5c1d3bc2-494d-4460-868e-ae2a1ac58bd5">
+                <Exitus>
+                  <Linea>
+                    <Char>Har skadelidte indgivet ansøgning til nævnet om erstatning efter denne lov, og er skadelidtes krav på erstatning og godtgørelse fra skadevolderen under behandling ved retten eller afgjort ved dom, jf. § 11 a, stk. 1, kan nævnet med justitsministerens tilladelse indtræde som part i sagen eller indbringe dommen for højere ret efter samme regler som den skadelidte.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Nævnets appelfrist er 8 uger og regnes fra den dag, da nævnet er gjort bekendt med dommen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idc32bc644-7c7d-447d-aecd-f794a811dd73" localId="11c">
+              <Explicatus>§ 11 c.</Explicatus>
+              <Stk id="id7aa16cc8-a4ac-43f7-aca8-9b13b655a0a8">
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet træffer ikke afgørelse, før straffesagen mod skadevolderen er afgjort ved endelig dom eller efterforskningen er indstillet.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Afgørelsen udsættes endvidere med henblik på at konstatere, om skaden dækkes fra anden side, jf. § 7, stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id9ebaf624-1923-4ed5-8c5c-da8fb9cdebfa">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Uanset at betingelserne i stk. 1 ikke er opfyldt, kan nævnet træffe afgørelse, hvis forholdene taler for det.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id4ef031f2-9fdf-4df9-abab-6de299cb8695" localId="12">
+              <Explicatus>§ 12.</Explicatus>
+              <Stk id="id10d8eb39-ed69-4c79-ad7a-5b1fa2698d21">
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren kan efter forhandling med vedkommende minister fastsætte regler om, at afgørelse om erstatning efter § 3, stk. 1–3, for skader under et bestemt beløb forvoldt i institutionens umiddelbare nærhed kan træffes af institutionen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id3aac0637-6b11-4de5-8d89-e20be29b57e1">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>§ 13 og § 14, stk. 1, 1. pkt., og stk. 4, finder tilsvarende anvendelse på ansøgninger, der behandles af institutionen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id45d2d226-7165-4a7e-b479-0455f348f8a8">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Institutionens afgørelse kan af skadelidte og skadevolderen påklages til nævnet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idc442aedf-5dfb-42a9-87a4-731b42a9c365" localId="13">
+              <Explicatus>§ 13.</Explicatus>
+              <Stk id="id911fd37c-2afe-40db-b0e2-a15a5ae39f99">
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet kan ikke behandle en ansøgning, der er indgivet over 2 år efter, at lovovertrædelsen er begået, medmindre der foreligger særlige grunde.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id643f538b-6b84-47ae-9377-a6fc13ec8f12">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis der i sagen er afsagt dom, regnes fristen i stk. 1, fra dommen var endelig.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Hvis politiet har efterforsket sagen, uden at der efterfølgende er rejst straffesag, regnes fristen fra tidspunktet for politiets afgørelse om indstilling af efterforskningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idfc2bf091-629d-40ef-b89a-33b5ba909828">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Træffer et forsikringsselskab eller en selvforsikret arbejdsgiver, jf. arbejdsskadesikringslovens § 48, stk. 5, afgørelse om, at erstatningspligten ikke anerkendes, jf. arbejdsskadesikringslovens § 49 b, stk. 1, regnes fristen i stk. 1 fra tidspunktet for forsikringsselskabets eller den selvforsikrede arbejdsgivers afgørelse, forudsat at skadelidte har indgivet anmeldelse til forsikringsselskabet eller den selvforsikrede arbejdsgiver, inden 2 år efter at lovovertrædelsen er begået.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idc187105a-5f11-4f71-abd7-c96e6dd4effe">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis nævnet har truffet endelig afgørelse om erstatning eller godtgørelse, kan nævnet ikke behandle yderligere krav fra samme ansøger vedrørende samme lovovertrædelse, hvis det nye krav fremsættes, mere end 2 år efter at nævnet har truffet endelig afgørelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Hvis ansøgeren først senere indså eller burde indse eksistensen af det nye krav, regnes fristen i 1. pkt. fra dette tidspunkt.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Hvis nævnet anmoder om dokumentation for et fremsat krav og dokumentation ikke er fremsendt senest 2 år efter nævnets endelige afgørelse, kan nævnet ikke behandle kravet.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>1.-3. pkt. kan fraviges, hvis der foreligger særlige grunde.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id08ba7ffe-968f-46af-8cc2-d1f7f4fbd3c7" localId="14">
+              <Explicatus>§ 14.</Explicatus>
+              <Stk id="ide17e8de0-6bc4-40b4-9031-757d6e9657ae">
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet kan opfordre ansøgeren til at medvirke til sagens oplysning, herunder ved personligt fremmøde for nævnet, ved i tilfælde af personskade at lade sig undersøge af en læge og om fornødent, eventuelt ved indlæggelse, at lade sig undergive observation og behandling.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Nævnet kan endvidere afkræve andre, der har kendskab til forholdene, oplysninger, der må anses for nødvendige.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Nævnet kan herunder indhente sygehusjournaler eller udskrifter heraf.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id6e1c7600-328c-42ce-8d61-0c0cf52ed7e0">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet kan indhente en udtalelse om spørgsmålet om fastsættelsen af mengraden og erhvervsevnetabet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id30afb590-4e08-42aa-91dc-91b77fea91fa">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet kan forlange optaget retsligt forhør.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id77b29812-6b47-4859-8ec7-5836300af25b">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Efterkommer ansøgeren ikke inden en fastsat frist en opfordring fra nævnet om at medvirke til sagens oplysning, kan sagen afgøres på det i øvrigt foreliggende grundlag.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id6c633e2f-269d-4fb0-852b-11fbd75bf16a" localId="14a">
+              <Explicatus>§ 14 a.</Explicatus>
+              <Stk id="idb31d159f-c55b-41dd-8f3e-d812b72f5137">
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet har til brug for behandlingen af ansøgninger i medfør af denne lov terminaladgang til de nødvendige skatteoplysninger, herunder oplysninger i indkomstregisteret, hos Skatteforvaltningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id639fb298-6449-4c8a-8791-54e2ab0411c4" localId="15">
+              <Explicatus>§ 15.</Explicatus>
+              <Stk id="idebefc7fc-7f69-4e0c-9c33-4f0b9218ab33">
+                <Exitus>
+                  <Linea>
+                    <Char>Udgifterne ved sagens behandling ved nævnet, herunder udgifter til de undersøgelser, der er omtalt i § 14, stk. 1, betales af staten.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id7582968a-c1ae-45a6-9d28-e34d93cced8b">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet kan i særlige tilfælde bestemme, at ansøgeren helt eller delvis skal have dækket udgifter, som han har afholdt i anledning af sagen.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Er ansøgeren mindreårig eller under værgemål, kan nævnet bestemme, at ansøgerens forældre eller værger helt eller delvis skal have dækket udgifter, som de har afholdt i anledning af sagen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id2ad4aee7-d1b0-4c3a-9883-6a9c08404319" localId="16">
+              <Explicatus>§ 16.</Explicatus>
+              <Stk id="id7fae6a7f-ff37-4ebd-9db8-779d0874b5d4">
+                <Exitus>
+                  <Linea>
+                    <Char>Nævnet har den endelige administrative afgørelse af de sager, der indbringes for nævnet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id8ee3b6c1-ddf0-47e6-8131-e91efc3dfd01" localId="17">
+              <Explicatus>§ 17.</Explicatus>
+              <Stk id="id9dd4d1cd-c7da-4df1-9d8f-16625a3e6332">
+                <Exitus>
+                  <Linea>
+                    <Char>Staten indtræder, i det omfang der ydes erstatning, i skadelidtes krav mod skadevolderen.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>§§ 6 b og 6 c finder ligeledes anvendelse ved opgørelse af statens krav mod skadevolder.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id7edcd4d2-0563-46ae-bd23-e2fa0b278cc1">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Statens krav mod skadevolder forrentes, tidligst når kravet er overdraget til inddrivelse hos restanceinddrivelsesmyndigheden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id1aec3622-4159-4517-ac11-4aab24eec1ae" localId="18">
+              <Explicatus>§ 18.</Explicatus>
+              <Stk id="id4a362ebe-0783-48d5-b7aa-d182b7e5ed23">
+                <Exitus>
+                  <Linea>
+                    <Char>Har ansøgeren givet urigtige oplysninger eller fortiet omstændigheder af betydning for erstatningen, kan beløb, som er modtaget med urette, kræves tilbagebetalt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idb1fcff51-3b98-49d0-9b34-001d371513be">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Tilbagebetaling kan endvidere kræves, i det omfang skaden senere godtgøres af skadevolderen eller dækkes af forsikringsydelser eller andre ydelser, der har karakter af virkelig skadeserstatning.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id66512a82-7131-4be9-ae8f-13565f917de2" localId="4">
+          <Explicatus>Kapitel 4</Explicatus>
+          <Rubrica id="id6bd9a887-93fa-42b6-a332-3e072ce46954">
+            <Linea>
+              <Char>Ikrafttrædelse</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id9058334d-e1a0-4e3b-9d19-b5657b105172" localId="19">
+              <Explicatus>§ 19.</Explicatus>
+              <Stk id="idbf44c7d0-4ac7-4678-8858-9d23a4ab1b0d">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven træder i kraft den 1. oktober 1976.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idbc78fe7d-56e7-4db2-9b41-103d3ef475a0">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Loven anvendes ikke på skader, der forvoldes ved overtrædelser begået før lovens ikrafttrædelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id03188fee-f1ea-4a49-9d1b-46efec4bbb7d" localId="20">
+              <Explicatus>§ 20.</Explicatus>
+              <Stk id="id530fcd3f-558d-42ba-9301-1f7e0449a150">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven gælder ikke for Færøerne og Grønland, men kan ved kgl. anordning sættes i kraft for disse landsdele med de afvigelser, som de særlige færøske og grønlandske forhold tilsiger.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+      </Afsnit>
+    </Bog>
+    <Ikraft id="id7011e973-f9ca-4d9c-81de-734fc6d3685c">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 412 af 9. maj 2011 (Underretning ved udgang og løsladelse m.v. og udvidelse af fristen for politianmeldelse ved erstatning fra staten til ofre for forbrydelser)</Char>
+        </Linea>
+        <Nota id="id78d8edb6-d476-4bc6-b0c7-88fe28b84bf7">
+          <Explicatus>1)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 6, stk. 2, § 10, stk. 1, og § 13, stk. 2 og 3.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id9ce36e14-08a2-4a66-adae-7145eb9822ee" localId="3">
+        <Explicatus>§ 3</Explicatus>
+        <Stk id="id6e5f2904-9cf4-4860-a9ef-34aecf7264af">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. juli 2011.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id32687171-0219-4ecd-9940-b22925a0f121">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id5e76964a-2961-4106-ba34-9e1ab4569cbb">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovens § 2, nr. 2, finder anvendelse på skader, der forvoldes ved overtrædelser, der begås efter lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id2447f128-8f77-4027-8e39-4b2c536e787c">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 285 af 29. marts 2017 (Forenkling af regler om inddrivelse af gæld til det offentlige m.v.)</Char>
+        </Linea>
+        <Nota id="idc0a4d3b5-02b6-468a-9e81-7d3d940619bf">
+          <Explicatus>2)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 17, stk. 2.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="idf8b247f9-ccd5-4263-b5e5-07b8af86fa28" localId="25">
+        <Explicatus>§ 25</Explicatus>
+        <Stk id="idb6082c92-4171-4f11-8809-e1fc722f0f8f">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. april 2017.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id2f407e39-01d4-41e0-bb18-0623b6588acf">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id8141f33e-7955-4b00-84f0-3df0f2fde9ee">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 140 af 28. februar 2018 (Ophævelse af forældelsesfrister for gerningsmandens strafansvar i sager om seksuelt misbrug af børn og for erstatningskrav mod forvaltningsmyndigheder for svigt i sager om overgreb mod børn, forhøjelse af niveauet for tortgodtgørelse for seksuelle krænkelser samt ophævelse af 72-timersreglen i sager om voldtægt, incest og seksuelt misbrug af børn m.v.)</Char>
+        </Linea>
+        <Nota id="idbfaf0e7f-d9a4-480d-919b-da77128bde5b">
+          <Explicatus>3)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 10, stk. 2, og § 11, stk. 2, 3. pkt.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id737fa69f-b520-42a8-b873-e74e95a51489" localId="5">
+        <Explicatus>§ 5</Explicatus>
+        <Stk id="id70b4575a-2b26-4e2a-8d46-07f91ef87901">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. april 2018.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idd8cf607b-e639-462e-8cc5-ab8dce20495a">
+          <Explicatus>Stk. 2-4. </Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id9c6a0124-1bef-40a7-8b85-d62d7aaf797f">
+          <Explicatus>Stk. 5.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 4, nr. 1, finder ikke anvendelse på skader, der er forvoldt ved overtrædelser, der er begået før den 1. april 2016.</Char>
+            </Linea>
+            <Linea>
+              <Char>For sådanne skader finder de hidtil gældende regler anvendelse.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id90f5d729-403c-433c-81a5-a6b93b7814b1">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 486 af 30. april 2019 (Nedbringelse af sagsbehandlingstiden i Erstatningsnævnet m.v.)</Char>
+        </Linea>
+        <Nota id="id02583fa3-f21e-4f77-a8b2-09ffebcff5a0">
+          <Explicatus>4)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 9, stk. 2, § 10 a, § 11 c, § 12, stk. 2, § 13, stk. 3, § 14, stk. 2, og § 14 a.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="idefb60f21-9ca3-43c3-bf79-29904806b176" localId="2">
+        <Explicatus>§ 2</Explicatus>
+        <Stk id="id9a79d87c-1b40-4d14-9a2e-6e0659144fb0">
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. maj 2019.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id030dc642-2f59-4f24-ac07-63ecf0bd663c">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 895 af 21. juni 2022 (Udvidelse af området for ydelse af krænkelsesgodtgørelse og forenkling af renteberegningen i offererstatningssager)</Char>
+        </Linea>
+        <Nota id="id21e6f6a9-bd23-4e71-8617-5c710d97ea4e">
+          <Explicatus>5)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører §§ 6 a-6c og § 17, 2. pkt.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id768a248f-872d-4823-8551-b544eb015074" localId="3_2">
+        <Explicatus>§ 3</Explicatus>
+        <Stk id="id7bb96294-bbb4-4168-8fa2-386a5332c43d">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. juli 2022.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idcd78ddf1-2915-46d0-83c6-ee3a0f7e9acc">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idc3e6a72a-925e-459d-a5eb-98d4477e46e6">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 2, nr. 3, har virkning for regressager, hvor erstatningen eller godtgørelsen i offererstatningssagen er udmålt efter §§ 6 b og 6 c i lov om erstatning fra staten til ofre for forbrydelser som affattet ved denne lovs § 2, nr. 2.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id57374738-79dd-4f6c-87e6-dd8ead233c95">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 753 af 13. juni 2023 (Ændringer som følge af barnets lov, initiativret for adopterede børn, adoption uden samtykke fra fødslen, samvær med børn på kvindekrisecentre m.v. og fasttrack for godkendelse af plejefamilier m.v.)</Char>
+        </Linea>
+        <Nota id="id3524c1cd-d7e5-4f9c-a668-1bd402ae94d6">
+          <Explicatus>6)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 3, stk. 1, nr. 4.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id4a3b215e-6e17-466e-8ce8-f8c660089b8f" localId="52">
+        <Explicatus>§ 52</Explicatus>
+        <Stk id="id6defc61c-ef7a-4843-b837-0c1a3807e0ef">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2024, jf. dog stk. 2.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="ida5789480-3c23-45f6-8292-af0e87d46ba3">
+          <Explicatus>Stk. 2-6. </Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id691c8892-76f9-45a4-9754-e01f114e11f0">
+          <Explicatus>Stk. 7.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§§ 2-51 finder ikke anvendelse, hvis en afgørelse, en indstilling eller en børnefaglig undersøgelse efter lov om social service, jf. lovbekendtgørelse nr. 170 af 24. januar 2022 med senere ændringer, er truffet, afgivet, gennemført eller iværksat før lovens ikrafttræden.</Char>
+            </Linea>
+            <Linea>
+              <Char>I disse situationer finder de hidtil gældende regler anvendelse.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id0ddd6318-536f-4014-942a-0fa46511c9bf">
+          <Explicatus>Stk. 8 og 9.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="idb2985b02-d709-426f-94e8-7ab8ab3e0f3a">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 1541 af 12. december 2023 (Et forbedret arbejdsskadesystem og lettere adgang til erstatning i forbindelse med vold på arbejdspladsen),</Char>
+        </Linea>
+        <Nota id="idd1ab654a-46ea-40b5-a3b7-89658cf46dc2">
+          <Explicatus>7)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 10, stk. 3, og § 13, stk. 3.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>som ændret ved lov nr. 502 af 20. maj 2025, indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id481935de-7189-4e26-a3af-6372373d5ffb" localId="9">
+        <Explicatus>§ 9</Explicatus>
+        <Stk id="id352931a2-00a9-42d4-aed9-6a63b07e0c3e">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2024, jf. dog stk. 2 og 3.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idcb58dc84-940c-4b9f-ad00-6de7aaa29c7e">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idfc1c19e5-4560-4e7b-ba54-f063cbc78044">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Arbejdsskadesikringslovens § 29, stk. 4, som affattet ved denne lovs § 1, nr. 40, § 1, nr. 56, 57, 59 og 60, og § 8 træder i kraft den 1. januar 2025.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+      <IkraftCentreretParagraf id="id466e1583-f822-4d96-99cd-97520c0964aa" localId="10">
+        <Explicatus>§ 10</Explicatus>
+        <Stk id="id7e1d4a42-7a63-4458-a098-0238394a5769">
+          <Explicatus>Stk. 1-9. </Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id17ac4f12-952d-4a51-8b07-ea7ca30663f2">
+          <Explicatus>Stk. 10.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Arbejdsskadesikringslovens § 29, stk. 4, som affattet ved denne lovs § 1, nr. 40, § 1, nr. 56, 57 og 59, og § 8 finder ikke anvendelse på arbejdsulykker, der er indtrådt før den 1. januar 2025.</Char>
+            </Linea>
+            <Linea>
+              <Char>For sådanne afgørelser finder de hidtil gældende regler anvendelse.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="idd84bcde1-08aa-48ef-8f15-bace5495a8c3">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 1551 af 12. december 2023 (Retskrav på erstatning og godtgørelse til ofre for terrorhandlinger begået i udlandet)</Char>
+        </Linea>
+        <Nota id="id5dfb5280-2c54-41df-9a20-93ac650be5d0">
+          <Explicatus>8)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 1, stk. 3-6.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id15748d1d-ee51-4622-9dbf-bd30d40a4db6" localId="2_2">
+        <Explicatus>§ 2</Explicatus>
+        <Stk id="id1f63b0ed-3385-46cd-8e3c-a23153b9d1e1">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2024.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id6ce5c34a-e432-479d-a2ce-b2a560c68c62">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Der kan ved vurderingen efter § 1, stk. 5, i lov om erstatning fra staten til ofre for forbrydelser som affattet ved denne lovs § 1, nr. 2, lægges vægt på handlemåder udvist før lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id4b019421-e63f-4642-b8e7-ef15e75e6f6f">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 1, stk. 4, i lov om erstatning fra staten til ofre for forbrydelser som affattet ved denne lovs § 1, nr. 2, finder ikke anvendelse for personskade, der forvoldes ved handlinger begået før lovens ikrafttræden.</Char>
+            </Linea>
+            <Linea>
+              <Char>For sådanne personskader finder de hidtil gældende regler anvendelse.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id7dad30f6-2f8f-4272-b76f-adcb163b8d29">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 665 af 11. juni 2024 (Gennemførelse af dele af bandepakke IV)</Char>
+        </Linea>
+        <Nota id="id7afb2335-a7c3-4885-8933-40fca042f663">
+          <Explicatus>9)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 6 a og § 11 a, stk. 1.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id13045ec8-f807-4a5e-99e3-48396a585e44" localId="10_2">
+        <Explicatus>§ 10</Explicatus>
+        <Stk id="idde67604b-05d2-402a-848b-14db254bf1d0">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. juli 2024.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id93a37078-767d-4820-88c7-186e673d02ae">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id982bdd0c-a9ac-4ffa-a867-6437ed109a7f">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 5 finder ikke anvendelse for skader, der forvoldes ved handlinger begået før lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id37f14206-87d7-4b3c-824e-589444465d32">
+          <Explicatus>Stk. 4.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="idb456be27-8fd6-4e2f-823b-80632bd76699">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 726 af 20. juni 2025 (Etablering af særlige afdelinger for terrordømte m.v., styrkelse af kriminalforsorgens indsats over for radikalisering og ekstremisme m.v. og tiltag på offererstatningsområdet med henblik på at lette sagsbehandlingen af offererstatningssager m.v.)</Char>
+        </Linea>
+        <Nota id="idf0150c03-54a8-4356-916e-77f2fed3315a">
+          <Explicatus>10)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 14 a, § 15, stk. 2, 2. pkt., og § 17, stk. 2.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="idc2f0d90e-d05b-4b98-a58a-06b3f37da715" localId="4">
+        <Explicatus>§ 4</Explicatus>
+        <Stk id="id6a826297-9381-493e-8cd0-7a6ff7453e39">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. juli 2025.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id3479e16e-2062-4d08-9517-886092130e22">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 3, nr. 3, har virkning i forhold til statens ubetalte krav mod skadevoldere, der er opstået før den 1. juli 2025.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="iddace9af6-b04e-44f4-a142-e16bca254131">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

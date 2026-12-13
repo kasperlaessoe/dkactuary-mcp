@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2008/10/02/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta>
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20080111005</AccessionNumber>
+    <DocumentId>AA004580</DocumentId>
+    <UniqueDocumentId>122080</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om regulering af erstatnings- og godtgørelsesbeløb i henhold til lov om erstatningsansvar</DocumentTitle>
+    <Year>2008</Year>
+    <DiesSigni>2008-11-20</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2008-11-25</StartDate>
+    <EndDate REFid="submit_1">2025-09-05</EndDate>
+    <Status>Valid</Status>
+    <Number>1110</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2008-11-25</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20250108029</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2025-08-30</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om erstatningsansvar</Ref_Text>
+    <Subject>2008</Subject>
+    <Subject>Beløb</Subject>
+    <Subject>Erstatning</Subject>
+    <Subject>regulering</Subject>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Brian Mikkelsen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Charlotte Lauritsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2005-430-0001</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+    <AdministrativeAuthority>Justitsministeriet</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe>
+    <Titel>
+      <Linea>
+        <Char>Bekendtgørelse om regulering af erstatnings- og godtgørelsesbeløb i henhold til lov om erstatningsansvar</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold>
+    <Indledning>
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 15 i lov om erstatningsansvar, jf. lovbekendtgørelse nr. 885 af 20. september 2005, fastsættes følgende:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="Afs0">
+      <Kapitel id="Kap0">
+        <ParagrafGruppe id="Kap0_X1">
+          <Paragraf id="Par1" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="Par1_Stk1">
+              <Exitus>
+                <Linea>
+                  <Char>Efter § 15, stk. 1, i lov om erstatningsansvar reguleres de i lovens § 3, § 4, stk. 1, § 6, stk. 2, § 8, § 13, stk. 1, 2. pkt., og § 14 a nævnte beløb med 2,0 pct. tillagt tilpasningsprocenten for det pågældende finansår, jf. lov om en satsreguleringsprocent.</Char>
+                </Linea>
+                <Linea>
+                  <Char>De herefter fremkomne beløb afrundes til nærmeste med 500 delelige kronebeløb, for det i § 3, 1. pkt., nævnte beløb dog til nærmeste med 5 delelige kronebeløb.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Reguleringen sker på grundlag af de på reguleringstidspunktet gældende beløb før afrunding.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="Par1_Stk2">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2009 udgør 1,4, jf. § 2 i bekendtgørelse nr. 851 af 21. august 2008 om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2009.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="Par2" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="Par2_Stk1">
+              <Exitus>
+                <Linea>
+                  <Char>For erstatninger og godtgørelser, der efter erstatningsansvarslovens § 16, stk. 1, kan kræves betalt helt eller delvis i perioden 1. januar 2009 - 31. december 2009, gælder følgende:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus>
+                <Index id="Par2_Stk1_X1">
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num1">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 3, 1. pkt., nævnte beløb udgør 165 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num2">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 3, 3. pkt., nævnte beløb udgør 63.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num3">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 4, stk. 1, 2. pkt., nævnte beløb udgør 723.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num4">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 4, stk. 1, 4. pkt., nævnte beløb udgør 866.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num5">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 6, stk. 2, nævnte beløb udgør 7.588.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num6">
+                    <Explicatus>6)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 8 nævnte beløb udgør 348.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num7">
+                    <Explicatus>7)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 13, stk. 1, 2. pkt., nævnte beløb udgør 812.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Nummer" id="Par2_Stk1_Num8">
+                    <Explicatus>8)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 14 a nævnte beløb udgør 136.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="Par3" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="Par3_Stk1">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2009.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe>
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

@@ -1,0 +1,10 @@
+dkactuary-mcp
+Copyright 2026 Kasper Læssø Sørensen
+
+This product includes software derived from turkactuary-mcp
+(https://github.com/afsharid/turkactuary-mcp), licensed under the Apache License, Version 2.0.
+Derived files: src/dkactuary/aktuar.py (translated from src/actuaryllm/tools.py and modified) and the
+JSON-RPC/stdio handling in src/dkactuary/server.py (adapted from src/actuaryllm_mcp/server.py).
+
+Danish statutes, executive orders and court rulings included under src/dkactuary/data and data/raw are not
+protected by copyright (ophavsretsloven § 9). Source: https://www.retsinformation.dk

@@ -1,0 +1,1070 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id156bb19c-1ed5-4e23-be9d-c05dc7083144" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2024/09/05/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id8a1e05e8-7ad5-4538-ad68-c31a4d8a3c2e">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20250063905</AccessionNumber>
+    <DocumentId>BE010214</DocumentId>
+    <UniqueDocumentId>250045</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om fastsættelse af årsløn efter arbejdsskadesikringsloven</DocumentTitle>
+    <Year>2025</Year>
+    <DiesSigni>2025-06-06</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2025-06-10</StartDate>
+    <EndDate REFid="submit_1">2026-07-17</EndDate>
+    <Status>Valid</Status>
+    <Number>639</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-06-10</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20260066729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2026-07-08</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om arbejdsskadesikring</Ref_Text>
+    <Subject>Arbejdsskadesikring</Subject>
+    <Subject>Årsløn</Subject>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Ane Halsboe-Jørgensen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Marianne Sørensen</Signature>
+    <PlaceOfSignature>Beskæftigelsesministeriet</PlaceOfSignature>
+    <JournalNumber>Beskæftigelsesmin.,\n Arbejdstilsynet, j.nr. 2025-14770</JournalNumber>
+    <Ministry>Beskæftigelses- og Ligestillingsministeriet</Ministry>
+    <AdministrativeAuthority>Arbejdstilsynet</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="id679062a6-9e6b-4453-9374-53f1a70b207c">
+    <Titel id="id01eb623a-7e59-4ae4-a8e3-341e04002a44">
+      <Linea>
+        <Char>Bekendtgørelse om fastsættelse af årsløn efter arbejdsskadesikringsloven</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id6436bd8d-9bb1-43f2-a6ce-0c2bedc80d61">
+    <Indledning id="idc51876ae-d23a-4887-9dfa-19363cd1524d">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 24, stk. 12, i lov om arbejdsskadesikring, jf. lovbekendtgørelse nr. 919 af 25. juni 2024, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id4ee435ac-d8b6-48f1-9a18-15a27416d331" localId="1">
+      <Kapitel id="idcb060468-00fd-4caf-aba7-fffa68dd31cd" localId="1">
+        <ParagrafGruppe>
+          <Rubrica id="id8104d705-de3a-452a-b318-797bb3e78f70">
+            <Linea>
+              <Char formaChar="Italic">Definitioner</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id5df671ef-3e8d-48b4-a13b-2929d8cd6bc2" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="idab54349a-ae6c-4265-9ec0-81f28d3107c6">
+              <Exitus>
+                <Linea>
+                  <Char>I denne bekendtgørelse forstås ved:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="idb11fd108-cee5-462a-937b-7cc816dd44ae">
+                <Index>
+                  <Indentatio id="id36549308-d8ae-43f4-a915-a8f052288d47" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Den faktiske samlede indkomst«</Char>
+                        <Char>: Summen af alle indkomster ved tilskadekomnes eget arbejde fra alle arbejdsgivere, herunder overskud af selvstændig virksomhed og som medarbejdende ægtefælle.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Arbejdsfri indtægter i form af pensioner, renter, aktieudbytte, indkomster ved udlejning af ejendomme, mistet efterlønspræmien og lignende, der ikke er udtryk for indkomst ved personligt arbejde, samt sociale ydelser indgår ikke i den faktiske samlede indkomst.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Indtægter ved ikke-beskattet arbejde (sort arbejde), der efter reglerne i skattelovgivningen skulle være beskattet, indgår ikke i den faktiske samlede indkomst.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="ida1a77428-6991-46ce-8fb1-ba702dbf1531" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»DIS-indkomst«</Char>
+                        <Char>: Lønindkomst optjent ved ansættelse om bord på skibe registreret i Dansk Internationalt Skibsregister (DIS), jf. § 8.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id61cb5c63-e27f-43ac-b534-3f64808a1d48" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Omregning«</Char>
+                        <Char>: Omregning af indkomsten i en periode på mere eller mindre end 12 måneder til indkomst i en periode på 12 måneder og omregning af indkomst i en deltidsstilling til indkomst i en fuldtidsstilling, jf. § 6 og § 7.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Omregning af DIS indkomst sker efter reglerne i § 8.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id1abd49c0-676b-4c59-865f-32f2800a34f1" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Opregulering«</Char>
+                        <Char>: Reguleringen af den faktiske samlede indkomst, der er baseret på et indtægtsår eller kalenderår før skadeåret, til værdien i skadeåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id4156d649-fabc-4125-b470-aefa5c34fe9b" formaInd="Nummer">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Arbejdsskadens indtræden« </Char>
+                        <Char>og</Char>
+                        <Char formaChar="Italic"> »skadetidspunktet«</Char>
+                        <Char>: For ulykker datoen for ulykken, jf. arbejdsskadesikringslovens § 6, stk. 3, og for erhvervssygdomme datoen for anmeldelse af sygdommen, jf. arbejdsskadesikringslovens § 8, stk. 2.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idaa76f0b1-c714-42fd-a480-aa1c106194e5" formaInd="Nummer">
+                    <Explicatus>6)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Forud for arbejdsskaden« </Char>
+                        <Char>og </Char>
+                        <Char formaChar="Italic">»før arbejdsskaden«</Char>
+                        <Char>: Perioden forud for datoen for arbejdsskadens indtræden.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id0badf8f2-c7ce-4795-8839-c91c28979245" formaInd="Nummer">
+                    <Explicatus>7)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Indtægtsår«</Char>
+                        <Char>: 12 sammenhængende måneder, der regnes bagud fra seneste hele måned forud for arbejdsskadens indtræden.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id5bd0c912-d54f-4d08-b01a-48c6566d9e31" formaInd="Nummer">
+                    <Explicatus>8)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»De seneste 5 indtægtsår«</Char>
+                        <Char>: 5 x 12 sammenhængende måneder forud for arbejdsskadens indtræden.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idb2ddb5c9-d2b8-4c6c-a3b6-59f4fc3232d7" formaInd="Nummer">
+                    <Explicatus>9)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Kalenderår«</Char>
+                        <Char>: En periode fra 1. januar til 31. december samme år.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idfcc12a81-b3e5-45aa-8710-4b976d17c11c" formaInd="Nummer">
+                    <Explicatus>10)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Et forskudt år«</Char>
+                        <Char>: En periode på 12 sammenhængende måneder inden for de seneste 5 indtægtsår forud for arbejdsskadens indtræden, hvor indkomsten ved arbejde ikke var påvirket af arbejdsskaden.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Et forskudt år er forskelligt fra et indtægtsår.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id4d81d13a-14d8-4431-a3e0-472354b0cf5b" formaInd="Nummer">
+                    <Explicatus>11)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Den senest sammenhængende periode med arbejde«</Char>
+                        <Char>: Den seneste sammenhængende periode på mindre end 12 måneder med arbejde for én eller flere arbejdsgivere forud for arbejdsskadens indtræden.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Perioden skal ligge inden for den periode, som den anvendte bestemmelse i arbejdsskadesikringslovens § 24, stk. 2, maksimalt giver mulighed for at anvende.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idd8bf494d-2624-4a31-9131-e08ccf37b7be" formaInd="Nummer">
+                    <Explicatus>12)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Skadeår«:</Char>
+                        <Char> Det kalenderår, hvor en arbejdsulykke er sket eller hvor en erhvervssygdom er anmeldt.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id312c90c1-7fac-4ff2-a07d-b188e0403fe1" formaInd="Nummer">
+                    <Explicatus>13)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Regnskabsår«</Char>
+                        <Char>: Et regnskabsår betegner den periode, som en virksomhed m.v. aflægger årsregnskab for, jf. § 15 i årsregnskabsloven.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Et regnskabsår udgøres sædvanligvis af 12 måneder.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id7ffc2885-d3ce-4395-833b-9b78fc56786d" formaInd="Nummer">
+                    <Explicatus>14)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char formaChar="Italic">»Erhvervsrettet uddannelse«</Char>
+                        <Char>: Uddannelse, der har til formål at udstyre unge og voksne med den viden og de færdigheder og kompetencer, der kræves i særlige erhverv eller mere bredt på arbejdsmarkedet.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idfe4ee086-a50e-4872-931b-e14f704ce4e9">
+            <Linea>
+              <Char formaChar="Italic">Et forskudt år</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id58f027ee-2bd2-44ac-ad31-a534ab2625ca" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id78dbc665-6849-4c87-b0dd-0fbeb426206a">
+              <Exitus>
+                <Linea>
+                  <Char>Er en periode, hvor indkomsten ved arbejde forud for arbejdsskadens indtræden ikke var påvirket af arbejdsskaden, på mere end 12 sammenhængende måneder, anvendes de seneste 12 måneder af perioden, som det forskudte år.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id1ff14d42-6d49-4278-bd76-2311d2892402">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Er der inden for de seneste 5 år forud for arbejdsskadens indtræden flere uafhængige forskudte år, anvendes det forskudte år, hvor indkomsten er højest, som indtægtsår.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id397a4d63-7d19-48f4-a151-a98152055c3c">
+            <Linea>
+              <Char formaChar="Italic">Fastsættelse af årsløn</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id8fae33f8-7657-4831-856b-859d5a096be7" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="idb99d7ced-71fa-4191-93da-28771e3b0854">
+              <Exitus>
+                <Linea>
+                  <Char>Den faktiske samlede indkomst i de efter arbejdsskadesikringslovens § 24, stk. 1 eller 2, relevante perioder opreguleres til værdien i skadeåret, inden årslønnen fastsættes på baggrund af den faktiske samlede indkomst i den relevante periode, jf. arbejdsskadesikringslovens § 24, stk. 1 eller 2.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Skal den faktiske samlede indkomst omregnes, jf. arbejdsskadesikringslovens § 24, stk. 2 og 8, og bekendtgørelsens § 7 sker det, inden indkomsten opreguleres, jf. 1. pkt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idc510e0da-34a3-4fc3-b2aa-146fe5f47993">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Uanset stk. 1, opreguleres den faktiske samlede indkomst for selvstændig erhvervsdrivende og medarbejdende ægtefæller til værdien i skadeåret, inden årslønnen fastsættes på baggrund af et simpelt gennemsnit af overskuddet i den periode, som anvendes ved fastsættelse af årsløn, jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 5 og bekendtgørelsens §§ 14-17.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id555e9ccd-0fc3-4170-b446-1e46c32112dc">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Den fastsatte årsløn, jf. stk. 1 og 2, afrundes til nærmeste 1.000 kr. Der anvendes almindelige afrundingsregler ved afrundingen.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Afrundingen foretages først, når årslønnen er fastsat på baggrund af den faktiske samlede indkomst i den efter arbejdsskadesikringslovens § 24, stk. 1 eller 2, relevante periode.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id3717c20f-fe1b-4bcd-8829-eca1531687e8">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Udenlandsk indkomst, som ikke er udbetalt i DKK, omregnes til DKK med Nationalbankens valutakurs den sidste bankdag i den periode, som indkomsten vedrører.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idd13f72d9-2a37-42f6-bc32-8f8e29584af8" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="idb92e8a4a-2347-410c-b50a-b9e2a38c22ec">
+              <Exitus>
+                <Linea>
+                  <Char>Opreguleringen af den faktiske samlede indkomst i de efter arbejdsskadesikringslovens § 24, stk. 1 eller 2, relevante perioder, til værdien i skadeåret, foretages efter princippet i arbejdsskadesikringslovens § 25 med 2,0 pct. tillagt tilpasningsprocenten for det pågældende finansår for hvert år, beløbet skal opreguleres.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id794dca89-f65f-41e8-aae7-78944ec8818a">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når årslønnen fastsættes på baggrund af den faktiske samlede indkomst i en periode, der strækker sig over to kalenderår, foretages opreguleringen fra det år, som perioden i det væsentligste omfatter.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Omfatter perioden i det væsentligste skadeåret, opreguleres der ikke.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idef9464ea-6873-461c-84c6-43da7675237f">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>§ 3 og stk. 1-2 gælder også, når årslønnen fastsættes på baggrund af statistiske data efter arbejdsskadesikringslovens § 24, stk. 2, nr. 2, 4, 7, 9 og 10.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idf113b601-8044-4666-bc51-117e001d9df5" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="id7a7c2d47-65fb-44bb-84fc-80acd16ca032">
+              <Exitus>
+                <Linea>
+                  <Char>Skal der til brug for fastsættelsen af årslønnen efter arbejdsskadesikringslovens § 24, stk. 1 og 2, anvendes oplysninger fra flere registre;</Char>
+                </Linea>
+                <Linea>
+                  <Char>indkomstregisteret, Skatteforvaltningen eller DUPLA, der overlapper hinanden, skal arbejdsskademyndighederne anvende den efter arbejdsskadesikringslovens § 24, stk. 1 og 2, relevante periode med den højeste faktiske samlede indkomst ved arbejde.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Dette gælder både for tilskadekomne, der er ansat, og tilskadekomne, der er selvstændig erhvervsdrivende.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id3c023ac7-0cff-4f98-8ce7-1fdae81f7ee6" localId="6">
+            <Explicatus>§ 6.</Explicatus>
+            <Stk id="id951bf56f-a769-405b-a85f-9ee98fbe88b9">
+              <Exitus>
+                <Linea>
+                  <Char>Den faktiske samlede indkomst for en sammenhængende periode med arbejde på mindre end 12 måneder omregnes, jf. § 24, stk. 2, til den faktiske samlede indkomst for en periode på 12 måneder med udgangspunkt i indkomsten i de måneder eller uger, som indgår i den sammenhængende periode med arbejde.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Er indkomsten inddelt i måneder sker omregningen ved at dividere med antallet af disse måneder og herefter gange med 12 måneder.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Er indkomsten inddelt i uger, sker omregningen ved at dividere med antallet af disse uger og herefter gange med 52 uger.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id0d16b4da-1d35-43ca-b671-1f2734427cad">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Skal den faktiske samlede indkomst ved deltid omregnes, jf. § 24, stk. 2, til den faktiske samlede indkomst ved en fuldtidsstilling, jf. arbejdsskadesikringslovens § 24, stk. 2, ganges den gennemsnitlige timeløn inklusiv tillæg, pension m.v. med 37 timer og 52 uger.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Fremlægger tilskadekomne dokumentation for at være omfattet af en overenskomst, som fastsætter et andet timetal end 37 for en fuldtidsstilling i den periode, som anvendes til årslønnen, ganges den gennemsnitlige timeløn inklusiv tillæg, pension m.v. med det antal timer, som ifølge overenskomsten er udtryk for en fuldtidsstilling.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id26135762-ee4f-41aa-9ccd-d9e8aed2ac23" localId="7">
+            <Explicatus>§ 7.</Explicatus>
+            <Stk id="id66900340-e889-46b7-b2c2-220a2b6f5ba0">
+              <Exitus>
+                <Linea>
+                  <Char>Indeholder oplysningerne fra indkomstregistret løn for lønperioder der strækker sig ud over indtægtsåret, anvendes alene lønperioder, som indeholder den første dag i indtægtsåret og lønperioder, hvor alle dage ligger i indtægtsåret ved fastsættelse af den faktiske samlede indkomst ved arbejde i et indtægtsår, jf. § 24, stk. 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id650c4ce6-aa6e-42c9-906f-3938ebe36c23">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Anvendes en lønperiode som indeholder løn for en periode før indtægtsårets start, jf. stk. 1 og udgør perioden fra første dag i første lønperiode til sidste dag i sidste anvendte lønperiode derfor mere end 52 uger, omregnes den faktiske samlede indkomst ved arbejde i perioden til mulig indkomst i indtægtsåret, jf. principperne i § 6, stk. 1, 3. pkt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ideea923a9-bcf1-4630-bf5d-d1b5c8ed9028">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Indgår løn for en lønperiode i slutning af indtægtsåret ikke ved fastsættelse af den faktiske samlede indkomst i indtægtsåret, jf. stk. 1, og udgør perioden fra første dag i indtægtsåret til sidste dag i sidste anvendte lønperiode, jf. stk. 1 derfor mindre end 52 uger, omregnes den faktiske samlede indkomst ved arbejde i perioden til mulig indkomst i indtægtsåret, jf. principperne i § 6, stk. 1, 3. pkt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id10005376-63bb-4d91-95f9-b406a5804891">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Finder både stk. 2 og 3 anvendelse for samme indtægtsår, og udgør perioden fra første dag i første lønperiode til sidste dag i sidste anvendte lønperiode derfor mere eller mindre end 52 uger, omregnes den faktiske samlede indkomst ved arbejde i perioden til mulig indkomst i indtægtsåret, jf. principperne i § 6, stk. 1, 3. pkt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id45ccd94d-eef4-40c1-a2a7-f0a06ad8c397">
+              <Explicatus>Stk. 5.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Modtager tilskadekomne i samme indtægtsår løn fra flere ansættelser, omregnes alene den indkomst, som skal omregnes efter stk. 2 og 3.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id8a1e9442-15fc-4c51-ad2a-517ce3cfdd27">
+              <Explicatus>Stk. 6.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Stk. 1-4 finder tilsvarende anvendelse, når årslønnen fastsættes på baggrund af et forskudt år, jf. arbejdsskadesikringslovens § 24, stk. 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idca4d08b2-bcc4-4bb4-bce1-28372ad5bad9">
+              <Explicatus>Stk. 7.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Ved omregning af A-indkomst til 12 måneder eller 52 uger, jf. stk. 1 og 2, anvendes A-indkomst eksklusive feriepenge.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id07fdf8d1-a36e-4811-adb5-fd3ce572eb90" localId="8">
+            <Explicatus>§ 8.</Explicatus>
+            <Stk id="ide47d608b-5c8f-4921-abbb-45b36624f301">
+              <Exitus>
+                <Linea>
+                  <Char>Oplysninger om DIS-indkomsten indhentes fra indkomstregisteret, Skatteforvaltningen eller de månedlige lønsedler.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id32dd58f3-72ef-4872-a828-d50632cc406b">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Omregning af DIS-indkomsten, jf. arbejdsskadesikringslovens § 24, stk. 8, ved arbejde i de efter arbejdsskadesikringslovens § 24, stk. 1 eller 2, relevante perioder, sker efter fratræk af bidrag til ATP, arbejdsgiveradministrerede pensionsordninger samt et eventuelt udbetalt kompensationstillæg.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idb97bc514-c937-4345-b11e-f1587b10d835">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Omregning af DIS-indkomst foretages ved brug af særlige skalatrin og omregningsfaktorer, der afhænger af, om tilskadekomne har sejlet i begrænset fart eller ikke samt af størrelsen af skibets bruttotonnage.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Skalatrin og omregningsfaktorer til omregning af DIS-indkomst opgjort på årsbasis for de seneste fem indkomstår fastsættes af Arbejdsmarkedets Erhvervssikring i en årlige tekniske vejledning om at fastsætte årsløn efter lov om arbejdsskadesikring.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id3a378583-a418-422a-a0c9-5b25ef5fdfa3">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Den omregnede årlige DIS-indkomst, jf. stk. 3 omregnes herefter til indkomst før arbejdsmarkedsbidrag ved at dividere den omregnede indkomst, jf. stk. 3 med omregningsfaktorer, der fastsættes af Arbejdsmarkedets Erhvervssikring i en årlig teknisk vejledning om at fastsætte årsløn efter lov om arbejdsskadesikring.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idae01b81e-40b7-4d6e-960e-eb0bfaf76f72">
+              <Explicatus>Stk. 5.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når DIS-indkomsten er omregnet til indkomst før arbejdsmarkedsbidrag, jf. stk. 2-4 for de efter arbejdsskadesikringslovens § 24, stk. 1 eller 2, relevante perioder, lægges eventuel anden indkomst for perioderne til, herunder samlet bidrag til ATP og arbejdsgiveradministrerede pensionsordninger.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Summen af den omregnede DIS-indkomst og anden indkomst opreguleres til værdien i skadeåret, inden årslønnen fastsættes på baggrund af indkomsten i den relevante periode, jf. arbejdsskadesikringslovens § 24, stk. 1 eller 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="ida3657889-59d8-40d5-9a37-3f4dd0ad00e1">
+            <Linea>
+              <Char formaChar="Italic">Oplysningsgrundlaget for den faktiske samlede indkomst</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id7a3b3524-d332-407a-a5d8-445bc7469193" localId="9">
+            <Explicatus>§ 9.</Explicatus>
+            <Stk id="idda8b4a2b-889d-427d-928e-fa7af4c549d6">
+              <Exitus>
+                <Linea>
+                  <Char>Fastsættes årslønnen på baggrund af oplysninger fra indkomstregistret om tilskadekomnes faktiske samlede indkomst ved arbejde, jf. arbejdsskadesikringslovens § 24, stk. 6, 1. pkt., kan øvrige oplysninger om tilskadekomnes indkomst ikke tillægges betydning, jf. dog stk. 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id4544f980-ce06-472e-a091-a81df9c52c53">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Fastsættes årslønnen på baggrund af oplysninger om tilskadekomnes faktiske samlede indkomst ved arbejde fra indkomstregistret, indhenter arbejdsskademyndighederne alene supplerende oplysninger om indkomsten, når tilskadekomne, arbejdsskadeforsikringsselskabet eller den selvforsikrede arbejdsgiver har oplyst arbejdsskademyndighederne om øvrig indkomst fra selvstændig erhvervsvirksomhed eller udenlandsk indkomst, som ikke fremgår af indkomstregistret.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Tilskadekomnes indkomst fra selvstændig erhvervsvirksomhed og udenlandske indkomst indgår i så fald uanset stk. 1 i den faktiske samlede indkomst.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id94d1d37b-dd05-47fc-aba4-731f70198960" localId="10">
+            <Explicatus>§ 10.</Explicatus>
+            <Stk id="id03ab3cbe-8913-4a33-a5d0-78b12a190731">
+              <Exitus>
+                <Linea>
+                  <Char>Fastsættes årslønnen på baggrund af oplysninger om tilskadekomnes faktiske samlede indkomst ved arbejde fra Skatteforvaltningen, jf. arbejdsskadesikringslovens § 24, stk. 6, 2. pkt., kan øvrige oplysninger om tilskadekomnes indkomst, ikke tillægges betydning, jf. dog stk. 3 og 4.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id4408c4d6-792a-4d6f-adf9-039932f31f01">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Fastsættes årslønnen på baggrund af oplysninger om tilskadekomnes faktiske samlede indkomst ved arbejde fra skatteforvaltningen anvendes kalenderår, jf. § 1, nr. 9.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idf15dd399-0f0f-4238-a0ea-2b787bc4d7b2">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Fastsættes årslønnen på baggrund af oplysninger om tilskadekomnes faktiske samlede indkomst fra Skatteforvaltningen, indhenter arbejdsskademyndighederne alene supplerende oplysninger om indkomsten, når tilskadekomne har oplyst arbejdsskademyndighederne om udenlandsk indkomst og indkomst fra selvstændig virksomhed, som ikke fremgår af oplysningerne fra Skatteforvaltningen.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Tilskadekomnes udenlandske indkomst og indkomst fra selvstændig virksomhed indgår i så fald uanset stk. 1 i den faktiske samlede indkomst.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ida725aa45-3b8a-4a4a-baba-438e4364c676">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Indeholder oplysningerne fra Skatteforvaltningen ikke oplysninger om tilskadekomnes pensionsbidrag eller atp, indhentes oplysninger herom.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Pensionsbidraget inkl.</Char>
+                </Linea>
+                <Linea>
+                  <Char>arbejdsmarkedsbidraget og atp lægges til den faktiske samlede indkomst.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id69e14cfe-6573-4057-8e84-f66d2ea32bb9" localId="11">
+            <Explicatus>§ 11.</Explicatus>
+            <Stk id="id366f56d8-9eb3-49c0-8a7b-6a77eecb9f7d">
+              <Exitus>
+                <Linea>
+                  <Char>Finder tilskadekomne, at oplysningerne om den faktiske samlede indkomst fra indkomstregisteret og Skatteforvaltningen ikke er korrekte, skal tilskadekomne tage initiativ til at få oplysningerne i indkomstregisteret eller i skatteforvaltningen korrigeret.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id06137fd4-9027-4f15-b3fe-15014cb3183e" localId="12">
+            <Explicatus>§ 12.</Explicatus>
+            <Stk id="id1090c317-98db-41a7-859c-e469be10b588">
+              <Exitus>
+                <Linea>
+                  <Char>Grundlaget for statistiske data til fastsættelse af årslønnen, jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 2, 4, 7, 9 og 10, er UddannelsesGuiden, jf. www.ug.dk.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Er det ikke muligt at få oplysningerne fra UddannelsesGuiden, er grundlaget andre tilsvarende statistiske oplysninger udarbejdet af en offentlig myndighed.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Indeholder de statistiske data, jf. 1. og 2. pkt., oplysninger om landsgennemsnittet af lønnen, anvendes dette.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Er der i de statistiske data forskel på indkomsten for nyuddannede afhængig af, om pågældende er privat ansat eller offentligt ansat, anvendes gennemsnittet af de to indkomstniveauer.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id5afb4540-ca25-45c2-8395-caca021b8fe8">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Fremgår en uddannelse ikke af UddannelsesGuiden, herunder nye uddannelser, anvendes et gennemsnit af statistiske data fra UddannelsesGuiden om sammenlignelige uddannelser.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Er det ikke muligt at få oplysningerne fra UddannelsesGuiden, er grundlaget andre tilsvarende statistiske oplysninger udarbejdet af en offentlig myndighed.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Indeholder de statistiske data, jf. 1. og 2. pkt., oplysninger om landsgennemsnittet af lønnen, anvendes dette.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id6be88c51-4b16-4c06-bc59-499c46d413ab">
+            <Linea>
+              <Char formaChar="Italic">Tilskadekomne i professioner med tidligt erhvervsophør, jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 4</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id109e9cb5-610f-405f-89ed-6c28fb63d170" localId="13">
+            <Explicatus>§ 13.</Explicatus>
+            <Stk id="ida0bcbf23-89dd-403f-b649-f3080b073445">
+              <Exitus>
+                <Linea>
+                  <Char>Tilskadekomne er i et ansættelsesforhold i en profession med normalt erhvervsophør væsentligt før folkepensionsalderen, jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 4, hvis</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id49fedd68-9a30-4e6e-96fd-47c97d9745db">
+                <Index>
+                  <Indentatio id="id9727b777-a633-4256-9db4-da03defd133e" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>professionen har et normalt erhvervsophør mindst 20 år før tilskadekomnes på skadestidspunktet lovfastsatte folkepensionsalder som følge af krav om helt særlige fysiske præstationer for at kunne fastholde beskæftigelsen, eller</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id4bed5f31-8176-4d39-868d-229597c6d83c" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>der efter forhandling med en relevant brancheorganisation er fastsat en generel kutyme eller generel standard i professionen for erhvervsophør mindst 10 år før den på skadestidspunktet lovfastsatte folkepensionsalder for tilskadekomne.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="idc8c4208e-fce2-4c37-bfdd-a813179f54a6">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Er betingelsen i stk. 1, opfyldt, og har tilskadekomnes arbejdsgiver med en brancheorganisation aftalt en anden kutyme eller standard for erhvervsophør end den generelle for professionen, jf. stk. 1, anvendes den kutyme eller standard for erhvervsophør, som tilskadekomnes arbejdsgiver har aftalt ved fastsættelse af årslønnen efter arbejdsskadesikringslovens § 24, stk. 2, nr. 4.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id3bc0ece9-0091-444e-84cc-dd72309b665d">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Sender tilskadekomne en ansættelseskontrakt som dokumentation for, at tilskadekomne ville have fortsat beskæftigelsen i den pågældende profession efter det normale erhvervsophør i professionen, kan det efter en konkret vurdering medføre en senere ophørsdato for årslønnen fastsat efter arbejdsskadesikringslovens § 24, stk. 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idd8830422-3387-42b1-9cc2-f44f13da7874">
+            <Linea>
+              <Char formaChar="Italic">Selvstændig erhvervsdrivende og medarbejdende ægtefælle, jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 5</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id1b14f759-50ab-4609-b75b-99a9820e3167" localId="14">
+            <Explicatus>§ 14.</Explicatus>
+            <Stk id="id0c3bc645-cb66-4f8b-a64b-1b6e456477f6">
+              <Exitus>
+                <Linea>
+                  <Char>Selvstændig virksomhed efter lovens § 24, stk. 2, nr. 5, dækker over både personligt ejede virksomheder og virksomheder udøvet i selskabsform.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="iddd0b1e60-a5bc-45ae-8dbf-8a80b0a7661b">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Som personligt ejede virksomheder forstås i denne bekendtgørelse virksomheder, hvor indehaveren eller indehaverne hæfter personligt med egen formue.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Personligt ejede virksomheder er for eksempel enkeltmandsvirksomheder og interessentskaber (I/S).</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id78a7e150-2823-48d2-984c-bb61a5d54d85">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Som virksomheder i selskabsform forstås i denne bekendtgørelse virksomheder, hvor ejerne har taget ansættelse, og hvor de hæfter med deres investering i virksomheden.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Virksomheder i selskabsform er for eksempel anpartsselskaber (ApS) og aktieselskaber (A/S).</Char>
+                </Linea>
+                <Linea>
+                  <Char>Tilskadekomne anses for selvstændig erhvervsdrivende i en virksomhed i selskabsform, når der ikke er andre fysiske eller juridiske personer, som gennem stemmeandel eller kapital samlet eller hver for sig har større indflydelse på virksomhedens drift end tilskadekomne.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Ejes virksomheden af et holdingselskab, er det en forudsætning, at tilskadekomne har dominerende indflydelse i holdingselskabet, jf. 3. pkt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id605f08b6-b4b1-4acb-b58d-00f94bc89343">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Det skattemæssige nettooverskud efter § 15, stk. 1, og § 16, stk. 1, udgør den positive forskel mellem virksomhedens omsætning og omkostninger, dog ekskl.</Char>
+                </Linea>
+                <Linea>
+                  <Char>indtægter efter § 17, stk. 1.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Et samlet underskud i en virksomhed i den periode, som anvendes ved fastsættelse af årsløn, jf. lovens § 24, stk. 2, nr. 5, opvejes med et samlet overskud i samme periode for en anden virksomhed.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Et samlet underskud i et eller flere regnskabsår i den periode, som anvendes ved fastsættelse af årsløn, jf. lovens § 24, stk. 2, nr. 5, opvejes af et samlet overskud inden for den samme periode for et andet regnskabsår.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Kun et samlet nettooverskud fra selvstændig virksomhed indgår i den faktiske samlede indkomst for den periode, som anvendes ved fastsættelse af årsløn, jf. lovens § 24, stk. 2, nr. 5.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id5a3c566e-5dfb-43fb-8795-ad7e974d3138" localId="15">
+            <Explicatus>§ 15.</Explicatus>
+            <Stk id="id27fc36b4-3b05-4d08-9a9c-b6d8554c5f67">
+              <Exitus>
+                <Linea>
+                  <Char>Den faktiske samlede indkomst for tilskadekomne ved arbejde i en selvstændig virksomhed efter § 14, stk. 2, udgør tilskadekomnes andel af det skattemæssige overskud for den selvstændige virksomhed ekskl.</Char>
+                </Linea>
+                <Linea>
+                  <Char>evt.</Char>
+                </Linea>
+                <Linea>
+                  <Char>beløb overført til medarbejdende ægtefælle og af eventuel personlig indkomst efter personskatteloven, som der betales arbejdsmarkedsbidrag af efter arbejdsmarkedsbidragsloven.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id205eb394-7589-491f-bf34-ecb6b3c2895e">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Den faktiske samlede indkomst for en medarbejdende ægtefælle i enkeltmandsvirksomheder og interessentskaber m.v., udgøres af den personlige indkomst for den medarbejdende ægtefælle fra selvstændig virksomhed, overført overskud til beskatning fra ægtefællen og personlig indkomst i øvrigt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id9983cf95-f1d2-4103-9ef4-a6435e755202">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Oplysningerne efter stk. 1 og 2 fremgår af indkomstregisteret eller af tilskadekomnes årsopgørelser fra Skattestyrelsen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id6357412c-8e5a-4297-8998-13c881f51e2d" localId="16">
+            <Explicatus>§ 16.</Explicatus>
+            <Stk id="id1a9423a6-bd04-4d0d-bf3b-9d938d13f2bd">
+              <Exitus>
+                <Linea>
+                  <Char>Den faktiske samlede indkomst for tilskadekomne ved arbejde i en selvstændig virksomhed udøvet i selskabsform efter § 14, stk. 3, består af den selvstændig erhvervsdrivendes personlige indkomst efter personskatteloven, som der betales arbejdsmarkedsbidrag af efter arbejdsmarkedsbidragsloven, samt tilskadekomnes andel af det samlede skattemæssige overskud i selskabet før skat, jf. § 14, stk. 4.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id63b86116-43d9-4ec2-87ee-27b9a1b10888">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Indkomster i form af udbytte eller lignende fra selskaber, som tilskadekomne ejer helt eller delvist, men hvor tilskadekomne ikke arbejder, indgår ikke i den faktiske samlede indkomst, jf. stk. 1 og 3.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idbfe0aae2-9ae7-48bb-9915-c852030d84ea">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Oplysningerne, jf. stk. 1, fremgår af indkomstregisteret, af virksomhedens årsopgørelser, fra CVR-registret og af selskabsskatteoplysningerne hos Skattestyrelsen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idcd1d2844-9be1-4571-8656-3120aa5fd7e5" localId="17">
+            <Explicatus>§ 17.</Explicatus>
+            <Stk id="id9ebabee2-2076-43b3-977e-f0b3724505cb">
+              <Exitus>
+                <Linea>
+                  <Char>Indtægt og overskud fra formueforvaltning og fra passiv kapitalanbringelser i øvrigt, som ikke er et led i virksomhedens hovedaktiviteter, medregnes ikke i den faktiske samlede indkomst, jf. §§ 15 og 16.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det drejer sig blandt andet om lejeindtægter fra udlejning af fast ejendom, indtægter ved bortforpagtning og indtægter ved forvaltning af egen formue, herunder salg og værdistigning af aktier, anparter, obligationer eller lignende værdipapirer.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Af- og nedskrivninger, indtægter af kapitalandele, gevinst eller tab ved salg af anlægsaktiver, indtægter eller tab som følge af værdistigning eller fald i ejendomme indregnet til dagsværdi samt øvrige finansielle indtægter og omkostninger medregnes heller ikke i den faktiske samlede indkomst.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ida678d3de-1af5-41fe-a37e-510c2d1a2c91">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Indtægt og overskud anses for at stamme fra tilskadekomnes arbejde i virksomheden, når tilskadekomne på tro og love erklærer, at indkomsten ikke stammer fra formueforvaltning, jf. stk. 1.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Har Arbejdsmarkedets Erhvervssikring oplysninger, der giver anledning til tvivl om, hvorvidt tro- og loveerklæringen er korrekt, kan Arbejdsmarkedets Erhvervssikring anmode tilskadekomne om at indhente en revisorerklæring i form af fx en Erklæring om aftalte arbejdshandlinger eller Anden erklæringsopgave med begrænset sikkerhed.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Virksomhedens interne årsopgørelse kan indgå som oplysningsgrundlag ved udarbejdelse af en erklæring omfattet af 2. pkt. Er tilskadekomne ude af stand til at afgive en tro- og loveerklæring, jf. 1. pkt., kan der i stedet indhentes en revisorerklæring.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Forsikringsselskabet afholder udgifter til revisorerklæring, jf. lovens § 35, stk. 7.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Revisorerklæringen skal påvise, hvorvidt, og i så fald i hvilket omfang, der er tale om indkomst ved arbejde eller indtægt og overskud ved formueforvaltning med videre, jf. stk. 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="ide2fcf060-8acf-4037-98eb-d9333c1558cd">
+            <Linea>
+              <Char formaChar="Italic">Tilskadekomne, der er eller har været indsat i Kriminalforsorgens institutioner, jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 7</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id0cc8bb85-95ac-4b3e-ba9b-81c474a07068" localId="18">
+            <Explicatus>§ 18.</Explicatus>
+            <Stk id="id7ad4d4ac-e787-46b9-a267-69ed404ffb0b">
+              <Exitus>
+                <Linea>
+                  <Char>Ved opgørelsen af den faktiske samlede indkomst efter arbejdsskadesikringslovens § 24, stk. 2, nr. 7, i 5 indtægtsår, jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 1-6 og 8-13, ses der bort fra indtægtsår eller kalenderår, som indeholder perioder, hvor tilskadekomne på grund af indsættelse i Kriminalforsorgens institutioner har været faktisk afskåret fra at kunne arbejde på det ordinære arbejdsmarked.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id1664bf47-d2e2-44c2-a7ca-724df8ccaed0">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Skal årslønnen fastsættes efter lovens § 24, stk. 2, nr. 7, sidste punktum, til enten minimumsårslønnen eller normalårslønnen, jf. arbejdsskadesikringslovens § 24, stk. 10, sker det efter en konkret vurdering af, hvad der bedst afspejler tilskadekomnes erhvervsmæssige forhold på skadestidspunktet.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idbf270438-ce82-487d-9a6f-2fb1e2443b83">
+            <Linea>
+              <Char formaChar="Italic">Pensionister m.fl., jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 11</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id01804caf-bcf8-490e-81cf-72f1147d4200" localId="19">
+            <Explicatus>§ 19.</Explicatus>
+            <Stk id="ide3e7f1c1-ea3a-49ff-a555-3af84f9a5846">
+              <Exitus>
+                <Linea>
+                  <Char>Den faktiske samlede indkomst fastsættes efter arbejdsskadesikringslovens § 24, stk. 2, nr. 11, 5. pkt., i tilfælde hvor tilskadekomne har været uden tilknytning til arbejdsmarkedet i de seneste 5 år forud for arbejdsskaden, og skaden er sket uden sammenhæng med et lønnet arbejde, og hvor der desuden ikke er realistisk udsigt til, at tilskadekomne ville have været indtrådt på det ordinære arbejdsmarked igen, selv om arbejdsskaden ikke var indtrådt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id6a2ac3d6-0a19-4dae-b326-37f71f7292dc">
+            <Linea>
+              <Char formaChar="Italic">Anvendelse af arbejdsskadesikringslovens § 24, stk. 2, nr. 13, for visse tjenestemænd</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id135c060d-d72a-4c34-a78e-e8ca4019a8f1" localId="20">
+            <Explicatus>§ 20.</Explicatus>
+            <Stk id="id6d8c21bc-bbef-42c3-9e0d-0082fe22fb39">
+              <Exitus>
+                <Linea>
+                  <Char>Arbejdsskadesikringslovens § 24, stk. 2, nr. 13, anvendes for tjenestemænd, hvis optjening til alderspension helt eller delvist er sat i stå som følge af arbejdsskaden, og hvor optjeningen er sat i stå som følge af, at tilskadekomne</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="idcf7a8870-184d-4c09-8088-cfd25be8bdcd">
+                <Index>
+                  <Indentatio id="idde48b057-bb42-404b-b113-17685f50ab35" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>efter arbejdsskaden fortsætter i sin tjenestemandsstilling, men på afgørelsestidspunktet på grund af arbejdsskaden er overgået til ansættelse til en nedsat løn, eller</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idff7f4fa1-38c6-40a8-b361-8ac90b0c52e4" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>efter arbejdsskaden er fratrådt sin tjenestemandsstilling uden ret til hverken svagelighedspension, kvalificeret svagelighedspension eller tilskadekomstpension efter tjenestemandspensionsloven, eller</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idd6f1f4c7-92c7-455c-b57a-cf185cb2b060" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>efter arbejdsskaden er fratrådt sin tjenestemandsstilling med ret til svagelighedspension, men ikke efter tjenestemandspensionsloven bliver tillagt ret til hverken kvalificeret svagelighedspension eller tilskadekomstpension i forlængelse af, at Arbejdsmarkedets Erhvervssikring har truffet den endelige afgørelse om erstatning for tab af erhvervsevne.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Er det uafklaret, om en tjenestemand får tillagt ret til kvalificeret svagelighedspension, eller om en ikke-statsansat tjenestemand vil få tillagt ret til tilskadekomstpension, skal årslønnen fastsættes midlertidigt efter arbejdsskadesikringslovens § 24, stk. 2, nr. 13.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Er en tjenestemand, jf. 1. og 2. pkt., udelukkende berettiget til erstatning for tab af erhvervsevne, såfremt der træffes afgørelse om årsløn efter arbejdsskadesikringslovens § 24, stk. 2, nr. 13, anvendes arbejdsskadesikringslovens § 24, stk. 2, nr. 13.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="idad854b1b-a42c-4235-8418-022b356eabd5">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Forhøjelsen udgør for statsansatte tjenestemænd jf. arbejdsskadesikringslovens § 24, stk. 2, nr. 13, 2. pkt. normalt 15 pct. af det pensionsgivende skalatrinsløn, svarende til det bidrag, som tjenestemandens ansættelsesmyndighed betaler til finansiering af statens udgifter til tjenestemandspension i form af løbende månedlige bidrag til finanslovens § 36, jf. Finansministeriets cirkulære nr. 9789 af 4. juli 2022 om betaling til finanslovens § 36.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Pensionsvæsenet.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Oplyses det, at ansættelsesmyndighedens bidrag til finansiering af statens udgifter til tjenestemandspension konkret udgør en anden sats, skal denne lægges til grund for forhøjelsen, og Arbejdsmarkedets Erhvervssikring kan i så fald indhente oplysning om størrelsen af det konkrete bidrag, hos tjenestemandens ansættelsesmyndighed.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Oplysning om størrelsen af bidraget for ikke-statsansatte tjenestemænd, skal Arbejdsmarkedets Erhvervssikring indhente hos tjenestemandens ansættelsesmyndighed.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Hvis ansættelsesmyndighederne ikke kan oplyse et konkret bidrag anvendes bidrag svarende til 1. pkt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="iddd7c031b-cb7b-4f59-877a-6372e9e96c9a">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Genoptages en afgørelse om erstatning for erhvervsevnetab efterarbejdsskadesikringslovens § 41, vil Arbejdsmarkedets Erhvervssikring skulle tage stilling til, om årslønnen skal fastsættes efter arbejdsskadesikringslovens § 24, stk. 1, eller stk. 2, nr. 13, i forhold til de konkrete omstændigheder, der foreligger på tidspunktet for afgørelsen af genoptagelsessagen.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Træffes der en afgørelse om ændret årsløn, finder denne årsløn anvendelse fra den nye afgørelse herom.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Tilkendes en forhøjet erstatning med bagudrettet virkning efter arbejdsskadesikringslovens § 41, finder den nye årsløn også anvendelse.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id31f0b1f1-7e17-436e-b818-20b60e1fabbc">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Anvendes arbejdsskadesikringslovens 24, stk. 2, nr. 13, som følge af stk. 1, nr. 3, sidste pkt., skal dette fremgå af afgørelsen om årsløn.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id908f390d-b02a-4b3a-9478-1831f30e15bb">
+            <Linea>
+              <Char formaChar="Italic">Tilskadekomne er omfattet af to eller flere bestemmelser efter arbejdsskadesikringslovens § 24, stk. 2, jf. arbejdsskadesikringslovens § 24, stk. 5</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idfb7ae9bc-853d-4953-84bd-0cd952735bf9" localId="21">
+            <Explicatus>§ 21.</Explicatus>
+            <Stk id="idc725dc50-247b-4360-8085-47718ed7e0f8">
+              <Exitus>
+                <Linea>
+                  <Char>I vurderingen af, hvilken bestemmelse efter arbejdsskadesikringslovens § 24, stk. 2, der bedst afspejler tilskadekomnes erhvervsmæssige situation på tidspunktet for arbejdsskadens indtræden, jf. arbejdsskadesikringslovens § 24, stk. 5, 1. pkt., tages der hensyn til</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id626989af-9d00-4306-9bb4-9b18b9ca4df8">
+                <Index>
+                  <Indentatio id="id1e6b67a3-db97-466a-8e3f-aa4300a130d4" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>erhvervsmæssige forhold, herunder ansættelsesvilkår, arbejdsfunktioner, lønniveau, og faktiske samlede indkomster ved arbejde ved arbejdsskadens indtræden og i de sidste 5 år forud for arbejdsskaden, og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idf6f4c9f5-c70d-4e50-a8bf-4b9da5ac2d5e" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>udsigt til fremtidig beskæftigelse efter arbejdsskaden, hvis arbejdsskaden ikke var indtrådt.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id1add2923-5953-4742-a40e-0e64bb17ae36" localId="22">
+            <Explicatus>§ 22.</Explicatus>
+            <Stk id="idaa673203-f5c9-4e1d-86e6-6e64c99cca1e">
+              <Exitus>
+                <Linea>
+                  <Char>Er tilskadekomne på skadestidspunktet samtidig omfattet af to eller flere bestemmelser i arbejdsskadesikringslovens § 24, stk. 2, og er det ikke muligt, at fastslå, hvilken bestemmelse, der bedst afspejler tilskadekomnes situation, kan årslønnen fastsættes på baggrund af en kombination af to eller flere bestemmelser i arbejdsskadesikringslovens § 24, stk. 2, i helt særlige situationer.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Den faktiske samlede indkomst, herunder omregnet indkomst eller standardtakster m.v. fra forskellige perioder og forskellige bestemmelser i arbejdsskadesikringslovens § 24, stk. 2, kan kombineres på baggrund af kriterierne i § 22, nr. 1 og 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="ida7423fbf-3241-4065-b5ad-4712d201e487">
+            <Linea>
+              <Char formaChar="Italic">Standardsatser</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id05d7f18a-ba26-42e4-a4fa-94fc422dd6b7" localId="23">
+            <Explicatus>§ 23.</Explicatus>
+            <Stk id="id13711455-34f0-469a-bdfe-12ef23592d81">
+              <Exitus>
+                <Linea>
+                  <Char>Det er standardsatserne i skadeåret, der skal anvendes.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id3776be68-b23e-4197-88dd-e9e0a5362ea7">
+            <Linea>
+              <Char formaChar="Italic">Ikrafttrædelses- og overgangsbestemmelser</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id29e0909a-4cef-4813-bd0f-bfb85a6ecd81" localId="24">
+            <Explicatus>§ 24.</Explicatus>
+            <Stk id="id1fc93f6e-51c9-48c0-9a52-c85f095aba7c">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. juli 2025.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id110a4d76-b7cf-4111-9945-9624340367c2">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen finder, jf. dog stk. 3, anvendelse i sager om:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id524c29ac-9e29-4f79-a7e2-7919ca4a39fe">
+                <Index>
+                  <Indentatio id="id3a34008e-c049-4e74-a5b2-0ce62591afa6" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Ulykker, der indtræder den 1. juli 2024 eller senere.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id6028016f-8421-4a74-bc38-0958e54061e9" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Erhvervssygdomme, der anmeldes den 1. juli 2024 eller senere.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id1eecc9ab-06c5-4358-bda0-5e5e36575580">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>I sager om arbejdsulykker, der er indtrådt før den 1. juli 2024, og erhvervssygdomme, der er anmeldt før den 1. juli 2024 finder bekendtgørelsen anvendelse ved fastsættelse af uddannelsesgodtgørelse efter arbejdsskadesikringslovens § 18 b, samt ved afgørelser om erstatning for tab af erhvervsevne efter arbejdsskadesikringslovens §§ 17 og 17 a, der træffes samtidig med eller efter en afgørelse om tilkendelse af uddannelsesgodtgørelse.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Bestemmelsen gælder ikke for afgørelser om tab af erhvervsevne for perioder før 1. januar 2024.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idfdc071c7-66f9-441f-bbd5-96f0175bb271">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelse nr. 1238 af 27. november 2024 om fastsættelse af årsløn efter arbejdsskadesikringsloven ophæves.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id4c59f25d-8bd3-4910-9bb5-adff6313035c">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

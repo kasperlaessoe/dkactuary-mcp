@@ -1,0 +1,1365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="ide38e26ae-9088-4b82-8bfe-d985f177e8ad" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/LBKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="ida7efb98d-7d7b-432d-9308-0804700d4509">
+    <DocumentType>LBK H#LOKDOK03</DocumentType>
+    <Rank>A</Rank>
+    <AccessionNumber>A20250108029</AccessionNumber>
+    <DocumentId>AA013261</DocumentId>
+    <UniqueDocumentId>232431</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse af lov om erstatningsansvar</DocumentTitle>
+    <Year>2025</Year>
+    <DiesSigni>2025-08-30</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2025-09-04</StartDate>
+    <EndDate REFid="submit_1">2026-12-04</EndDate>
+    <Status>Valid</Status>
+    <Number>1080</Number>
+    <PopularTitle>Erstatningsansvarsloven</PopularTitle>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-09-04</DiesEdicti>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Peter Hummelgaard</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Morten Schaumburg-Müller</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2022-0090-4198</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id73c08565-971a-4577-9f84-0452638f2975">
+    <Titel id="id309dbfea-0b27-43d8-b9ea-48ea8b67a170">
+      <Linea>
+        <Char>Bekendtgørelse af lov om erstatningsansvar</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id94049211-d03b-483d-aaa8-aeeff9ee6292">
+    <Indledning id="id9b631873-892f-4753-9935-5e485db9c58d">
+      <Exitus>
+        <Linea>
+          <Char>Herved bekendtgøres lov om erstatningsansvar, jf. lovbekendtgørelse nr. 1070 af 24. august 2018, med de ændringer, der følger af § 3 i lov nr. 1719 af 27. december 2018, § 3 i lov nr. 2200 af 29. december 2020, § 2 i lov nr. 290 af 27. februar 2021, lov nr. 894 af 21. juni 2022, § 1 i lov nr. 895 af 21. juni 2022 og § 7 i lov nr. 1541 af 12. december 2023.</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Bog id="idbab91776-3f95-4b4a-a69e-ffa79556c0bd">
+      <Afsnit id="id8c09599b-3f21-4655-8d8a-b64c3404e3f9" localId="1">
+        <Kapitel id="ide1ca8071-2962-48af-9a0e-b080197e8c3a" localId="1">
+          <Explicatus>Kapitel 1</Explicatus>
+          <Rubrica id="idabf66f57-7fc1-4044-bf5d-14bfb6255210">
+            <Linea>
+              <Char>Erstatning og godtgørelse for personskade og tab af forsørger</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Rubrica id="id330bfef4-f3aa-48b4-9d8d-19735658cd07">
+              <Linea>
+                <Char>Personskade</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id99b60fc5-c0d4-4046-8f77-9d742602cd5a" localId="1">
+              <Explicatus>§ 1.</Explicatus>
+              <Stk id="id4c793bf2-bbda-44fc-bd15-625b92d36a99">
+                <Exitus>
+                  <Linea>
+                    <Char>Den, der er erstatningsansvarlig for personskade, skal betale erstatning for tabt arbejdsfortjeneste, helbredelsesudgifter og andet tab som følge af skaden samt en godtgørelse for svie og smerte.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id74150c6a-49a0-4f8f-a610-dd275ca16faf">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Har skaden fået varige følger, skal der tillige betales godtgørelse for varigt mén samt erstatning for tab eller forringelse af erhvervsevne.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id87795667-87be-4022-8055-4cd58e57d3f9">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Værdien af arbejde i hjemmet ligestilles med erhvervsindkomst.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id1bfb31d9-e4b0-4986-a3af-2c9f3db54410" localId="1a">
+              <Explicatus>§ 1 a.</Explicatus>
+              <Stk id="id2f57df80-8815-4666-b657-dd41c3d026d2">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning for fremtidige helbredelsesudgifter og andet fremtidigt tab som følge af skaden, jf. § 1, stk. 1, fastsættes til et kapitalbeløb, som højst kan udgøre den forventede gennemsnitlige årlige udgift ganget med 10.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Er der tale om varige løbende udgifter, finder § 4, stk. 2, tilsvarende anvendelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id40068c82-0550-4ac9-a752-2f8f4862e69e">
+              <Linea>
+                <Char>Tabt arbejdsfortjeneste</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id3944a292-b04e-4c22-8f5b-8f7c7e832b72" localId="2">
+              <Explicatus>§ 2.</Explicatus>
+              <Stk id="id35183fa5-2f54-440f-a436-c48f198b83c5">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning for tabt arbejdsfortjeneste ydes, indtil skadelidte kan begynde at arbejde igen.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Må det antages, at skadelidte vil lide et erhvervsevnetab på 15 pct. eller derover, ydes erstatning indtil det tidspunkt, hvor det er muligt midlertidigt eller endeligt at skønne over skadelidtes fremtidige erhvervsevne.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ide33cc224-899c-48b7-8921-3cc8b6aee184">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>I erstatningen fradrages løn under sygdom, dagpenge fra arbejdsgiver eller kommunalbestyrelsen, erstatning i henhold til en midlertidig afgørelse om erstatning for erhvervsevnetab efter lov om arbejdsskadesikring, i det omfang denne erstatning dækker en periode, hvor der også tilkommer skadelidte erstatning for tabt arbejdsfortjeneste, og forsikringsydelser, der har karakter af en virkelig skadeserstatning, samt lignende ydelser til den skadelidte.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>I erstatningen fradrages endvidere uddannelsesgodtgørelse, jf. § 18 b i arbejdsskadesikringsloven, i det omfang godtgørelsen dækker en periode, hvor der også tilkommer skadelidte erstatning for tabt arbejdsfortjeneste.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="ide2b7e20c-7752-4144-9394-a93ed3296186">
+              <Linea>
+                <Char>Svie og smerte</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idaacc2f6b-52c5-4893-87b0-5707169548a5" localId="3">
+              <Explicatus>§ 3.</Explicatus>
+              <Stk id="id02a158d3-5178-4ff3-923a-3e28efcaa6a2">
+                <Exitus>
+                  <Linea>
+                    <Char>Godtgørelse for svie og smerte udgør 130 kr. for hver dag, den skadelidte er syg.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Der kan i særlige tilfælde ydes godtgørelse for svie og smerte, selv om skadelidte ikke er syg.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Godtgørelsen kan ikke overstige 50.000 kr.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id3bdc2351-aa5d-4aca-ba22-fd04f81494ff">
+              <Linea>
+                <Char>Varigt mén</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idfbebe24f-4e3d-4414-8dc3-2edde4221d1d" localId="4">
+              <Explicatus>§ 4.</Explicatus>
+              <Stk id="id209badf9-d541-4c53-aa9a-eb05a04d0032">
+                <Exitus>
+                  <Linea>
+                    <Char>Godtgørelse for varigt mén fastsættes til et kapitalbeløb, der beregnes under hensyn til skadens medicinske art og omfang og de forvoldte ulemper i skadelidtes personlige livsførelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Godtgørelsen udgør ved en méngrad på 100 pct. 573.500 kr. Ved lavere méngrader nedsættes beløbet forholdsmæssigt.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>I særlige tilfælde kan méngodtgørelsen fastsættes til et højere beløb, dog højst 687.500 kr. Ved en méngrad på under 5 pct. ydes ingen godtgørelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idfdc1d5c0-5705-4d5b-8e7c-9e2e636135c6">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Var skadelidte ved skadens indtræden fyldt 40 år, nedsættes godtgørelsen med 1 pct. for hvert år, skadelidte var ældre end 39 år ved skadens indtræden.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Var skadelidte fyldt 60 år, nedsættes godtgørelsen med yderligere 1 pct. for hvert år, skadelidte var ældre end 59 år ved skadens indtræden.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Godtgørelsen nedsættes dog ikke yderligere efter det fyldte 69. år.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id3165eec4-bfd1-4a80-9baa-93c8b542f56a">
+              <Linea>
+                <Char>Erhvervsevnetab</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id2f95d8e7-0a22-43b7-9fb0-35f3c939042a" localId="5">
+              <Explicatus>§ 5.</Explicatus>
+              <Stk id="id1214ea69-415c-425b-9032-d06825654ac6">
+                <Exitus>
+                  <Linea>
+                    <Char>Har en personskade medført varig nedsættelse af skadelidtes evne til at skaffe sig indtægt ved arbejde, tilkommer der skadelidte erstatning for tab af erhvervsevne.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id0e75d4ff-e0a8-4c51-a9bf-40ea601e00c0">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Ved bedømmelsen af erhvervsevnetabet tages hensyn til skadelidtes muligheder for at skaffe sig indtægt ved sådant arbejde, som med rimelighed kan forlanges af den pågældende efter dennes evner, uddannelse, alder og muligheder for erhvervsmæssig omskoling og genoptræning eller lignende.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id3c2b6c7b-38ff-478f-a7f7-f7bd9bdad29e">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Skadelidtes erhvervsevnetab beregnes i procent (erhvervsevnetabsprocenten).</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Der ydes ikke erstatning, såfremt erhvervsevnetabet er mindre end 15 pct.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id56a4c9ad-1cf8-44f0-9c5f-50d4179dfc8e" localId="6">
+              <Explicatus>§ 6.</Explicatus>
+              <Stk id="id3f7d25aa-8ba2-45a6-a037-0e5c4e074f92">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatningen fastsættes til et kapitalbeløb, der udgør skadelidtes årsløn, jf. § 7, ganget med erhvervsevnetabsprocenten, jf. § 5, stk. 3, og herefter ganget med 10.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ida2279034-f61b-4fd8-9ffc-e81f7f792097">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatningen kan højst udgøre 6.020.000 kr.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id5877cbc9-b9ae-4044-b7cd-1e64f2769db6" localId="7">
+              <Explicatus>§ 7.</Explicatus>
+              <Stk id="idc8e538af-c8f3-4380-8be4-f3439f27f660">
+                <Exitus>
+                  <Linea>
+                    <Char>Som årsløn regnes skadelidtes samlede erhvervsindtægt i det år, der går forud for datoen for skadens indtræden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id4c8d52bc-f18c-4d0f-a1ba-722769be3790">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Årslønnen fastsættes dog efter et skøn, når særlige indtægts- eller ansættelsesforhold eller andre særlige forhold har gjort sig gældende.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>For en skadelidt, som er optaget på en gymnasial uddannelse eller på den grundlæggende del af en erhvervsuddannelse, fastsættes årslønnen på baggrund af normalårslønnen i § 8, medmindre der konkret er grundlag for at foretage et skøn i medfør af 1. pkt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id64a20197-a4e7-4bf2-b3f8-ec9514d99937" localId="8">
+              <Explicatus>§ 8.</Explicatus>
+              <Stk id="id38b9b879-0771-4473-b909-6d61685bcd04">
+                <Exitus>
+                  <Linea>
+                    <Char>For en skadelidt, der ved skadens indtræden ikke er fyldt 15 år, fastsættes erstatningen som et kapitalbeløb, der udgør 276.000 kr. ganget med méngraden, jf. § 4, og herefter ganget med 10.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Ved en méngrad på under 5 pct. ydes ingen erstatning.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idab84a453-9d93-459d-bf9f-46b970d31b12" localId="9">
+              <Explicatus>§ 9.</Explicatus>
+              <Stk id="idc3e857ae-b80d-4da7-ad4a-fe881d4e238d">
+                <Exitus>
+                  <Linea>
+                    <Char>Var skadelidte ved skadens indtræden fyldt 30 år, nedsættes erstatningen med 1 pct. for hvert år, skadelidte var ældre end 29 år ved skadens indtræden.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Var skadelidte fyldt 55 år, nedsættes erstatningen med yderligere 2 pct. for hvert år, skadelidte var ældre end 54 år ved skadens indtræden.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Erstatningen nedsættes dog ikke yderligere efter det fyldte 69. år.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="idb25e91bf-408c-4278-8e60-5f18fba009ab">
+              <Linea>
+                <Char>Forelæggelse for Arbejdsmarkedets Erhvervssikring</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idfd13eaf6-2903-478a-b00e-ed05c6fe0f0e" localId="10">
+              <Explicatus>§ 10.</Explicatus>
+              <Stk id="id44be8560-9aeb-4fe6-a477-b640df0e6173">
+                <Exitus>
+                  <Linea>
+                    <Char>Såvel skadelidte som skadevolder kan indhente en udtalelse om spørgsmålet om fastsættelsen af méngraden og erhvervsevnetabet fra Arbejdsmarkedets Erhvervssikring.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Udtalelsen skal så vidt muligt afgives inden 1 år og senest 2 år efter fremsættelsen af anmodningen om en udtalelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Hvis den erhvervsmæssige situation ikke er afklaret, kan Arbejdsmarkedets Erhvervssikring, når der foreligger særlige omstændigheder, afgive en midlertidig udtalelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>I så fald skal det af udtalelsen fremgå, at den er midlertidig.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id5c29e3d3-611e-483d-88dc-3b8f926640df">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Arbejdsmarkedets Erhvervssikrings udtalelse skal begrundes efter forvaltningslovens § 24.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id26eab932-36a7-4b83-a903-e21db1881ec7">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Skadelidte og skadevolder har ret til aktindsigt i Arbejdsmarkedets Erhvervssikrings sag efter forvaltningslovens kapitel 4.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="idbedc937a-9d54-40c4-ad42-7a2d68322b5e">
+              <Linea>
+                <Char>Genoptagelse</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idc8128ea7-f78e-414a-86a0-0f18ccaab8d8" localId="11">
+              <Explicatus>§ 11.</Explicatus>
+              <Stk id="idd9746573-d0ef-4440-9895-fa6b436c8a7f">
+                <Exitus>
+                  <Linea>
+                    <Char>En afsluttet sag om godtgørelse eller erstatning kan på skadelidtes begæring genoptages, hvis sagens faktiske omstændigheder ændrer sig væsentligt i forhold til dem, der blev lagt til grund ved sagens afslutning.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Vurderingen af, om genoptagelse kan ske, skal foretages for hver enkelt erstatningspost for sig, jf. dog stk. 2 og 3.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id62eb6a4d-def5-4ac0-b6b5-e7f665a8ac8a">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis der tidligere er fastsat et erhvervsevnetab på mindst 15 pct., kan der ved en genoptagelse af sagen ikke ydes erstatning for tabt arbejdsfortjeneste.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id9f63c34d-a64a-421a-b345-b87eba50b140">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>En afsluttet sag om godtgørelse eller erstatning kan ikke genoptages alene med henblik på, at der ydes yderligere erstatning for helbredelsesudgifter og andet tab og godtgørelse for svie og smerte.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Hvis sagen genoptages efter stk. 1, kan der dog ydes erstatning for helbredelsesudgifter og andet tab og godtgørelse for svie og smerte, hvis der foreligger væsentlige uforudsete ændringer i helbredstilstanden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id14905799-0d5d-409e-ad57-16ad35e8cbc4">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Under en genoptagelse af sagen finder § 10 tilsvarende anvendelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id0a6c1a7e-8397-45b6-a708-aed7cffeaf64">
+              <Linea>
+                <Char>Tab af forsørger mv.</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id0954a6dc-c460-4e56-993b-d876b2c62d25" localId="12">
+              <Explicatus>§ 12.</Explicatus>
+              <Stk id="id4014ddc1-ea58-4a7a-a22d-66523e9fd6da">
+                <Exitus>
+                  <Linea>
+                    <Char>Den, som er erstatningsansvarlig for en andens død, skal betale erstatning for rimelige begravelsesudgifter og erstatning til den, som ved dødsfaldet har mistet en forsørger.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Forsørgelse omfatter også værdien af afdødes arbejde i hjemmet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id90660359-29e3-47fb-97e7-392483dc6f6b">
+              <Linea>
+                <Char>Erstatning til ægtefælle eller samlever</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idf431aa8a-dbd6-44fa-9eda-519aea6d4579" localId="13">
+              <Explicatus>§ 13.</Explicatus>
+              <Stk id="id41b5c2c1-48b4-4625-933f-0a0c069060bf">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning for tab af forsørger til ægtefælle eller samlever udgør 30 pct. af den erstatning, som afdøde må antages at ville have opnået ved et fuldstændigt tab af erhvervsevnen, jf. §§ 5-8.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Erstatningen udgør dog mindst 644.000 kr., medmindre der foreligger særlige omstændigheder.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ideeb803ca-d404-4eb9-876d-6faf007da9d7">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Var forsørgeren fyldt 30 år, nedsættes erstatningen efter reglerne i § 9.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="ida899eea8-9790-42f7-bbac-5d9b1cab5b3f">
+              <Linea>
+                <Char>Forsørgertabserstatning til børn</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idf5630c43-a76d-4a11-8b44-c5b51608bd3d" localId="14">
+              <Explicatus>§ 14.</Explicatus>
+              <Stk id="id0a8fa3e0-69cf-4c13-ab34-1d2ecd9cd42d">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning for tab af forsørger til efterlevende børn fastsættes til et beløb, der svarer til summen af de bidrag til barnets underhold, som afdøde på skadestidspunktet kunne være pålagt efter lov om børns forsørgelse, hvis afdøde havde været bidragspligtig.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Var afdøde eneforsørger, forhøjes erstatningen med 100 pct.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="idd33a0316-fcf8-4cd1-99d8-f962c5a2819e">
+              <Linea>
+                <Char>Overgangsbeløb</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id350449e6-f208-4ea1-87d2-7c0561ef4fae" localId="14a">
+              <Explicatus>§ 14 a.</Explicatus>
+              <Stk id="id8ea062b2-b5c7-4a5c-b96c-ede8961c8597">
+                <Exitus>
+                  <Linea>
+                    <Char>Der tilkommer den efterlevende ægtefælle eller samlever et overgangsbeløb, der udgør 108.000 kr. Efterlader afdøde sig ikke ægtefælle eller samlever, kan overgangsbeløbet tilkendes en anden efterladt person, når særlige omstændigheder taler derfor.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Udbetales der overgangsbeløb, kan den pågældende ikke tillige kræve erstatning for begravelsesudgifter.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id56839e9a-9f45-43ca-a047-24c9cf7862dc">
+              <Linea>
+                <Char>Regulering af erstatnings- og godtgørelsesbeløb</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idb9b93a4f-e9cd-49a5-ab0e-2e1fffec0bd2" localId="15">
+              <Explicatus>§ 15.</Explicatus>
+              <Stk id="idd0da61fc-1cc0-46d3-848c-2e637cfc5b38">
+                <Exitus>
+                  <Linea>
+                    <Char>De i § 3, § 4, stk. 1, § 6, stk. 2, § 8, § 13, stk. 1, 2. pkt., og § 14 a nævnte beløb reguleres årligt pr. 1. januar med 2,0 pct. tillagt tilpasningsprocenten for det pågældende finansår, jf. lov om en satsreguleringsprocent.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>De herefter fremkomne beløb afrundes til nærmeste med 500 delelige kronebeløb, for det i § 3, 1. pkt., nævnte beløb dog til nærmeste med 5 delelige kronebeløb.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Reguleringen sker på grundlag af de på reguleringstidspunktet gældende beløb før afrunding.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idb72ccb21-d45e-46c1-bdc7-f149c6d3cc29">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Justitsministeren bekendtgør hvert år, hvilke reguleringer der skal finde sted.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id05535199-3650-4c9f-9231-011cff199017">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning og godtgørelse fastsættes på grundlag af de beløb, der efter stk. 1 var gældende på det tidspunkt, hvor erstatningen og godtgørelsen kunne kræves betalt efter § 16, stk. 1.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Årslønnen efter § 7 og erstatningen efter § 14 reguleres efter reglerne i stk. 1 i perioden mellem skadens indtræden og det tidspunkt, hvor erstatningen og godtgørelsen kunne kræves betalt efter § 16, stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id839e0a9c-f31c-4836-8903-eba4c8dd79d1">
+              <Linea>
+                <Char>Betaling, forrentning og forældelse</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id7e2f1b0c-8103-4143-a4bb-1f32051c19f3" localId="16">
+              <Explicatus>§ 16.</Explicatus>
+              <Stk id="id3cbfc226-a4a1-480e-b22e-24509b774855">
+                <Exitus>
+                  <Linea>
+                    <Char>Godtgørelse og erstatning kan kræves betalt 1 måned efter, at skadevolderen har været i stand til at indhente de oplysninger, der er fornødne til bedømmelse af erstatningens størrelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Er det, forinden endelig opgørelse kan finde sted, givet, at skadevolderen i alt fald skal betale en del af det krævede beløb, kan denne del forlanges udbetalt efter reglerne i 1. pkt. Et sådant udbetalt beløb samt beløb, der er udbetalt som midlertidig erhvervsevnetabserstatning, kan ikke senere kræves tilbagebetalt eller modregnet i andre erstatningsposter.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idfc5dd9d4-a430-419f-8c1f-f3530fb52f83">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Beløbet forrentes fra det tidspunkt, hvor det kan kræves betalt efter stk. 1, med en årlig rente svarende til renten i henhold til rentelovens § 5.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id622b6208-5c61-4411-9168-ccec50b62747">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Krav på godtgørelse og erstatning forældes efter forældelsesloven, medmindre andet følger af særlige bestemmelser om forældelse i anden lov.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Forældelseslovens § 2, stk. 2, finder dog ikke anvendelse på betalingsfristen efter stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="idc7cfc51d-d8bc-4dcd-8262-39c640090332">
+              <Linea>
+                <Char>Regres mod den erstatningsansvarlige</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id98638742-df49-45bf-ac7b-3a48288b0e03" localId="17">
+              <Explicatus>§ 17.</Explicatus>
+              <Stk id="idf6a81514-7b05-46a1-b9d3-751729566e21">
+                <Exitus>
+                  <Linea>
+                    <Char>Ydelser i henhold til den sociale lovgivning, herunder dagpenge, sygehjælp, pension efter den sociale pensionslovgivning og ydelser i henhold til lov om arbejdsskadesikring, som tilkommer en skadelidt eller efterlevende, kan ikke danne grundlag for regreskrav mod den erstatningsansvarlige.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Det samme gælder pensionsydelser, der udbetales af stat, kommune eller i henhold til anden pensionsordning, samt forsikringsydelser uanset forsikringens karakter, jf. § 22, stk. 2.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Sygedagpengeydelser efter sygedagpengeloven kan dog danne grundlag for regreskrav mod den erstatningsansvarlige i medfør af sygedagpengelovens § 78, stk. 1.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>I det omfang der er erstatningsansvar efter reglerne i lov om produktansvar, gælder 1. pkt. ikke i forhold til ydelser i henhold til lov om arbejdsskadesikring.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id9749356a-2b82-4dc5-a6a6-f455d6237fea">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>En arbejdsgiver, der har udbetalt dagpenge eller sygeløn til en skadelidt eller har udbetalt dertil knyttede ydelser, kan gøre regres mod den erstatningsansvarlige i det omfang, arbejdsgiveren har lidt et tab.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id58bca46f-9fe3-4bb3-be2e-ed861db4870c">
+              <Linea>
+                <Char>Overdragelse af erstatnings- og godtgørelseskrav</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id78b3a6fa-5d8f-41d5-a421-b35adf0fa02c" localId="18">
+              <Explicatus>§ 18.</Explicatus>
+              <Stk id="idbf924c0d-4adc-4643-a97e-458b12a3d7b5">
+                <Exitus>
+                  <Linea>
+                    <Char>Krav om erstatning og godtgørelse for personskade og krav om erstatning til den, der har mistet en forsørger, kan ikke overdrages, så længe kravet og dets størrelse ikke er anerkendt eller fastslået af domstolene.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>1. pkt. finder ikke anvendelse på krav om erstatning for tabt arbejdsfortjeneste.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id46a6c24e-301f-4f64-9de5-089546fd2b8c">
+                <Explicatus>Stk. 2-3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>(Ophævet)</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id8e85fa0b-0b35-4439-b227-0b7d9eaceb63" localId="2">
+          <Explicatus>Kapitel 2</Explicatus>
+          <Rubrica id="id7d9acafe-39f4-4c4c-8ba8-b375badef65f">
+            <Linea>
+              <Char>Erstatningsansvar for skade, der er dækket af forsikring</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id9e6d380d-7f69-4c3b-a5bc-cb91a4286db7" localId="19">
+              <Explicatus>§ 19.</Explicatus>
+              <Stk id="idcfa11591-7f12-4cfc-a555-94fec97d5e2e">
+                <Exitus>
+                  <Linea>
+                    <Char>I det omfang en skade er dækket af en tingsforsikring eller en driftstabsforsikring, er der ikke erstatningsansvar.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id57b11b26-0738-4d82-86df-5d5d6fb02269">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Reglen i stk. 1 gælder ikke, såfremt:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="idbd9bae34-ac4e-4a2e-95c0-fbdacfb372fc">
+                  <Index>
+                    <Indentatio id="ide9b8629c-66f0-4553-b4ef-9a897c814d57" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>den erstatningsansvarlige har forvoldt skaden forsætligt eller ved grov uagtsomhed, eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idda48f94e-ddb2-4261-be4a-a5ec355ac833" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>skaden er forvoldt ved udøvelse af offentlig eller erhvervsmæssig virksomhed eller virksomhed, der kan ligestilles hermed.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="id9686e804-f235-45b6-b6a5-b17a2e312f85">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Har en arbejdstager forvoldt en skade, der er dækket af en tingsforsikring, en driftstabsforsikring eller arbejdsgiverens ansvarsforsikring, ifalder arbejdstageren ikke erstatningsansvar, medmindre skaden er forvoldt forsætligt eller ved grov uagtsomhed.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idd94778d3-2b47-4fd7-a0dc-5b5fe18885d5" localId="20">
+              <Explicatus>§ 20.</Explicatus>
+              <Stk id="id2c3c92bf-f885-4f3a-a93e-830771d667ff">
+                <Exitus>
+                  <Linea>
+                    <Char>Staten, en kommune eller en anden offentlig institution, der i almindelighed er selvforsikrer, er stillet, som om forsikring var tegnet, jf. § 19.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id8e5ae71d-a2b7-4108-979a-10add1fd2b94" localId="21">
+              <Explicatus>§ 21.</Explicatus>
+              <Stk id="idc25ce945-d4bb-4454-b178-0c119234ff14">
+                <Exitus>
+                  <Linea>
+                    <Char>§§ 19 og 20 gælder ikke for erstatningsansvar, der er omhandlet i</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="ide4370096-a664-411f-94d0-e9fc02e30c09">
+                  <Index>
+                    <Indentatio id="id5f0ec6e8-e90e-402a-b2e7-0fe2994c1c52" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>færdselslovens regler om ansvar for motordrevne køretøjer, eller som i øvrigt er dækket af den for køretøjet lovpligtige ansvarsforsikring,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="ida948617f-14b9-41d5-bb19-96af27e4dcb0" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>luftfartsloven,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idb766f00c-e92f-4f9c-b589-ce8c48830e92" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>søloven eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id77f5ae97-2337-475f-94af-009dd51b3b5c" formaInd="Nummer">
+                      <Explicatus>4)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>§ 1 a i lov om hæftelse for børns erstatningsansvar og om skærpet erstatningsansvar for anstiftere og ledere af opløb.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id94b256ee-06b0-4158-ad4f-7fdbc44494fe" localId="22">
+              <Explicatus>§ 22.</Explicatus>
+              <Stk id="id33e8cb51-37ed-4ae6-9dee-1c4846d549e9">
+                <Exitus>
+                  <Linea>
+                    <Char>Såfremt der er erstatningsansvar for en skade, der er dækket af en skadesforsikring, indtræder forsikringsselskabet i det omfang, det har betalt erstatning, i den skadelidtes ret mod den erstatningsansvarlige.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id71ff9f30-b459-4034-9820-35435307db4c">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Ved livs-, ulykkes- eller sygeforsikring eller anden personforsikring har selskabet uanset forsikringens karakter intet krav mod den erstatningsansvarlige.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="idfc07f1e7-c1f0-4ea0-8fa2-c80924ed7692" localId="3">
+          <Explicatus>Kapitel 3</Explicatus>
+          <Rubrica id="id7c2c0190-7aa5-4c41-9a9e-35caacd6b981">
+            <Linea>
+              <Char>Forskellige bestemmelser</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Rubrica id="id4ff83cae-2e1b-43cb-9e23-0215fdb3cbb3">
+              <Linea>
+                <Char>Arbejdstagers erstatningsansvar</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idc429afea-0e12-4088-8b42-9f532ca7f599" localId="23">
+              <Explicatus>§ 23.</Explicatus>
+              <Stk id="ida4c433ee-e94b-4bdb-88aa-bbeea7047ee2">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatning, som en arbejdsgiver har måttet udrede som følge af en arbejdstagers uforsvarlige adfærd, kan kun kræves betalt af denne i det omfang, det findes rimeligt under hensyn til den udviste skyld, arbejdstagerens stilling og omstændighederne i øvrigt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id4f182bb2-4a25-4ad1-911c-7d88f7a37501">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Arbejdstagerens erstatningsansvar over for skadelidte kan nedsættes eller bortfalde, hvis det findes rimeligt under hensyn til de i stk. 1 nævnte omstændigheder og til skadelidtes interesse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Erstatning, som arbejdstageren har måttet udrede, kan denne kræve betalt af arbejdsgiveren i det omfang, ansvaret endeligt skal påhvile arbejdsgiveren efter stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id8f4f394e-0575-4ba1-8cd8-0e8b713f3d3b">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bestemmelsen i stk. 1 finder tilsvarende anvendelse på arbejdsgiverens erstatningskrav mod arbejdstageren for skade, denne i øvrigt forvolder arbejdsgiveren i tjenesten.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id2a930024-04a0-4bd2-a279-a0e1e6dca25a">
+              <Linea>
+                <Char>Almindelig lempelsesregel</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id837fb1d9-0e28-41fa-bdd7-c475d2397048" localId="24">
+              <Explicatus>§ 24.</Explicatus>
+              <Stk id="idfee6a578-bac4-4822-8f7b-dfa3022eba0b">
+                <Exitus>
+                  <Linea>
+                    <Char>Erstatningsansvar kan nedsættes eller bortfalde, når ansvaret vil virke urimeligt tyngende for den erstatningsansvarlige, eller når ganske særlige omstændigheder i øvrigt gør det rimeligt.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Ved afgørelsen skal der tages hensyn til skadens størrelse, ansvarets beskaffenhed, skadevolderens forhold, skadelidtes interesse, foreliggende forsikringer samt omstændighederne i øvrigt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id7f7ebbdc-8650-4883-a4b3-33d83f1af8a3">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Under tilsvarende betingelser som angivet i stk. 1 kan der ses helt eller delvis bort fra skadelidtes medvirken til skaden.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Ved krav om erstatning til den, der har mistet en forsørger, gælder det samme om afdødes medvirken.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="idef953532-f32f-4778-889c-c6ff5841c7fa">
+              <Linea>
+                <Char>Børns erstatningsansvar mv.</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idd5cc96e6-c0fd-46e2-8905-21ff2fb45cc4" localId="24a">
+              <Explicatus>§ 24 a.</Explicatus>
+              <Stk id="idab616949-befe-4fd5-b803-c8963fdd0e5e">
+                <Exitus>
+                  <Linea>
+                    <Char>Barn under 15 år er erstatningspligtigt for skadegørende handlinger efter samme regler som personer over denne alder.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Dog kan erstatningen nedsættes eller endog helt bortfalde, for så vidt det findes billigt på grund af manglende udvikling hos barnet, handlingens beskaffenhed og omstændighederne i øvrigt, derunder navnlig forholdet mellem den skadegørendes og den skadelidendes evne til at bære tabet og udsigten til, at skaden kan fås godtgjort hos andre.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id292c95b4-557b-4af4-a9ba-5315a8f01b0c" localId="24b">
+              <Explicatus>§ 24 b.</Explicatus>
+              <Stk id="idcbe6312c-897e-43d0-920c-1d90a8bae641">
+                <Exitus>
+                  <Linea>
+                    <Char>En person, som på grund af sindssygdom, hæmmet psykisk udvikling, forbigående sindsforvirring eller lignende tilstand har manglet evnen til at handle fornuftmæssigt, er erstatningspligtig for skadegørende handlinger efter samme regler som sjælssunde personer.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Dog kan erstatningen nedsættes eller endog helt bortfalde, for så vidt det findes billigt under hensyn til personens sindstilstand, handlingens beskaffenhed eller omstændighederne i øvrigt, derunder navnlig forholdet mellem den skadegørendes og den skadelidendes evne til at bære tabet og udsigten til, at skaden kan fås godtgjort hos andre.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idd0627703-76c8-4d4f-aeb6-44825dc8026d">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Har den skadegørende ved misbrug af beruselsesmidler eller på lignende måde forbigående hensat sig i en sindstilstand som ovenfor nævnt, er en lempelse i erstatningsansvaret udelukket.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id52d425f2-7692-4485-b97b-f97c1f699a10">
+              <Linea>
+                <Char>Flere erstatningsansvarlige</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="id2b7301cb-2303-4855-a91b-b8c705913847" localId="25">
+              <Explicatus>§ 25.</Explicatus>
+              <Stk id="id81a1d74b-fa24-4eb3-ae15-db68531d2191">
+                <Exitus>
+                  <Linea>
+                    <Char>Den indbyrdes fordeling af erstatningsbyrden mellem flere solidarisk erstatningsansvarlige foretages efter, hvad der under hensyn til ansvarets beskaffenhed og omstændighederne i øvrigt må anses for rimeligt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idc1645a2c-6c92-4d62-acb9-f7d246b5fda2">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er en eller flere af de erstatningsansvarlige dækket af en ansvarsforsikring, gælder § 19, stk. 1 og 2, og § 21.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>I de tilfælde, der er nævnt i § 19, stk. 2, nr. 1 og 2, og § 21, kan der ved den indbyrdes fordeling af erstatningsbyrden mellem skadevolderne tages hensyn til foreliggende ansvarsforsikringer.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>§ 20 finder tilsvarende anvendelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id5e4c7f2d-1d81-478a-a375-356fe9277006">
+              <Linea>
+                <Char>Godtgørelse for tort</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idc0b157a8-9d29-4839-ac13-272b85eb24b4" localId="26">
+              <Explicatus>§ 26.</Explicatus>
+              <Stk id="id3d15a7e4-b2ea-43b3-b209-12425a8ee13e">
+                <Exitus>
+                  <Linea>
+                    <Char>Den, der er ansvarlig for en retsstridig krænkelse af en andens frihed, fred, ære eller person, skal betale den forurettede godtgørelse for tort.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id08e341c7-e24a-4050-8718-874a6c080f7f">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Ved fastsættelsen af godtgørelsen kan det tillægges vægt, at krænkelsen er begået ved en forbrydelse, der har indebåret en overtrædelse af bestemmelser i straffelovens kapitel 23 eller 24, herunder at krænkelsen er begået over for en person under 18 år.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Det samme gælder, hvis krænkelsen er begået ved en forbrydelse, der har indebåret en overtrædelse af bestemmelserne i straffelovens kapitel 27.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Dette gælder dog ikke de overtrædelser, der er nævnt i straffelovens §§ 266-266 b.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Ved fastsættelsen af godtgørelsen kan det tillige tillægges vægt, at krænkelsen er en digital seksuel krænkelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idc479dc66-1eba-4571-999a-1e14b733be1b">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Ved fastsættelsen af godtgørelsen skal alle digitale seksuelle krænkelser, der er begået uafhængigt af hinanden, vurderes selvstændigt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="iddc730ee3-e94b-403a-ad9e-1ab8acf18ca3">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Selv om der ikke er lidt tort, skal den, der er ansvarlig for en retsstridig krænkelse af en anden, dog betale den forurettede en godtgørelse, såfremt krænkelsen er begået ved en forbrydelse, der har indebåret et særlig groft angreb mod en andens person eller frihed.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Det samme gælder særlig grove krænkelser mod en andens fred eller ære.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id3b8c6c7e-d7de-4b86-af93-2c92d88821c0">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>§ 18, 1. pkt., finder tilsvarende anvendelse på godtgørelse efter stk. 1-4 og på godtgørelse efter § 26 a.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id84a29c7f-8d55-4b5e-866c-b177cfef3d95">
+              <Linea>
+                <Char>Godtgørelse til efterladte</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idc72bce61-8c0a-4ba9-a104-600027c7a48a" localId="26a">
+              <Explicatus>§ 26 a.</Explicatus>
+              <Stk id="id4990693f-b981-4a43-b071-9f18437504ed">
+                <Exitus>
+                  <Linea>
+                    <Char>Den, der forsætligt eller ved grov uagtsomhed forvolder en andens død, kan pålægges at betale en godtgørelse til efterlevende, der havde en særlig nær tilknytning til den afdøde.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id8e2231cb-2978-41b3-aeab-6aeedc90583e">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Ved vurderingen af, om der skal betales godtgørelse efter stk. 1, og ved fastsættelsen af godtgørelsens størrelse, skal der lægges særlig vægt på karakteren af skadevolderens handling og på den lidelse eller krænkelse, som må antages at være påført den eller de efterlevende.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+          <ParagrafGruppe>
+            <Rubrica id="id6c83f566-6240-4faa-af00-e0519d2ed714">
+              <Linea>
+                <Char>Fravigelse af lovens regler</Char>
+              </Linea>
+            </Rubrica>
+            <Paragraf id="idcf347054-0d33-4ead-93ae-2ca13a7d9bfe" localId="27">
+              <Explicatus>§ 27.</Explicatus>
+              <Stk id="id43a4c95a-e203-4add-b91c-c00d5cfea13a">
+                <Exitus>
+                  <Linea>
+                    <Char>Aftaler om fravigelse af reglerne i §§ 1-16, § 24, stk. 2, og §§ 26 og 26 a, der er indgået inden en skades indtræden, er ugyldige, såfremt fravigelsen er til ugunst for den erstatningsberettigede.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idd08e49f5-f7dd-411b-9bca-a945a5272fe6">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Aftaler om fravigelse af § 17, stk. 1, § 19, stk. 1 og 3, § 20, § 22, stk. 2, § 23, § 24, stk. 1, § 24 a, § 24 b, stk. 1, og § 25, der er indgået inden en skades indtræden, er ugyldige, såfremt fravigelsen er til ugunst for den erstatningsansvarlige.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Reglen i § 25 kan dog fraviges for skader, der forvoldes ved udøvelse af offentlig eller erhvervsmæssig virksomhed eller virksomhed, der kan ligestilles hermed.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="iddbc3a37b-4fbe-4d7f-b656-e7bb80390ffe" localId="4">
+          <Explicatus>Kapitel 4</Explicatus>
+          <Rubrica id="id181291ab-ad50-4e11-a7d3-9cb812f2df1e">
+            <Linea>
+              <Char>Ikrafttrædelsesbestemmelser mv.</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="idca0c2910-2429-4c43-adf8-ead5bec1d372" localId="28">
+              <Explicatus>§ 28.</Explicatus>
+              <Stk id="id1c37de74-074c-4196-bacf-c20aa67a4724">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven træder i kraft den 1. oktober 1984 og finder anvendelse på erstatningsansvar for skader, der indtræder efter lovens ikrafttræden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id2ceae266-ee41-48e0-a4e2-37f9c9d9ddab" localId="29">
+              <Explicatus>§ 29.</Explicatus>
+              <Stk id="idcba248d0-990b-47c6-bbea-77ba8c141f45">
+                <Exitus>
+                  <Linea>
+                    <Char>Følgende lovbestemmelser ophæves:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="id97b6b5f6-8335-41ae-8eee-4807b9694576">
+                  <Index>
+                    <Indentatio id="id0f9ac5c3-bf8d-4d24-b6f5-711b6f1883e1" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>§ 25 i lov nr. 129 af 15. april 1930 om forsikringsaftaler.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idf8e7c067-0680-42b4-9eac-311f2221e3ba" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>§ 15 i lov om ikrafttræden af borgerlig straffelov mm., jf. lovbekendtgørelse nr. 277 af 30. juni 1965.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id9ba3eda6-ae84-4d6b-a271-9a60d07cf70d" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>§ 14, stk. 3, 2. pkt., i arveloven, jf. lov nr. 215 af 31. maj 1962.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id45ee680d-dd63-41ee-ad57-ad43a883a02e" formaInd="Nummer">
+                      <Explicatus>4)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>§ 53, stk. 3, 2. pkt., i sømandsloven, jf. lov nr. 420 af 13. juni 1973.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="iddad34f7a-acee-4c6e-8933-58101b46050a" formaInd="Nummer">
+                      <Explicatus>5)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>§ 67, 2. pkt., i søloven, jf. lovbekendtgørelse nr. 353 af 1. juli 1974.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id51afe76b-9714-4274-b4c8-7c9f49c3771d" localId="30">
+              <Explicatus>§ 30.</Explicatus>
+              <Stk id="idd62e014b-348e-43df-84fc-d035a5006cb0">
+                <Exitus>
+                  <Linea>
+                    <Char>(Udelades)</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idd92202fa-c176-43e9-802b-faa730e565c8" localId="31">
+              <Explicatus>§ 31.</Explicatus>
+              <Stk id="idc7504484-8a19-41df-a697-d08dcc612972">
+                <Exitus>
+                  <Linea>
+                    <Char>(Udelades)</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id227b9a85-8a27-4528-985c-f630bacf27b8" localId="32">
+              <Explicatus>§ 32.</Explicatus>
+              <Stk id="id16a9e396-b57b-4b43-ad68-68111a3c9d1e">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven gælder ikke for Færøerne og Grønland, men kan ved kgl. anordning sættes i kraft for disse landsdele med de afvigelser, som de særlige færøske og grønlandske forhold tilsiger.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+      </Afsnit>
+    </Bog>
+    <Ikraft id="id8191fc51-c1a4-4612-b3f4-7364538a62fd">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 1719 af 27. december 2018 (Freds- og ærekrænkelser m.v.)</Char>
+        </Linea>
+        <Nota id="id9ac8dfe9-8698-4175-9029-1bb5c67c2c38">
+          <Explicatus>1)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 26, stk. 2.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="idae232979-1d36-4a15-8a1d-6ffae8f2fd5d" localId="5">
+        <Explicatus>§ 5</Explicatus>
+        <Stk id="id92bab491-7392-49fa-8c1c-ef410477df22">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2019.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id7faaf74f-464c-49a3-9f0c-0873c4df0f4f">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovens § 1, § 2, nr. 2 og 3, og § 3 finder ikke anvendelse i forhold til handlinger begået før lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="idf276bc13-fa66-4481-bd95-236b427a3984">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 2200 af 29. december 2020 (Anmeldelse af arbejdsulykker, opdatering af kapitaliseringsfaktorer m.v.)</Char>
+        </Linea>
+        <Nota id="id992f2eef-6b0b-42fb-abb9-228ff89a64f4">
+          <Explicatus>2)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 17, stk. 1.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelser:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id0c1b5b4f-3246-49a3-a3aa-d7c570a84458" localId="4">
+        <Explicatus>§ 4</Explicatus>
+        <Stk id="idd875d5d6-1243-49b6-a0de-3eb3715bf35e">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2021, jf. dog stk. 2.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id49c86bf8-6949-4881-b4a1-9b163eb0f816">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+      <IkraftCentreretParagraf id="id68b3f626-6800-4763-b209-ae2b1b9bb559" localId="5_2">
+        <Explicatus>§ 5</Explicatus>
+        <Stk id="id85c985c4-96d4-4b2f-81b6-347a03ee7179">
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id2f1067a5-dc9c-4e87-98cd-6f9e56ebc6c9">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 290 af 27. februar 2021 (Styrket indsats mod farlig kørsel m.v.)</Char>
+        </Linea>
+        <Nota id="id8ed2f993-9821-4fe4-b285-bb4387f5a202">
+          <Explicatus>3)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 26 a, stk. 1.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id54e55d34-7cfd-4fb8-9b4f-4eab61a6ad23" localId="3">
+        <Explicatus>§ 3</Explicatus>
+        <Stk id="id7d41d080-fb2d-4702-b64d-c53fe50fe998">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. marts 2021.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id7fdf3716-4bb6-43ac-9338-0dc4fcd1bb80">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 2 har virkning for lovovertrædelser begået efter lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id804012e5-00b8-426d-b3ca-ba31f47c9c78">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 894 af 21. juni 2022 (Tortgodtgørelse ved digitale seksuelle krænkelser)</Char>
+        </Linea>
+        <Nota id="id324d198e-45b2-485d-9cf3-833983f05a0f">
+          <Explicatus>4)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 26, stk. 2-5.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id8c86cb36-6fd1-4c73-946f-ff5541227021" localId="2">
+        <Explicatus>§ 2</Explicatus>
+        <Stk id="idb8bc6391-88bf-4f76-a195-c49a35712e20">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. juli 2022.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idbab31035-db0d-4949-b2cb-986e8942b431">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven har ikke virkning for lovovertrædelser begået før lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="ide149a66a-da98-4129-971b-8c6ca419741e">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 895 af 21. juni 2022 (Udvidelse af området for ydelse af krænkelsesgodtgørelse og forenkling af renteberegningen i offererstatningssager)</Char>
+        </Linea>
+        <Nota id="id1ae54fdc-55c7-4b7a-9b16-c92222beb73f">
+          <Explicatus>5)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 26, stk. 4.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="idf6e7090a-5cd1-409b-82c8-d88290c7a13b" localId="3_2">
+        <Explicatus>§ 3</Explicatus>
+        <Stk id="id78f6b90c-c0a8-4b5a-a48e-736ae01f18fe">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. juli 2022.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id21d8b38a-8e73-4690-9e91-d2ff89fd22a0">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 1 har ikke virkning for lovovertrædelser begået før lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id3acef785-adea-42ef-8403-f162524d93e7">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id1652ff8c-2714-45cc-ac15-68c97718b4e5">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 1541 af 12. december 2023 (Et forbedret arbejdsskadesystem og lettere adgang til erstatning i forbindelse med vold på arbejdspladsen)</Char>
+        </Linea>
+        <Nota id="id41db13de-0671-4a07-b3e6-9e5f06bb4c5b">
+          <Explicatus>6)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 2, stk. 2.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelsesbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id3135dfd6-b50c-4a8b-8b6c-2b26f391b447" localId="9">
+        <Explicatus>§ 9</Explicatus>
+        <Stk id="id912fb2d5-c620-4cef-be19-3ff7a53e5fad">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2024, jf. dog stk. 2 og 3.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id74519100-af56-4420-b0f7-62810daddf01">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 1, nr. 1, 3-5, 8, 10, 14, 16, 19-28, 34, 35 og 37-39, arbejdsskadesikringslovens § 29, stk. 2 og 3, som affattet ved denne lovs § 1, nr. 40, § 1, nr. 41-45, 48, 50, 51, 53, 55, 58 og 61-63, ophævelsen af § 5 i lov om erstatning til tilskadekomne værnepligtige m.fl., jf. denne lovs § 2, nr. 2, og §§ 6 og 7 træder i kraft den 1. juli 2024.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idddf14438-8beb-4a17-9a2d-640760bd3ce7">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id7785473b-e29c-4bac-aac4-8be9d672657c">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

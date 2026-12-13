@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id6fb6dabe-5976-4bb9-b463-29772d80ead6" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id8b08ff4a-0194-4335-a65d-1baf5c8c7fc9">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20260114005</AccessionNumber>
+    <DocumentId>AA015595</DocumentId>
+    <UniqueDocumentId>259581</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om regulering af erstatnings- og godtgørelsesbeløb i henhold til lov om erstatningsansvar</DocumentTitle>
+    <Year>2026</Year>
+    <DiesSigni>2026-12-02</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2026-12-03</StartDate>
+    <EndDate REFid="submit_1">2026-12-04</EndDate>
+    <Status>Valid</Status>
+    <Number>1140</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2026-12-03</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20250108029</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2025-08-30</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om erstatningsansvar</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Nicolai Wammen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Morten Schaumburg-Müller</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2023-07458</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id8ab2f772-04a9-4120-9b85-de39f80c68d4">
+    <Titel id="id92bc7d5c-1caa-448c-b727-97fb52af78b2">
+      <Linea>
+        <Char>Bekendtgørelse om regulering af erstatnings- og godtgørelsesbeløb i henhold til lov om erstatningsansvar</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="idfb87b99f-2f0c-4427-8cf4-0dd1be854bd8">
+    <Indledning id="ideaee4559-2f3f-4771-8696-fc920ff4ab28">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 15, stk. 2, i lov om erstatningsansvar, jf. lovbekendtgørelse nr. 1080 af 30. august 2025, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id558d20f3-e243-4c37-ac53-9301fccaf62d" localId="1">
+      <Kapitel id="ida7806cb8-d207-4650-a7a6-c1bd7443b0a0" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id2722beb7-b8c6-4568-954d-ffcb46b05fdd" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="idbb218486-b829-46e0-9f03-213ba954b244">
+              <Exitus>
+                <Linea>
+                  <Char>Efter § 15, stk. 1, i lov om erstatningsansvar reguleres de i lovens § 3, § 4, stk. 1, § 6, stk. 2, § 8, § 13, stk. 1, 2. pkt., og § 14 a nævnte beløb med 2,0 pct. tillagt tilpasningsprocenten for det pågældende finansår, jf. lov om en satsreguleringsprocent.</Char>
+                </Linea>
+                <Linea>
+                  <Char>De herefter fremkomne beløb afrundes til nærmeste med 500 delelige kronebeløb, for det i § 3, 1. pkt., nævnte beløb dog til nærmeste med 5 delelige kronebeløb.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Reguleringen sker på grundlag af de på reguleringstidspunktet gældende beløb før afrunding.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id5ba8ac79-85e2-48c8-a5f5-99db1743283c">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2027 udgør 0,9, jf. § 2 i bekendtgørelse nr. 701 af 24. august 2026 om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2027.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id22870789-2733-4675-a328-c9ab18273d5f" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="ide8ea6f92-27a1-49f6-9fee-66e8d799e152">
+              <Exitus>
+                <Linea>
+                  <Char>For erstatninger og godtgørelser, der efter erstatningsansvarslovens § 16, stk. 1, kan kræves betalt helt eller delvis i perioden 1. januar 2027 – 31. december 2027, gælder følgende:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id1c6dd864-507b-49bc-ae38-21f816e50308">
+                <Index>
+                  <Indentatio id="id3afd71e5-0583-47bd-a335-a2fbdbc07a46" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 3, 1. pkt., nævnte beløb udgør 255 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id04cf5244-e198-4bff-9dc9-945a66bbf343" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 3, 3. pkt., nævnte beløb udgør 99.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id0e329eaa-0dc3-4f38-a3c8-3541b23c3a0c" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 4, stk. 1, 2. pkt., nævnte beløb udgør 1.135.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idc8574e2e-4f13-45d3-97af-3351160b821c" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 4, stk. 1, 4. pkt., nævnte beløb udgør 1.361.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="ide4ee5fb9-3457-4103-a84d-a33c771c513c" formaInd="Nummer">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 6, stk. 2, nævnte beløb udgør 11.918.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id51cbf475-10c4-4a57-823d-6727184c8330" formaInd="Nummer">
+                    <Explicatus>6)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 8 nævnte beløb udgør 546.500 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idb08e4c1c-0ad8-4cb8-8d91-c1f1955f3dd4" formaInd="Nummer">
+                    <Explicatus>7)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 13, stk. 1, 2. pkt., nævnte beløb udgør 1.275.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id3add6e40-cd2e-4a7c-b2d2-bd2a0f2c595a" formaInd="Nummer">
+                    <Explicatus>8)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Det i lovens § 14 a nævnte beløb udgør 214.000 kr.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idfe742699-2506-431e-9696-a6de7e416bf3" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="ide7616b27-0a5d-472b-9988-dddbcfb1728b">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2027.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id0e612e49-5522-47da-8494-c13ad1422c60">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

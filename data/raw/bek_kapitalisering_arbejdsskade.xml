@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idfac41330-02b8-4748-aab9-3169e818cb09" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2022/05/17/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id88db705a-bbca-400d-aaac-a97f8a8bd4c7">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20240127605</AccessionNumber>
+    <DocumentId>BE010064</DocumentId>
+    <UniqueDocumentId>246184</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om omsætning af løbende erstatning til kapitalbeløb i sager om arbejdsskader</DocumentTitle>
+    <Year>2024</Year>
+    <DiesSigni>2024-11-28</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2024-11-29</StartDate>
+    <EndDate REFid="submit_1">2026-07-17</EndDate>
+    <Status>Valid</Status>
+    <Number>1276</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2024-11-29</DiesEdicti>
+    <EuReferences>31979L0007</EuReferences>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20000094329</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2000-10-16</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om sikring mod følger af arbejdsskade</Ref_Text>
+    <Concerns id="concerns_2" />
+    <Ref_Accn REFid="concerns_2">A20260066729</Ref_Accn>
+    <Ref_Af REFid="concerns_2">2026-07-08</Ref_Af>
+    <Ref_Text REFid="concerns_2">Bekendtgørelse af lov om arbejdsskadesikring</Ref_Text>
+    <Subject>arbejdsskade</Subject>
+    <Subject>arbejdsskadeområde</Subject>
+    <Subject>erstatning</Subject>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Ane Halsboe-Jørgensen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Lotte Manniche Groth-Andersen</Signature>
+    <PlaceOfSignature>Beskæftigelsesministeriet</PlaceOfSignature>
+    <JournalNumber>Beskæftigelsesmin.,\n Arbejdstilsynet, j.nr. 2024-75928</JournalNumber>
+    <Ministry>Beskæftigelses- og Ligestillingsministeriet</Ministry>
+    <AdministrativeAuthority>Arbejdstilsynet</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="id64d1cf0b-4a61-4770-9a8d-340ab6b1fd91">
+    <Titel id="id14ca6722-d901-4f0a-b077-0c1e436e610c">
+      <Linea>
+        <Char>Bekendtgørelse om omsætning af løbende erstatning til kapitalbeløb i sager om arbejdsskader</Char>
+      </Linea>
+      <Nota id="ida87c23b8-5ca5-4950-b67d-e33ae541dc4d" formaNo="EU">
+        <Explicatus>1)</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Bekendtgørelsen gennemfører dele af Rådets direktiv 79/7 EØF af 19. december 1978 om gradvis gennemførelse af princippet om ligebehandling af mænd og kvinder med hensyn til social sikring, EF-Tidende 1979, nr. L 6, side 24.</Char>
+          </Linea>
+        </Exitus>
+      </Nota>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id0b1de3af-5b82-45c5-8bbd-769458162760">
+    <Indledning id="iddd959840-bea3-4750-9a5b-4972215a8701">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 15, stk. 7, og § 27, stk. 4, 5. pkt., i lov om arbejdsskadesikring, jf. lovbekendtgørelse nr. 919 af 25. juni 2024, og § 43, stk. 2, 2. pkt., i lov om sikring mod følger af arbejdsskade, jf. lovbekendtgørelse nr. 943 af 16. oktober 2000, fastsættes efter indstilling fra bestyrelsen for Arbejdsmarkedets Erhvervssikring:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="idb38aa97e-92c8-4373-9d76-7499d6e6e4b2" localId="1">
+      <Kapitel id="id7e3adc70-547b-47e5-be78-b586e14dbadb" localId="1" />
+      <Kapitel id="id1c7392ca-0a6c-45d9-bbf8-0ff76117893b" localId="1">
+        <Explicatus>Kapitel 1</Explicatus>
+        <Rubrica id="id48fb879e-b506-4a46-a559-2802d5e8a7a8">
+          <Linea>
+            <Char>Indledning</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="idceef5821-6eeb-4dc3-a184-147d900ffe76" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="idf98179c5-48da-4d00-ada3-e29104caf2c1">
+              <Exitus>
+                <Linea>
+                  <Char>Efter indstilling fra bestyrelsen for Arbejdsmarkedets Erhvervssikring offentliggør beskæftigelsesministeren årligt inden udgangen af oktober måned faktorerne for omsætning af løbende erstatning efter lov om arbejdsskadesikring til kapitalbeløb, der tilkendes og beregnes med virkning fra 1. januar det følgende år (omsætningsåret).</Char>
+                </Linea>
+                <Linea>
+                  <Char>Faktorerne offentliggøres i en vejledning om omsætning af løbende erstatning og permanente fremtidige behandlingsudgifter til kapitalbeløb i sager om arbejdsskader (kapitaliseringsvejledningen).</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="idbc2fb196-41ae-4b39-8667-86fb88634c77" localId="2">
+        <Explicatus>Kapitel 2</Explicatus>
+        <Rubrica id="id08649b7b-75f5-49f1-be54-85abb2b8dac5">
+          <Linea>
+            <Char>Erstatning for tab af erhvervsevne og tab af forsørger</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Rubrica id="id52737588-3d0b-469e-aafb-9df892b6a845">
+            <Linea>
+              <Char>Arbejdsskader indtruffet 1. januar 2021 eller senere</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id789bb7f4-49ae-4038-9589-405adcaaee1f" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id46510e6c-d6ea-4fc3-b226-3b5e5e1e6d9c">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af erhvervsevne, tilkendt efter §§ 17 og 17 a i lov om arbejdsskadesikring, omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den tilskadekomnes alder på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id33393987-a615-4bc1-9615-b314a15476b9">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomnes alder opgjort i år og måneder ligger mellem de aldre, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer for erstatning for tab af erhvervsevne baseret på den tilskadekomnes alder opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id1b5cad21-6e29-4156-b31d-4db128f76402" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id40772706-2cf9-4b36-a10a-2350f86323ba">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af forsørger tilkendt efter § 20, stk. 2, i lov om arbejdsskadesikring omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den efterladtes alder og restperioden af erstatningen på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id960c6529-98ad-4ea9-8125-25d39fc40c10">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når restperioden af erstatningen opgjort i år og måneder ligger mellem de restår, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer baseret på restperioden opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id690230a0-b8fd-4a93-b508-51ce747d4b4c" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="ida084f1e1-4b8e-4921-901f-4382339ef922">
+              <Exitus>
+                <Linea>
+                  <Char>Faktorerne for omsætning af løbende erstatning til kapitalbeløb fastsættes på grundlag af følgende forudsætninger:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id156c5045-5944-42a4-bc7b-58a7e5273cb4">
+                <Index>
+                  <Indentatio id="ida56e5668-8526-46fb-a84c-7e415999005c" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En dødelighed for erstatningsmodtageren fastsat som et simpelt gennemsnit af mænds og kvinders dødelighed som fastsat i Finanstilsynets benchmark for den observerede nuværende dødelighed i året to år før omsætningsåret kombineret med Finanstilsynets benchmark for de forventede fremtidige levetidsforbedringer i året to år før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id2453fe67-2327-466a-9682-094ecee201ed" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En årlig rente, fastsat som et simpelt gennemsnit af de årsgennemsnitlige effektive renter for 30-årige realkreditobligationer i perioden 6 år før omsætningsåret til to år før omsætningsåret.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Der anvendes årsgennemsnit af Finans Danmarks ugentligt opgjorte lange obligationsrente for realkreditobligationer.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id8c8f2860-d4e6-414c-b0b9-6abac7b55e72" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En beskatning af kapitalafkast, fastsat som summen af satserne for bundskatten, jf. lov om indkomstskat for personer m.v. (personskatteloven), den landsgennemsnitlige kommuneskat og den landsgennemsnitlige kirkeskat i året før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="ida6e54748-4a85-4db2-a8db-a5888ca708c6" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En beskatning af løbende erstatning, fastsat som summen af satserne for bundskatten, jf. lov om indkomstskat for personer m.v. (personskatteloven), den landsgennemsnitlige kommuneskat og den landsgennemsnitlige kirkeskat i året før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idfa701d4e-1c9f-46e0-8cd1-1395aba84d48" formaInd="Nummer">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En årlig løntalsregulering af løbende erstatning, fastsat som et simpelt gennemsnit af 2,0 pct. tillagt tilpasningsprocenten, jf. lov om en satsreguleringsprocent, i perioden 4 år før omsætningsåret til og med omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="idf3ae9bb3-1f30-4755-b858-0967fe400c89">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>For hvert år i det 5-årige glidende gennemsnit, jf. stk. 1, nr. 2 og 5, anvendes data for forudsætningen, der er fastsat på det tidspunkt, hvor forudsætningen første gang indgår i det 5-årige glidende gennemsnit.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id9e82d597-895f-451b-895c-5ff597bdb251">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Sker der efterfølgende revisioner af data for forudsætninger, jf. stk. 1, nr. 1-5, anvendes de oprindeligt fastsatte data for forudsætningerne.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id9ad96cb9-5e52-45f5-81ae-e0006464e5c0" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="idea599792-2ea8-4695-a7e0-cbce56162165">
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomnes alder opgjort i år og måneder ligger mellem den højeste alder angivet i kapitaliseringsvejledningens tabel med faktorer for erstatningsophøret svarende til den laveste folkepensionsalder og folkepensionsalderen, jf. lov om social pension, fratrukket 2 år, benyttes mellemliggende faktorer for erstatning for tab af erhvervsevne mellem faktoren for den højeste alder angivet i kapitaliseringsvejledningens tabel med faktorer for erstatningsophøret svarende til den laveste folkepensionsalder og en faktor fastsat efter principperne for beskatning, jf. § 4, nr. 4.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id6d04603a-1e1f-4807-943c-11e342af2221">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomne på tidspunktet for afgørelsen om erstatning for tab af erhvervsevne er 2 år eller mindre fra at nå folkepensionsalderen, jf. i lov om social pension, fastsættes kapitalbeløbet ved at gange den årlige erstatning på afgørelsestidspunktet med en faktor fastsat efter principperne for beskatning, jf. § 4, nr. 4.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det samme gælder tilskadekomne, der har nået folkepensionsalderen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id7f020804-af15-4bd6-b3a3-4c24b19b2dcc">
+            <Linea>
+              <Char>Arbejdsskader indtruffet i perioden 1. januar 2011 til 31. december 2020</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id95ad2362-b86e-4ae9-8df2-6256b1959b1b" localId="6">
+            <Explicatus>§ 6.</Explicatus>
+            <Stk id="id2f9581a4-a35f-418b-add0-8bb8230cb5e5">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af erhvervsevne, tilkendt efter §§ 17 og 17 a i lov om arbejdsskadesikring, omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den tilskadekomnes alder på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id94f8f2fc-51f9-401e-973c-903b78cabbfc">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomnes alder opgjort i år og måneder ligger mellem de aldre, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer for erstatning for tab af erhvervsevne baseret på den tilskadekomnes alder opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id2adcbf8d-4ba6-49f6-adb0-eacaf809f9b7" localId="7">
+            <Explicatus>§ 7.</Explicatus>
+            <Stk id="id0d4b8afa-0949-46dd-a1a4-e12aa5a75ddb">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af forsørger tilkendt efter § 20, stk. 2, i lov om arbejdsskadesikring omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den efterladtes alder og restperioden af erstatningen på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idd1c5c846-b505-41f1-b649-d6a983d0d52a">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når restperioden af erstatningen opgjort i år og måneder ligger mellem de restår, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer baseret på restperioden opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idb9f33c29-85f4-4b61-8a93-84df9d77c134" localId="8">
+            <Explicatus>§ 8.</Explicatus>
+            <Stk id="idd4733d3d-7f69-41c6-a2af-98da68d1d78d">
+              <Exitus>
+                <Linea>
+                  <Char>Faktorerne for omsætning af løbende erstatning til kapitalbeløb fastsættes på grundlag af følgende forudsætninger:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="idb21ee900-bb3b-43e9-bdd0-9b6ea2311d62">
+                <Index>
+                  <Indentatio id="idaeff984a-7a2f-44dd-8d9f-23f41d7f0d00" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En dødelighed for erstatningsmodtageren fastsat som et simpelt gennemsnit af mænds og kvinders dødelighed som fastsat i det tekniske livsgrundlag G82.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="ide2625a09-0d66-461d-86c9-44dae52790bb" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En årlig rente, fastsat som et simpelt gennemsnit af de årsgennemsnitlige effektive renter for 30-årige realkreditobligationer i perioden 6 år før omsætningsåret til to år før omsætningsåret.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Der anvendes årsgennemsnit af Finans Danmarks ugentligt opgjorte lange obligationsrente for realkreditobligationer.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id7dc4a1f0-731b-48fe-b5cc-573b7f5efae3" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En beskatning af kapitalafkast, fastsat som summen af satserne for bundskatten, jf. lov om indkomstskat for personer m.v. (personskatteloven), den landsgennemsnitlige kommuneskat og den landsgennemsnitlige kirkeskat i året før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id691c6913-3260-4d5f-b460-9de9974b1a16" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En beskatning af løbende erstatning, fastsat som summen af satserne for bundskatten, jf. lov om indkomstskat for personer m.v. (personskatteloven), den landsgennemsnitlige kommuneskat og den landsgennemsnitlige kirkeskat i året før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id33d8bb02-2e40-42ae-8c0a-a8cde351114c" formaInd="Nummer">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En årlig løntalsregulering af løbende erstatning, fastsat som et simpelt gennemsnit af 2,0 pct. tillagt tilpasningsprocenten, jf. lov om en satsreguleringsprocent, i perioden 4 år før omsætningsåret til og med omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="idbb116022-e306-497a-b625-101989384aa2">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>For hvert år i det 5-årige glidende gennemsnit, jf. stk. 1, nr. 2 og 5, anvendes data for forudsætningen, der er fastsat på det tidspunkt, hvor forudsætningen første gang indgår i det 5-årige glidende gennemsnit.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id249afda0-a71f-469c-9f8e-f818dad2d7a3">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Sker der efterfølgende revisioner af data for forudsætninger, jf. stk. 1, nr. 2-5, anvendes de oprindeligt fastsatte data for forudsætningerne.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id566778f0-b5df-462a-ac29-1c714c8c7a5c" localId="9">
+            <Explicatus>§ 9.</Explicatus>
+            <Stk id="idee313424-b65c-40ec-9ad0-9a12a70d67dd">
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomnes alder opgjort i år og måneder ligger mellem den højeste alder angivet i kapitaliseringsvejledningens tabel med faktorer for erstatningsophøret svarende til den laveste folkepensionsalder og folkepensionsalderen, jf. lov om social pension, fratrukket 2 år, benyttes mellemliggende faktorer for erstatning for tab af erhvervsevne mellem faktoren for den højeste alder angivet i kapitaliseringsvejledningens tabel med faktorer for erstatningsophøret svarende til den laveste folkepensionsalder og en faktor fastsat efter principperne for beskatning, jf. § 8, nr. 4.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idf444ad18-bfe9-4960-9729-6102f4657423">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomne på tidspunktet for afgørelsen om erstatning for tab af erhvervsevne er 2 år eller mindre fra at nå folkepensionsalderen, jf. lov om social pension, fastsættes kapitalbeløbet ved at gange den årlige erstatning på afgørelsestidspunktet med en faktor fastsat efter principperne for beskatning, jf. § 8, nr. 4.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det samme gælder tilskadekomne, der har nået folkepensionsalderen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idd82457f2-01bc-45fb-ab8f-07462bbb356b">
+            <Linea>
+              <Char>Arbejdsskader indtruffet i perioden 1. juli 2007 til 31. december 2010</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idf0acf36a-5bcb-4b37-93ca-6ac6875d39be" localId="10">
+            <Explicatus>§ 10.</Explicatus>
+            <Stk id="idb7c08ad3-3c41-4885-85f3-9018446f959f">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af erhvervsevne, tilkendt efter §§ 17 og 17 a i lov om arbejdsskadesikring, omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den tilskadekomnes alder på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idc9e19cbb-e77d-4cdc-9650-1dcde0f48516">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomnes alder opgjort i år og måneder ligger mellem de aldre, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer for erstatning for tab af erhvervsevne baseret på den tilskadekomnes alder opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id910452cd-441d-4f33-abdc-9e1c84442b56" localId="11">
+            <Explicatus>§ 11.</Explicatus>
+            <Stk id="idae63e13b-c300-4868-bc1f-a65c3c858c3b">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af forsørger tilkendt efter § 20, stk. 2, i lov om arbejdsskadesikring omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den efterladtes alder og restperioden af erstatningen på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id490117b8-817c-4ffc-9c47-54838d26a5fe">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når restperioden af erstatningen opgjort i år og måneder ligger mellem de restår, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer baseret på restperioden opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idead8a6c3-ac34-4b6e-83a9-c18ac46766b4" localId="12">
+            <Explicatus>§ 12.</Explicatus>
+            <Stk id="idd3067c9f-4415-4e15-8a0d-32f4de13850d">
+              <Exitus>
+                <Linea>
+                  <Char>Faktorerne for omsætning af løbende erstatning til kapitalbeløb fastsættes på grundlag af følgende forudsætninger:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id26ad14af-e530-4068-8397-cf5e95ac9adf">
+                <Index>
+                  <Indentatio id="id8d75b559-57e8-43eb-92fe-3ad1de053142" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En dødelighed for erstatningsmodtageren fastsat som et simpelt gennemsnit af mænds og kvinders dødelighed som fastsat i det tekniske livsgrundlag G82.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idc8b45250-3d7d-408b-a77f-f9031f1af5ed" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En årlig rente på 5,25 pct. fastsat som gennemsnittet af de af Nationalbanken opgjorte årsgennemsnitlige effektive renter for 30-årige realkreditobligationer for årene 2004 til 2008.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idebd77029-e48f-43d3-939a-6221e21fa08d" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En beskatning af kapitalafkast på 38,59 pct., fastsat som summen af satserne for indkomståret 2009 for bundskatten (5,04 pct.), jf. lov om indkomstskat for personer mv. (personskatteloven), sundhedsbidraget (8,0 pct.), den landsgennemsnitlige kommuneskat (24,82 pct.) og den landsgennemsnitlige kirkeskat (0,73 pct.).</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="iddbcdd847-a149-485a-b924-eac97257acdb" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En beskatning af løbende ydelse på 41,59 pct., fastsat som gennemsnittet af henholdsvis summen af satserne for bundskatten (5,04 pct.), jf. lov om indkomstskat for personer mv. (personskatteloven), sundhedsbidraget (8,0 pct.), den landsgennemsnitlige kommuneskat (24,82 pct.)  og den landsgennemsnitlige kirkeskat (0,73 pct.) og summen af satserne for bundskatten (5,04 pct.) og mellemskatten (6,0 pct.), jf. lov om indkomstskat for personer mv. (personskatteloven), sundhedsbidraget (8,0 pct.), den landsgennemsnitlige kommuneskat (24,82 pct.) og den landsgennemsnitlige kirkeskat (0,73 pct.).</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id1693c805-50d0-48c5-9388-fa523a6e2d12" formaInd="Nummer">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En løntalsregulering af løbende erstatning på 3,12 pct. årligt, fastsat som gennemsnittet af 2,0 pct. tillagt tilpasningsprocenten, jf. lov om en satsreguleringsprocent, for årene 2006 til 2010.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id2505acf0-6906-43ac-97c9-14e598004f5d" localId="13">
+            <Explicatus>§ 13.</Explicatus>
+            <Stk id="idaa97bdd8-ec87-48eb-843d-14e1c0d504ce">
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomnes alder opgjort i år og måneder ligger mellem den højeste alder angivet i kapitaliseringsvejledningens tabel med faktorer for erstatningsophøret svarende til den laveste folkepensionsalder og folkepensionsalderen, jf. lov om social pension, fratrukket 2 år, benyttes mellemliggende faktorer for erstatning for tab af erhvervsevne mellem faktoren for den højeste alder angivet i kapitaliseringsvejledningens tabel med faktorer for erstatningsophøret svarende til den laveste folkepensionsalder og en faktor fastsat efter principperne for beskatning, jf. § 12, nr. 4.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id7a109c04-1bc5-4849-8ad3-9004d3ec8757">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomne på tidspunktet for afgørelsen om erstatning for tab af erhvervsevne er 2 år eller mindre fra at nå folkepensionsalderen, jf. lov om social pension, fastsættes kapitalbeløbet ved at gange den årlige erstatning på afgørelsestidspunktet med en faktor fastsat efter principperne for beskatning, jf. § 12, nr. 4.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det samme gælder tilskadekomne, der har nået folkepensionsalderen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id94dd8bce-bcdf-4e94-93ec-be4972637024">
+            <Linea>
+              <Char>Ulykker indtrådt i perioden 1. januar 2004 til 30. juni 2007 og erhvervssygdomme anmeldt i tiden 1. januar 2005 til 30. juni 2007</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idea61d0e8-db9e-46f9-b397-ca0c908f1c08" localId="14">
+            <Explicatus>§ 14.</Explicatus>
+            <Stk id="idb15c66f4-5525-4841-9eb2-409d025ded33">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af erhvervsevne, tilkendt efter §§ 17 og 17 a i lov om arbejdsskadesikring, omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den tilskadekomnes alder på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idc3cf0658-25eb-4d94-87f5-1bdea9d3dcb1" localId="15">
+            <Explicatus>§ 15.</Explicatus>
+            <Stk id="id4645b25c-02e3-455c-aebf-d650d372f43d">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af forsørger tilkendt efter § 20, stk. 2, i lov om arbejdsskadesikring omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den efterladtes alder og restperioden af erstatningen på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id86d19683-ae6c-45a9-86fe-da73aac86da6">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når restperioden af erstatningen opgjort i år og måneder ligger mellem de restår, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer baseret på restperioden opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idb103b950-8a6e-4127-945a-d37aff28448d" localId="16">
+            <Explicatus>§ 16.</Explicatus>
+            <Stk id="id4088b3d8-e6fc-4993-b394-02db8d3df5bd">
+              <Exitus>
+                <Linea>
+                  <Char>Faktorerne for omsætning af løbende erstatning til kapitalbeløb fastsættes på grundlag af følgende forudsætninger:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="idf96e18b2-7a6b-41ae-b078-46834cde5965">
+                <Index>
+                  <Indentatio id="idd701b193-15ab-4f2f-aec9-eac1e3ff4ba7" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En dødelighed for erstatningsmodtageren fastsat som et simpelt gennemsnit af mænds og kvinders dødelighed som fastsat i det tekniske ulykkesgrundlag U74.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="iddb6caa99-b18a-46c9-9aa5-0e21a9b212ea" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En grundlagsrente på 10 pct. årligt som fastsat i det tekniske ulykkesgrundlag U74,10%.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idf6833ef6-4c2d-4600-9006-c6f6522e021c">
+            <Linea>
+              <Char>Ulykker, kortvarige skadelige påvirkninger og pludselige løfteskader indtrådt i perioden 1. april 1978 til 31. december 2003 og erhvervssygdomme anmeldt i perioden 1. april 1978 til 31. december 2004</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id5fea645c-a531-48f6-9147-82f12cd53a5b" localId="17">
+            <Explicatus>§ 17.</Explicatus>
+            <Stk id="idac599652-ddb7-4a7f-8612-25b29f098b77">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af erhvervsevne, tilkendt efter § 32 i lov om sikring mod følger af arbejdsskade, omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den tilskadekomnes alder på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id8c22b48f-655e-4d95-9bc7-572d030df1fd" localId="18">
+            <Explicatus>§ 18.</Explicatus>
+            <Stk id="idfe6d62f0-57aa-4d25-9317-29ad6e5a9ec5">
+              <Exitus>
+                <Linea>
+                  <Char>En løbende erstatning for tab af forsørger, tilkendt efter § 36, stk. 2, i lov om sikring mod følger af arbejdsskade,</Char>
+                  <Char formaChar="Bold"></Char>
+                  <Char>omsættes til et kapitalbeløb ved at gange den årlige erstatning på omsætningstidspunktet med den relevante faktor, som står ud for den efterladtes alder og restperioden af erstatningen på omsætningstidspunktet i den relevante tabel i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id505e39d2-99ee-4824-9067-18871e9913b6">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når restperioden af erstatningen opgjort i år og måneder ligger mellem de restår, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer baseret på restperioden opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="ideb25c72b-2cb7-470f-b2c1-eab79d0e19be" localId="19">
+            <Explicatus>§ 19.</Explicatus>
+            <Stk id="id6169be56-8c85-4eba-818b-cd0d6e06ed81">
+              <Exitus>
+                <Linea>
+                  <Char>Faktorerne for omsætning af løbende erstatning til kapitalbeløb fastsættes på grundlag af følgende forudsætninger:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id74a8ae63-9d9d-4f5f-a929-2a25ec7a0f87">
+                <Index>
+                  <Indentatio id="ide4e9efe1-d371-4e3f-bc58-0b62b4b3e82a" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En dødelighed for erstatningsmodtageren fastsat som et simpelt gennemsnit af mænds og kvinders dødelighed som fastsat i det tekniske ulykkesgrundlag U74.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id1b58cffb-ac3e-475c-a16b-4bf9411fda49" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En grundlagsrente på 10 pct. årligt som fastsat i det tekniske ulykkesgrundlag U74,10%.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="ide24f2030-9905-4ede-be0a-7fe71335a13f" localId="20">
+            <Explicatus>§ 20.</Explicatus>
+            <Stk id="id6e18ac9c-372a-4283-b773-3ccd1140d3e7">
+              <Exitus>
+                <Linea>
+                  <Char>Når en efterladt er berettiget til et afløsningsbeløb efter § 36, stk. 5, i lov om sikring mod følger af arbejdsskade, ved det fyldte 65. år, skal kapitalbeløbet forhøjes med et beløb, der beregnes ved at gange den årlige erstatning med den faktor i tabellen for værdi af afløsningsbeløb ved det fyldte 65. år i kapitaliseringsvejledningen, der står ud for den efterladtes alder på omsætningstidspunktet.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id43dd6426-6872-4be2-a3fa-22e8c32b70d9">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når en efterladt er berettiget til et afløsningsbeløb efter § 36, stk. 4, i lov om sikring mod følger af arbejdsskade, ved det fyldte 67. år, skal kapitalbeløbet forhøjes med et beløb, der beregnes ved at gange den årlige erstatning med den faktor i tabellen for værdi af afløsningsbeløb ved det fyldte 67. år i kapitaliseringsvejledningen, der står ud for den efterladtes alder på omsætningstidspunktet.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id03819394-09b0-4a90-8352-c84d6a3433e9">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tabellen for værdi af afløsningsbeløb ved det fyldte 67. år anvendes i sager, hvor der før 1. juli 1999 allerede er truffet afgørelse om løbende erstatning for tab af forsørger, jf. § 17, stk. 5, i lov nr. 288 af 12. maj 1999.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="idba7adf73-ff47-40e1-9974-e1e96caaccac" localId="3">
+        <Explicatus>Kapitel 3</Explicatus>
+        <Rubrica id="id2ea6870c-944c-4345-ac8d-859678b8abc0">
+          <Linea>
+            <Char>Erstatning for fremtidige permanente udgifter til helbredelse, optræning og hjælpemidler</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="ide679ae3e-85d2-4cb7-b582-303ad38a498e" localId="21">
+            <Explicatus>§ 21.</Explicatus>
+            <Stk id="id31efdeb8-ed4a-45be-a8e7-49de3ab3206d">
+              <Exitus>
+                <Linea>
+                  <Char>Erstatning for fremtidige permanente udgifter til helbredelse, optræning og hjælpemidler efter § 15, stk. 3, i lov om arbejdsskadesikring, beregnes som et engangsbeløb ved at gange den forventede gennemsnitlige årlige udgift til helbredelse, optræning og hjælpemidler med den relevante faktor, som står ud for den tilskadekomnes alder på afgørelsestidspunktet i kapitaliseringsvejledningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idd95e0123-ca24-4399-88e4-8d88839fd65f">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Når den tilskadekomnes alder opgjort i år og måneder ligger mellem de aldre, som er angivet i den relevante tabel i kapitaliseringsvejledningen, benyttes tilsvarende mellemliggende faktorer for erstatning for fremtidige permanente udgifter til helbredelse, optræning og hjælpemidler baseret på den tilskadekomnes alder opgjort i år og måneder.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id67f72e2a-9210-4602-bc7e-8a9b2d2d906e" localId="22">
+            <Explicatus>§ 22.</Explicatus>
+            <Stk id="id29f75e8d-59b4-4e73-b5dc-776ab2e7e77d">
+              <Exitus>
+                <Linea>
+                  <Char>Faktorerne for omsætning af fremtidige permanente udgifter til helbredelse, optræning og hjælpemidler til engangsbeløb fastsættes på grundlag af følgende forudsætninger:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id9e9db673-71cf-452b-91b4-67425d5a8e4f">
+                <Index>
+                  <Indentatio id="id4872834a-0778-4674-aa06-ce5a0fc95604" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En dødelighed for erstatningsmodtageren fastsat som et simpelt gennemsnit af mænds og kvinders dødelighed som fastsat i Finanstilsynets benchmark for den observerede nuværende dødelighed i året to år før omsætningsåret kombineret med Finanstilsynets benchmark for de forventede fremtidige levetidsforbedringer i året to år før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id3bc69915-e594-4c63-80f5-f3f80be4e2ef" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En rentefod, fastsat som et simpelt gennemsnit af de årsgennemsnitlige effektive renter for 30-årige realkreditobligationer  i perioden 6 år før omsætningsåret til to år før omsætningsåret.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>Der anvendes årsgennemsnit af Finans Danmarks ugentligt opgjorte lange obligationsrente for realkreditobligationer.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id793c64d0-cf8a-4616-84e2-16233624da8e" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En beskatning af kapitalafkast, fastsat som summen af satserne for bundskatten, jf. lov om indkomstskat for personer m.v. (personskatteloven), den landsgennemsnitlige kommuneskat og den landsgennemsnitlige kirkeskat i året før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idbee1ea52-edc1-404a-99e4-3b900b2ed418" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En årlig pristalsregulering af den forventede gennemsnitlige årlige udgift, fastsat som et simpelt gennemsnit af den procentvise udvikling i Danmarks Statistiks forbrugerprisindeks (årsgennemsnit) for perioden 6 år før omsætningsåret til og med to år før omsætningsåret.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id163f8820-281d-4b30-860b-aa035b99380d">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>For hvert år i det 5-årige glidende gennemsnit, jf. stk. 1, nr. 2 og 4, anvendes data for forudsætningen, der er fastsat på det tidspunkt, hvor forudsætningen første gang indgår i det 5-årige glidende gennemsnit.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idbdfa4a64-9529-4f10-9de5-ac1ef3f01772">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Sker der efterfølgende revisioner af data for forudsætninger, jf. stk. 1, nr. 1-4, anvendes de oprindeligt fastsatte data for forudsætningerne.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="id38ea1765-01f5-455a-adc7-c2425db1a99d" localId="4">
+        <Explicatus>Kapitel 4</Explicatus>
+        <Rubrica id="id47a58c36-0eab-4b83-85c6-f614e93e12ed">
+          <Linea>
+            <Char>Ikrafttrædelse og overgangsbestemmelser</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="id55d42853-d577-4791-8b67-1fec0f24184e" localId="23">
+            <Explicatus>§ 23.</Explicatus>
+            <Stk id="idfa49804a-2139-45a8-b0d9-f1390489b1b5">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2025.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idf5c8aa0d-89d1-4eb9-a935-bac70b4fa86d">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Fra 1. januar 2030 finder reglerne i §§ 2-5 anvendelse i sager om ulykker, kortvarige skadelige påvirkninger, pludselige løfteskader, der er indtruffet før 1. januar 2021, og erhvervssygdomme, der er anmeldt før 1. januar 2021, jf. dog stk. 3.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idba303b55-e244-42c1-9fa9-1e15b654a775">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tilskadekomne og efterladte har fra 1. januar 2030 ret til kapitalerstatning beregnet efter tidligere regler, når kapitalerstatningen efter den tidligere lovgivning har en højere værdi end kapitalerstatningen beregnet efter §§ 2-5.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id86921c2f-50a6-4702-b74c-ac7355e7f445">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelse nr. 580 af 30. maj 2024 om omsætning af løbende erstatning til kapitalbeløb i sager om arbejdsskader ophæves.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="idca54e4e3-fda3-4445-b504-c69129b7bfd2">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

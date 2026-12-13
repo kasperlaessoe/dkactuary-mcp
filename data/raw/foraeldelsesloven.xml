@@ -1,0 +1,1367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idfe21b8d3-b171-481a-810e-f0215f17f10f" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2015/06/22/LBKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="idc3096e5b-1624-4c4e-9263-88b3ce85f1e6">
+    <DocumentType>LBK H#LOKDOK03</DocumentType>
+    <Rank>A</Rank>
+    <AccessionNumber>A20150123829</AccessionNumber>
+    <DocumentId>AA008224</DocumentId>
+    <UniqueDocumentId>164746</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse af lov om forældelse af fordringer (forældelsesloven)</DocumentTitle>
+    <Year>2015</Year>
+    <DiesSigni>2015-11-09</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2015-11-12</StartDate>
+    <EndDate REFid="submit_1">2026-03-11</EndDate>
+    <Status>Valid</Status>
+    <Number>1238</Number>
+    <PopularTitle>Forældelsesloven</PopularTitle>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2015-11-12</DiesEdicti>
+    <Change id="change_1" />
+    <Ref_Accn REFid="change_1">A20180014030</Ref_Accn>
+    <Ref_Af REFid="change_1">2018-02-28</Ref_Af>
+    <Ref_Text REFid="change_1">Lov om ændring af straffeloven, lov om forældelse af fordringer, lov om erstatningsansvar og lov om erstatning fra staten til ofre for forbrydelser (Ophævelse af forældelsesfrister for gerningsmandens strafansvar i sager om seksuelt misbrug af børn og for erstatningskrav mod forvaltningsmyndigheder for svigt i sager om overgreb mod børn, forhøjelse af niveauet for tortgodtgørelse for seksuelle krænkelser samt ophævelse af 72-timersreglen i sager om voldtægt, incest og seksuelt misbrug af børn m.v.)</Ref_Text>
+    <Change id="change_2" />
+    <Ref_Accn REFid="change_2">A20230155330</Ref_Accn>
+    <Ref_Af REFid="change_2">2023-12-12</Ref_Af>
+    <Ref_Text REFid="change_2">Lov om ændring af selskabsloven, lov om skifte af dødsboer, værgemålsloven, retsplejeloven og forskellige andre love (Digital behandling af tvangsopløsningssager og dødsboskiftesager, øget antal byretsdommere, anerkendelse af juridiske eksamener fra Det Forenede Kongerige Storbritannien og Nordirland, terminaladgang til indkomstregisteret for Familieretshuset i værgemålssager m.v.)</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Søren Pind</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Mette Johansen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2014-705-0051</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="idf69621a5-809a-46fa-8749-4dc96af4b2e1">
+    <Titel id="id31fc40ec-c9de-4992-a5fc-068d28e8e07c">
+      <Linea>
+        <Char>Bekendtgørelse af lov om forældelse af fordringer (forældelsesloven)</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="ide5fceeea-a658-4c0f-853f-937a5f556d52">
+    <Indledning id="ida9e71339-bb14-48a2-b6d1-123412de8690">
+      <Exitus>
+        <Linea>
+          <Char>Herved bekendtgøres lov om forældelse af fordringer (forældelsesloven), jf. lovbekendtgørelse nr. 1063 af 28. august 2013, med de ændringer, der følger af lov nr. 1622 af 26. december 2013 og § 5 i lov nr. 1500 af 23. december 2014.</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Bog id="id091664a1-5f2d-436f-b139-5b5a2678191f">
+      <Afsnit id="idf22ab088-e2d8-46af-9916-a762b3d5e47d" localId="1">
+        <Kapitel id="id74dcab74-f6b1-4417-8ce2-61e75d172b62" localId="1">
+          <Explicatus>Kapitel 1</Explicatus>
+          <Rubrica id="ide7d5a7a6-d331-4a84-9d80-5649004877a6">
+            <Linea>
+              <Char>Lovens område</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id019a3c50-d060-465d-9ef2-8cfc89faa5b3" localId="1">
+              <Explicatus>§ 1.</Explicatus>
+              <Stk id="id9b9e51de-fadc-4861-b47e-8d5b4683d6dc">
+                <Exitus>
+                  <Linea>
+                    <Char>Fordringer på penge eller andre ydelser forældes efter reglerne i denne lov, medmindre andet følger af særlige bestemmelser om forældelse i anden lov.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id53a1a7d2-ce45-4d6d-bf1f-cb2ef077c6b4" localId="2">
+          <Explicatus>Kapitel 2</Explicatus>
+          <Rubrica id="id47677b05-5054-42e2-bc97-f35b133f989c">
+            <Linea>
+              <Char>Forældelsesfristernes begyndelsestidspunkt</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id4c149100-e24f-431e-bad7-cac0963429d5" localId="2">
+              <Explicatus>§ 2.</Explicatus>
+              <Stk id="idc2df985a-f818-4758-a66f-779d52c5c273">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsesfristerne regnes fra det tidligste tidspunkt, til hvilket fordringshaveren kunne kræve at få fordringen opfyldt, medmindre andet følger af andre bestemmelser.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idf870c1fd-3870-45c1-8ddc-94d47c0d70ca">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er der indrømmet skyldneren løbedage eller i øvrigt en frist, inden for hvilken betaling anses for rettidig, regnes forældelsesfristen først fra betalingsfristens udløb.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id69f0ceb6-99c6-4b3c-9aa2-adc0d02f1cce">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>For fordringer, som opstår ved misligholdelse af kontrakt, regnes forældelsesfristen fra tidspunktet for misligholdelsen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id7c1d5938-3681-46ba-9265-ff5fbf0a7266">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>For fordringer på erstatning eller godtgørelse for skade forvoldt uden for kontraktforhold regnes forældelsesfristen fra tidspunktet for skadens indtræden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idc0c7a63c-bc24-4731-a984-dbbd3a5a1b76">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Selv om fordringshaveren på grund af skyldnerens misligholdelse eller i medfør af en særlig opsigelsesadgang kunne kræve opfyldelse før et aftalt forfaldstidspunkt, regnes forældelsesfristen fra det aftalte forfaldstidspunkt, hvis fordringshaveren ikke udnytter denne mulighed.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Udnytter fordringshaveren muligheden, regnes forældelsesfristen fra det tidspunkt, til hvilket opfyldelse herefter kan kræves.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id20413893-70ce-406e-b616-74f135497ec8" localId="2a">
+              <Explicatus>§ 2 a.</Explicatus>
+              <Stk id="id8c929bd8-50e6-4ef1-9053-cf845b12f081">
+                <Exitus>
+                  <Linea>
+                    <Char>For fordringer, som støttes på skriftlig aftale om indskud i et selskab, regnes forældelsesfristen tidligst fra det tidspunkt, hvor selskabet beslutter at indkalde indskuddet.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Uanset 1. pkt. regnes forældelsesfristen dog senest fra 10 år efter begyndelsestidspunktet i henhold til § 2.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="ida60e69ec-3084-4cb3-b3ee-8845b15dc5af" localId="3">
+          <Explicatus>Kapitel 3</Explicatus>
+          <Rubrica id="id9ad563b6-f525-49a8-b804-8d0163ada6e4">
+            <Linea>
+              <Char>De almindelige forældelsesfrister</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="idb47c3f32-21fc-4031-a56e-e882099e5556" localId="3">
+              <Explicatus>§ 3.</Explicatus>
+              <Stk id="id5685ce34-8b78-4a0c-be4e-1deb636d4f86">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsesfristen er 3 år, medmindre andet følger af andre bestemmelser.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idf555e88e-f546-4c9a-a8d8-16992674a822">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Var fordringshaveren ubekendt med fordringen eller skyldneren, regnes forældelsesfristen i stk. 1 først fra den dag, da fordringshaveren fik eller burde have fået kendskab hertil.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id4213631f-fa89-4ed0-9155-b37485f8ea1b">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelse indtræder senest</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="ided029ddd-db39-4c83-bd1d-df3ac58007e8">
+                  <Index>
+                    <Indentatio id="id6ddf7d14-fabd-4871-a931-22d90ed81dc6" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>30 år efter den skadevoldende handlings ophør for fordringer på erstatning eller godtgørelse i anledning af personskade, jf. dog stk. 4, og for fordringer på erstatning for skade forvoldt ved forurening af luft, vand, jord eller undergrund eller ved forstyrrelser ved støj, rystelser el.lign.,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="ide8294c40-5253-4de8-bb78-f2568f70f2af" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>10 år efter den skadevoldende handlings ophør for fordringer på erstatning for skade forvoldt uden for kontraktforhold, som ikke er omfattet af nr. 1,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id6e4809ac-04f8-4448-af44-129761b45c48" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>10 år efter begyndelsestidspunktet i henhold til § 2 a for fordringer, som støttes på skriftlig aftale om indskud i et selskab, og</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id37942557-a7ef-41f8-8b7e-d1c4b32ab2ee" formaInd="Nummer">
+                      <Explicatus>4)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>10 år efter begyndelsestidspunktet i henhold til § 2 for andre fordringer.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="id4862c8e0-20dc-49f5-8c7e-eb0fcb0bc513">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Stk. 3, nr. 1, finder ikke anvendelse på fordringer på erstatning eller godtgørelse i anledning af en erhvervssygdom, jf. § 7 i lov om arbejdsskadesikring.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id0d7b77b8-e08a-41e7-8bed-35fe10724699" localId="4">
+          <Explicatus>Kapitel 4</Explicatus>
+          <Rubrica id="idcca4b945-077e-4e6b-b6b6-e4e8180db3c2">
+            <Linea>
+              <Char>Særlige forældelsesfrister og tillægsfrister</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id9c6dbd0a-c9fe-458f-a909-65cfa19042d5" localId="4">
+              <Explicatus>§ 4.</Explicatus>
+              <Stk id="id04b63531-eed7-4684-afb4-e6bc9ac65621">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsesfristen er 5 år ved fordringer, som støttes på aftale om udførelse af arbejde som led i et ansættelsesforhold.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id2bea282f-6df3-4c16-84d4-a0d6b62f3243">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>§ 3, stk. 2 og stk. 3, nr. 4, gælder ved fordringer omfattet af stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idac95b731-a323-4c68-b9d9-bd7084dd23e2" localId="5">
+              <Explicatus>§ 5.</Explicatus>
+              <Stk id="id37de9061-88cb-4dfe-a19d-37351d9fc199">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsesfristen er 10 år,</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="ide03436a3-b933-421a-8025-1a65103f6545">
+                  <Index>
+                    <Indentatio id="ida5ff1709-ee66-4593-a40e-bc883f307eea" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>når der er udstedt gældsbrev for fordringen,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idb9e56608-2851-42c6-9cb4-a66578ddbec4" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>når fordringen er registreret i en værdipapircentral, eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id93e5265e-2ffe-43e5-887a-2798f453b805" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>når fordringens eksistens og størrelse er anerkendt skriftligt eller fastslået ved forlig, dom, betalingspåkrav påtegnet af fogedretten eller anden bindende afgørelse.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="ide2494d18-4443-4c22-8381-c8d67ac20900">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Fordring på senere forfaldne renter, gebyrer og lignende forældes dog efter § 3.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id4d661074-33f7-4eb6-b08f-b58a1fcbc22e" localId="6">
+              <Explicatus>§ 6.</Explicatus>
+              <Stk id="idee796c3c-4441-40c6-b0c8-b183322abff5">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsesfristen er 10 år for fordringer i henhold til pengelån eller ubevilgede overtræk på konti i pengeinstitutter, jf. dog stk. 3.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id96ad28d8-9aa2-4991-b2f3-6f746403f298">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er der ikke fastsat noget tidspunkt for indfrielse af gælden i henhold til en kassekredit eller et andet lån med variabelt lånebeløb, regnes forældelsesfristen fra den seneste indsættelse eller hævning på kontoen, der er foretaget af andre end fordringshaveren, dog senest fra det tidspunkt, til hvilket gælden måtte være opsagt til indfrielse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idcba906a5-7b9a-4fd1-89d2-b9ee81cd8518">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Fordring på renter, gebyrer og lignende forældes efter § 3.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Dog er sådanne fordringer omfattet af stk. 1 og 2, i det omfang de tilskrives inden for maksimum på en kredit.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idd2bc9d7e-b320-4c7c-a759-d923fbf1b57d" localId="7">
+              <Explicatus>§ 7.</Explicatus>
+              <Stk id="idcc61dca1-1031-4ed5-ac69-591c25b08142">
+                <Exitus>
+                  <Linea>
+                    <Char>For fordringer i henhold til indlån i pengeinstitutter el.lign., herunder på tilskrevne renter, er forældelsesfristen 20 år regnet fra den seneste indsættelse, hævning, rentetilskrivning eller postering i øvrigt på kontoen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id6af1f2ee-d802-4bfe-8612-3dfd2bebb24e" localId="8">
+              <Explicatus>§ 8.</Explicatus>
+              <Stk id="id050a425b-8a49-4761-a40f-2eb2e4ad75e2">
+                <Exitus>
+                  <Linea>
+                    <Char>En fordring på pension, livrente, aftægtsydelse, underholdsbidrag eller anden lignende ydelse, der forfalder med bestemte mellemrum og ikke er afdrag på en skyldig hovedstol, og som støttes på aftale eller afgørelse, forældes i sin helhed efter 10 år regnet fra den dag, da den sidste ydelse blev betalt, eller, hvis ingen betaling har fundet sted, fra den dag, da den første ydelse kunne kræves betalt, jf. dog § 25, stk. 5.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Fordringerne på de enkelte ydelser forældes desuden efter §§ 2 og 3.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id703222c3-b620-4a04-a242-432afb3feb2f" localId="9">
+              <Explicatus>§ 9.</Explicatus>
+              <Stk id="ide8ce1d09-cc92-40f8-887f-a5cf1b33d1e4">
+                <Exitus>
+                  <Linea>
+                    <Char>For fordringer mod værgen, som tilkommer en person under værgemål, og som udspringer af værgens tilsidesættelse af sine forpligtelser som værge, regnes forældelsesfristerne i § 3, stk. 1 og 3, fra værgemålets ophør.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id95bda87f-237c-4eaf-b19f-7c8f8c16111f" localId="10">
+              <Explicatus>§ 10.</Explicatus>
+              <Stk id="idc51bb236-58de-4358-a19a-9428a574b4dc">
+                <Exitus>
+                  <Linea>
+                    <Char>For fordringer, som tilkommer en fuldmagtsgiver mod fuldmægtigen, eller som tilkommer et selskab, en forening, en fond eller lignende mod et bestyrelsesmedlem eller en direktør i selskabet m.v., og som udspringer af den pågældendes tilsidesættelse af sine forpligtelser ved hvervets udførelse, indtræder forældelse tidligst, når der er forløbet 3 år efter hvervets ophør eller efter det tidligere tidspunkt, da fordringshaveren eller den, der i øvrigt kan gøre fordringen gældende på dennes vegne, er eller burde være blevet bekendt med de omstændigheder, hvorpå kravet støttes.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id4377f01c-a5e5-421c-91f5-80288792523e" localId="11">
+              <Explicatus>§ 11.</Explicatus>
+              <Stk id="idfc3887fb-d8fe-46ff-ab7c-82f31d7b8150">
+                <Exitus>
+                  <Linea>
+                    <Char>Når en fordring er sikret ved kaution, bestemmes forældelsesfristen over for kautionisten efter de regler, der gælder for forældelse af fordringen mod hovedskyldneren.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id57e63381-f287-4ac9-8e1d-93560f08da36" localId="12">
+              <Explicatus>§ 12.</Explicatus>
+              <Stk id="idb1a1ad30-e6be-403a-b4b9-bd607bd36606">
+                <Exitus>
+                  <Linea>
+                    <Char>Hæfter flere skyldnere solidarisk, og har én af dem opfyldt fordringen, indtræder den pågældende i henseende til forældelse af krav mod medskyldnere i fordringshaverens retsstilling.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id40e9e0d2-7e93-4366-8d24-abf692b21554">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er forældelsen afbrudt over for én af skyldnerne, eller har én af skyldnerne på et tidspunkt, hvor fordringen mod denne skyldner ikke var forældet, opfyldt fordringen eller indrømmet fordringshaveren fristforlængelse, forældes et regreskrav mod en medskyldner tidligst 1 år efter afbrydelsen, opfyldelsen eller afgivelsen af tilsagnet om fristforlængelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Foreligger flere af de nævnte begivenheder, regnes tillægsfristen på 1 år fra den begivenhed, som først indtræder.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id537b8313-8973-4154-995c-613701f2fda8" localId="13">
+              <Explicatus>§ 13.</Explicatus>
+              <Stk id="idd7e587d9-b4e0-46ab-a21f-6313a2826163">
+                <Exitus>
+                  <Linea>
+                    <Char>Udløb af forældelsesfristen er ikke til hinder for, at det under en straffesag, hvor tiltalte findes skyldig, kan pålægges tiltalte at betale erstatning eller godtgørelse til forurettede i anledning af det strafbare forhold.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>En sådan ford‍ring kan også gøres gældende under et særskilt søgsmål, der anlægges inden 1 år efter endelig afgørelse i en straffesag, hvor tiltalte er fundet skyldig, eller inden 1 år efter skyldnerens vedtagelse af bøde eller anden strafferetlig sanktion.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id5a0453b6-d3a7-421f-ae4e-a66c3ea0b88a" localId="14">
+              <Explicatus>§ 14.</Explicatus>
+              <Stk id="idf715bc0f-04e5-45eb-b93b-48bf40dec644">
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis fordringshaveren har været afskåret fra at afbryde forældelse på grund af ukendskab til skyldnerens opholdssted eller på grund af en hindring, som ikke beror på fordringshaverens forhold, indtræder forældelse tidligst 1 år efter, at fordringshaveren fik eller burde have fået kendskab til skyldnerens opholdssted, henholdsvis 1 år efter hindringens ophør.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id04b12625-cf61-4674-bac3-0185a85cb34a">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bestemmelsen i stk. 1 kan ikke medføre en forlængelse af fristerne efter § 3, stk. 3, og kan højst forlænge andre frister eller tillægsfrister med 10 år.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="idbe59b667-7c5f-41e5-8397-9524e675870f" localId="5">
+          <Explicatus>Kapitel 5</Explicatus>
+          <Rubrica id="id8827e83f-f1b3-42e3-a7ce-1b1c9b868ce7">
+            <Linea>
+              <Char>Afbrydelse af forældelse</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="idb34d958f-cdea-4316-b0ee-0366b7c6bfd8" localId="15">
+              <Explicatus>§ 15.</Explicatus>
+              <Stk id="id4663d3d6-1db1-40ec-98d7-f19a8f97c327">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsen afbrydes, når skyldneren over for fordringshaveren udtrykkeligt eller ved sin handlemåde erkender sin forpligtelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idc242c90f-f4d7-43cd-ae94-9ab98d672018" localId="16">
+              <Explicatus>§ 16.</Explicatus>
+              <Stk id="id1334ca8d-b47f-4a4c-bc44-b7a68509ce13">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsen afbrydes, når fordringshaveren foretager retslige skridt mod skyldneren med henblik på at erhverve dom, betalingspåkrav påtegnet af fogedretten, voldgiftskendelse eller anden bindende afgørelse, der fastslår fordringens eksistens og størrelse, og forfølger disse skridt inden for rimelig tid.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id396e2b12-5cc4-478f-a00b-3a830346dadb">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Gøres fordringen gældende ved domstol, sker afbrydelsen</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="idd4d11087-9708-4894-adbd-3badc7bbde36">
+                  <Index>
+                    <Indentatio id="id3c00cb0a-b836-4508-bd38-d107f5594121" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ved indlevering af stævning eller betalingspåkrav til retten,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idc1ce5262-8805-4427-9895-b14f4136375e" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>når påstand om fordringen nedlægges under retssagen, herunder som modkrav,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id1250855e-0cce-4599-9e30-1f9fcb15a315" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>når fordringen under retssagen bliver gjort gældende til modregning, dog kun i det omfang fordringen dækkes af hovedfordringen, eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id2e47861e-3767-4453-9c37-3046170833cc" formaInd="Nummer">
+                      <Explicatus>4)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ved skyldnerens indlevering af stævning til retten med påstand om, at fordringen ikke består.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="id54af0e92-beed-41db-a014-cc9c937c2046">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er det aftalt, at tvist om en fordring skal afgøres ved voldgift, eller er anden særlig afgørelsesmåde hjemlet, sker afbrydelsen, når fordringshaveren iværksætter, hvad der fra dennes side skal gøres for at sætte sagen i gang.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Stk. 2, nr. 2-4, gælder tilsvarende.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id9b708580-9e3c-4dda-85b6-fc54b281afc3" localId="17">
+              <Explicatus>§ 17.</Explicatus>
+              <Stk id="id46e07fbd-e84f-4248-8c55-57a69098ac25">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsen afbrydes</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="id7940da6a-bf5a-4353-abda-90f96ced0b62">
+                  <Index>
+                    <Indentatio id="id92effe59-34a0-4350-986b-c1235602abe9" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ved indgivelse af en på fordringen støttet konkursbegæring eller begæring om rekonstruktionsbehandling,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id92c42438-870c-4bb7-b1b1-5a47e08b55cf" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ved anmeldelse af fordringen i et konkursbo,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id6c0c0015-b0be-4acd-adce-d996a57c784e" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ved anmeldelse af fordringen til rekonstruktøren i forbindelse med rekonstruktionsbehandling eller ved anmeldelse af fordringen i forbindelse med indledning af gældsaneringssag,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="ide7451430-ade0-400a-bbf1-c94cee3f0c4b" formaInd="Nummer">
+                      <Explicatus>4)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ved anmeldelse af fordringen i et dødsbo efter dettes udstedelse af proklama og</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idf2f4d4b4-9cbb-4fbc-b553-97eca4a1dd79" formaInd="Nummer">
+                      <Explicatus>5)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>ved anmeldelse af fordringen, efter at skyldneren har udstedt proklama.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="id62daa5e6-1ef7-4257-b700-4b480373cda7">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Afbrydelse efter stk. 1, nr. 1 og 2, har også virkning i forhold til skyldneren personligt, og afbrydelse efter stk. 1, nr. 4, har også virkning i forhold til skyldnerens arvinger.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id0197e4b8-934a-4044-ae51-4a3f8b19a91d">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er der i de tilfælde, der er nævnt i stk. 1, nr. 2-5, inden forældelsesfristens udløb udstedt proklama eller indkaldt til det i konkurslovens § 13 omhandlede møde, indtræder forældelse ikke før udløbet af anmeldelsesfristen, henholdsvis afholdelse af det i konkurslovens § 13 omhandlede møde.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id6245e360-b0c1-49e8-8d28-09bbbaf9240f" localId="18">
+              <Explicatus>§ 18.</Explicatus>
+              <Stk id="id668e0475-d28b-4d91-8443-a6150237b43c">
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsen afbrydes ved indgivelse af anmodning om udlæg, hvis fordringshaveren søger forretningen fremmet inden for rimelig tid.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ida792e7ad-5a67-44d2-ac45-5cb4aa9964c5">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Foretages udlæg af en pantefoged, afbrydes forældelsen ved udlægsforretningens foretagelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ide222719a-7651-4fd8-abc5-2c9a6d99b7fb">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bestemmelsen i stk. 1 finder tilsvarende anvendelse ved</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="id6ebdc39c-eff8-4be7-80aa-3a1e11c7c0aa">
+                  <Index>
+                    <Indentatio id="idbe54af0b-aae3-4406-977f-cd41269a4413" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>indgivelse af anmodning til fogedretten om foretagelse af arrest,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idc759823e-d892-4263-a3c0-628b0aa28a88" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>fremsættelse af krav for fogedretten om andel i et auktionsprovenu og</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id53541e27-d126-4a92-9bb7-f3a764f14b72" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>indgivelse af anmodning til fogedretten om tilbagetagelse af en løsøregenstand, der er solgt med ejendomsforbehold.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="id0ec33f3e-f036-4d75-ae00-eb2ac8a61c80">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Forældelsen afbrydes ved restanceinddrivelsesmyndighedens underretning til skyldneren om afgørelse om indeholdelse i løn m.v. eller modregning.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idee3acfb3-e6dc-4faa-8b6c-d503e9318a89" localId="19">
+              <Explicatus>§ 19.</Explicatus>
+              <Stk id="id6e460d7e-277e-44ee-bda5-98551f0fdc14">
+                <Exitus>
+                  <Linea>
+                    <Char>Når forældelsen afbrydes, løber fra det i stk. 2-6 fastsatte tidspunkt en ny forældelsesfrist, hvis længde bestemmes efter reglerne i denne lov.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id1a430015-11a8-4b56-9b3f-aecf711772f7">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Sker afbrydelsen ved skyldnerens erkendelse af forpligtelsen, regnes den nye forældelsesfrist fra dagen for erkendelsen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id74927d53-6d28-4c07-9bf0-3e2b2e14a9ba">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Sker afbrydelsen ved foretagelse af retslige skridt som nævnt i § 16, regnes den nye frist fra den dag, da retsforlig indgås, dom afsiges, betalingspåkrav påtegnes af fogedretten, eller anden afgørelse træffes.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id89525653-f509-4e28-adba-2786a312d100">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er fordringen anerkendt i et konkurs- eller dødsbo eller i vedtagen tvangsakkord eller afsagt gældssaneringskendelse, regnes den nye frist fra boets slutning, tvangsakkordens vedtagelse eller gældssaneringskendelsens afsigelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idfce0ad4b-d96c-4d7c-a2d9-4f10c05435e8">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Anerkendes fordringen efter anmeldelse som nævnt i § 17, stk. 1, nr. 5, regnes den nye forældelsesfrist fra dagen for anerkendelsen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id497c1c20-f9d6-47bb-a0c4-152765686639">
+                <Explicatus>Stk. 6.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Sker afbrydelsen ved indgivelse af anmodning om udlæg m.v., jf. § 18, stk. 1-3, regnes den nye forældelsesfrist fra fogedforretningens eller auktionens afslutning eller, når arrest er forfulgt ved anlæggelse af justifikationssag, i overensstemmelse med reglen i stk. 3.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Er forældelsen afbrudt ved underretning om afgørelse om lønindeholdelse, jf. § 18, stk. 4, regnes den nye forældelsesfrist fra det tidspunkt, da der træffes afgørelse om, at lønindeholdelsen ophører, eller senest fra det tidspunkt, da lønindeholdelsen har været stillet i bero i 1 år.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Er forældelsen afbrudt ved underretning om afgørelse om modregning, jf. § 18, stk. 4, regnes den nye forældelsesfrist fra den dag, da afgørelsen om modregning træffes.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id59ab08ac-86a7-4bd6-84d3-323e406b34e5">
+                <Explicatus>Stk. 7.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Sker afbrydelsen ved indgivelse af anmodning om udlæg for en fordring som nævnt i § 5, løber en ny forældelsesfrist på 10 år også for de omkostninger og uforældede renter, der er opgjort under fogedforretningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id09069f38-9f90-444a-9f23-6a3d55df5792" localId="6">
+          <Explicatus>Kapitel 6</Explicatus>
+          <Rubrica id="ida22c74ab-9309-4cbc-bafa-5419f552bdfd">
+            <Linea>
+              <Char>Foreløbig afbrydelse af forældelse</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id176e8ff4-0048-4010-bd7e-68192c21925e" localId="20">
+              <Explicatus>§ 20.</Explicatus>
+              <Stk id="idaecc3e92-180f-4957-8445-1c8f000871ba">
+                <Exitus>
+                  <Linea>
+                    <Char>Har fordringshaveren inden forældelsesfristens udløb foretaget et retsligt skridt som nævnt i § 16, men fører dette ikke til forlig eller realitetsafgørelse, indtræder forældelse tidligst 1 år efter, at fordringshaveren har fået meddelelse om, at sagen er afsluttet.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Har fordringshaveren ikke fået sådan meddelelse inden rimelig tid, regnes fristen fra det tidspunkt, da fordringshaveren fik kendskab til forholdet eller burde have søgt oplysning herom.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idd903bac8-b762-4bca-a2c9-96fa4b9af46b">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Fordringshaveren kan ikke påberåbe sig stk. 1, hvis</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="id045b573c-d3ae-4a5e-9294-786be44ee052">
+                  <Index>
+                    <Indentatio id="idb4f02e3f-5d5b-4f15-bf79-dd973724c296" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>det retslige skridt åbenbart ikke kunne føre til en realitetsafgørelse,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id263fe9e7-5698-4e3a-9979-91412cdb85ef" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>fordringshaveren hæver sagen, selv om en realitetsafgørelse kunne være opnået, eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id1c678835-7e17-4e73-9453-d97e2e01d255" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>det beror på fordringshaverens valg ved indleveringen af et betalingspåkrav til fogedretten, at en realitetsafgørelse ikke træffes.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="idc18c397f-77c9-4011-8183-f08562e87955">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bestemmelserne i stk. 1 og 2 gælder tilsvarende, hvis fordringshaveren inden forældelsesfristens udløb har indgivet konkursbegæring, uden at konkursdekret er afsagt, har indgivet begæring om rekonstruktionsbehandling, uden at rekonstruktionsbehandling er indledt, eller har iværksat forfølgning som nævnt i § 18, uden at fogedforretning eller auktion er afholdt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id458c7d02-5e9f-4514-80ad-f7f6286f3e34">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er fordringen inden forældelsesfristens udløb, jf. herved § 17, stk. 3, anmeldt i et konkurs- eller dødsbo, men bliver den ikke anerkendt, forældes fordringen mod skyldneren personligt eller dennes arvinger tidligst 1 år efter meddelelsen af afgørelsen om fordringens afvisning eller, hvis en sådan afgørelse ikke træffes, efter boets slutning.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Tilsvarende gælder, når en fordring inden forældelsesfristens udløb er anmeldt i forbindelse med indledning af gældssaneringssag, anmeldt i forbindelse med indkaldelse som nævnt i § 17, stk. 1, nr. 5, eller anmeldt til rekonstruktøren i forbindelse med rekonstruktionsbehandling.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id52d3a09e-7b45-4562-b738-9703b0c10068" localId="21">
+              <Explicatus>§ 21.</Explicatus>
+              <Stk id="idf655105b-690d-47f4-ae76-7ca60fc2b630">
+                <Exitus>
+                  <Linea>
+                    <Char>Er der inden forældelsesfristens udløb af eller mod fordringshaveren anlagt rets- eller voldgiftssag om grundlaget for fordringen, indtræder forældelse tidligst 1 år efter sagens endelige afgørelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idc1797e73-64f3-4891-9bc5-77690df1f8d8">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er en sag om fordringens eksistens eller størrelse eller en sag, som er afgørende herfor, inden forældelsesfristens udløb indbragt for en administrativ myndighed, indtræder forældelse tidligst 1 år efter, at myndigheden har givet meddelelse om sin afgørelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Dette gælder, uanset om fordringen gøres gældende af den, der har indbragt sagen, eller af den anden part, herunder det offentlige.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Indbringes sagen inden for den i loven fastsatte frist eller i øvrigt inden for rimelig tid for en højere administrativ myndighed eller for Folketingets Ombudsmand, regnes fristen på 1 år fra meddelelsen om denne myndigheds afgørelse, henholdsvis Ombudsmandens udtalelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id2f480d5e-dc9a-46a0-ad43-70ab6c708ae8">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Indbringes en tvist inden forældelsesfristens udløb for et privat klagenævn, ankenævn eller lignende, gælder stk. 2, 1. og 2. pkt., tilsvarende.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id14ed2705-d41e-455e-8fc7-53a266572f55">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er der inden forældelsesfristens udløb efter retsplejelovens regler herom eller med hjemmel i parternes forudgående aftale fremsat begæring om afholdelse af syn og skøn uden for rets- eller voldgiftssag vedrørende forhold af betydning for fordringens eksistens eller størrelse, eller har parterne inden forældelsesfristens udløb indgået aftale herom, indtræder forældelse tidligst 1 år efter skønsforretningens afslutning.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idd0b26fb0-be31-4fcb-b91e-1f2ef134e41f">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Er der inden forældelsesfristens udløb indledt forhandlinger om fordringen mellem skyldneren og fordringshaveren, eventuelt under medvirken af en uafhængig tredjemand, indtræder forældelse tidligst 1 år efter det tidspunkt, hvor forhandlingerne må anses for at være afsluttet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idadbed897-e7f3-47f8-9e5f-e94c5184a57f" localId="22">
+              <Explicatus>§ 22.</Explicatus>
+              <Stk id="ida6412bb2-e804-4492-958d-07d56e12ee45">
+                <Exitus>
+                  <Linea>
+                    <Char>Hæfter flere skyldnere solidarisk for fordringen, og har fordringshaveren inden forældelsesfristernes udløb indledt retsforfølgning som nævnt i § 16 eller § 21, stk. 1, mod én af skyldnerne og skriftligt underrettet de øvrige om forfølgningen og opfordret dem til at varetage deres interesser under sagen, forældes fordringen mod de øvrige skyldnere tidligst 1 år efter, at sagen er afsluttet ved forlig, dom eller på anden måde.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idfeaaaa97-7b63-40f7-9c1c-f8e5b3f86a39">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Samme regler gælder, når fordringen afhænger af et retsforhold, hvorom der er rejst sag af eller mod fordringshaveren.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id3fd36dde-ebaf-4836-bbd2-9d74ea5d34db" localId="7">
+          <Explicatus>Kapitel 7</Explicatus>
+          <Rubrica id="id19ba9afa-2790-41d3-b203-4dad37afcf7f">
+            <Linea>
+              <Char>Virkningerne af forældelse</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id803a39f7-fe1a-442d-a99e-0a2e68da6f88" localId="23">
+              <Explicatus>§ 23.</Explicatus>
+              <Stk id="id18dbbbb9-104f-4ddd-8594-c8697d5fb55e">
+                <Exitus>
+                  <Linea>
+                    <Char>Ved forældelse mister fordringshaveren sin ret til at kræve opfyldelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id0ca1451d-d440-4d37-a1c8-41b4be741e64">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Ved forældelse af hovedfordringen bortfalder også krav på rente og lignende ydelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="iddb274871-5781-4ed7-a769-9e1d4699243e" localId="24">
+              <Explicatus>§ 24.</Explicatus>
+              <Stk id="id9151891c-5d4d-4a3e-91db-fc994a3c9af3">
+                <Exitus>
+                  <Linea>
+                    <Char>Uanset fordringens forældelse bevarer fordringshaveren aftalt modregningsret og ret til modregning over for krav, som udspringer af det samme retsforhold, og som er stiftet, inden forældelse indtrådte.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idc5a5c349-22b4-4c1c-b0f4-29b65449161e" localId="25">
+              <Explicatus>§ 25.</Explicatus>
+              <Stk id="idea2179a9-6370-4fd9-b675-5ad77645dc21">
+                <Exitus>
+                  <Linea>
+                    <Char>Ved en fordrings forældelse bortfalder også retten til fyldestgørelse for fordringen i pant eller udlæg i skyldnerens ejendom, jf. dog stk. 2.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ida8efc1b3-9f99-475f-bb49-8fda8dec9f52">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Uanset fordringens forældelse bevares retten til fyldestgørelse i pant i skyldnerens ejendom, når der er tale om</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus id="id048a2c0b-aa1b-4084-92de-1b2ea49ad2b3">
+                  <Index>
+                    <Indentatio id="id6c6d164e-d174-492f-98a8-b32d21d9f93e" formaInd="Nummer">
+                      <Explicatus>1)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>pant for hovedstolen ifølge tinglyst pantebrev i fast ejendom for en bestemt angiven sum,</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="idf71ccd36-8f8e-4063-b27b-8cdb129525bb" formaInd="Nummer">
+                      <Explicatus>2)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>håndpant, bortset fra håndpant i ejerpantebrev, eller</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                    <Indentatio id="id40415d77-4d49-4150-a7a7-8057dcfbe0dc" formaInd="Nummer">
+                      <Explicatus>3)</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>underpant i fast ejendom, som panthaveren inden fordringens forældelse har overtaget til brug.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Indentatio>
+                  </Index>
+                </Exitus>
+              </Stk>
+              <Stk id="idffc59edd-07db-4612-bdbb-b587d3d2c3fe">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Tilbageholdsret berøres ikke af fordringens forældelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idafff7789-50d1-4bd3-b8d6-493cb4648729">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>En sælgers ejendomsforbehold i leveret løsøre bortfalder ved forældelse af fordringen på købesummen.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id49871535-5724-425e-a66e-a167610b8200">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Når en rettighed hviler på fast ejendom som grundbyrde, er alene de enkelte forfaldne ydelser genstand for forældelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="id2e6f136f-b6a8-436b-950d-486278d93862" localId="8">
+          <Explicatus>Kapitel 8</Explicatus>
+          <Rubrica id="ide4ff616d-5390-47eb-885b-d51db06e5b5b">
+            <Linea>
+              <Char>Lovens fravigelighed m.v.</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="idcf58d982-2d1f-44f4-a817-0578852eb5dc" localId="26">
+              <Explicatus>§ 26.</Explicatus>
+              <Stk id="id5638501e-5b8e-4b9c-b027-dc51bbbabad4">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven kan ikke ved forudgående aftale fraviges til skade for skyldneren.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id47c4b431-fecc-4cf9-b94d-d3d28b176f10">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Loven kan heller ikke ved forudgående aftale fraviges til skade for en fordringshaver (forbruger), når denne hovedsagelig handler uden for sit erhverv og skyldneren er en erhvervsdrivende, der handler som led i sit erhverv.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id7366d6d6-72be-4186-b892-4a8a3c287dc3">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Den erhvervsdrivende har bevisbyrden for, at en aftale, den pågældende har indgået, ikke er omfattet af stk. 2.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id5ee393bb-c901-4e38-9fe5-8c399ae02858">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bestemmelsen i stk. 2 finder ikke anvendelse, når der er udstedt et dokument for fordringen og skyldneren frigøres ved at erlægge ydelsen til den, der har dokumentet i hænde.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id97ad4af9-8abb-4506-a791-2664b50f686a" localId="27">
+              <Explicatus>§ 27.</Explicatus>
+              <Stk id="idad8a554c-51b2-4bb9-b979-705ffede51be">
+                <Exitus>
+                  <Linea>
+                    <Char>Til frister efter denne lov medregnes den månedsdag, der svarer til den dag, hvorfra fristen regnes.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>I mangel af tilsvarende dag udløber fristen på den sidste dag i måneden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id9b80f46b-b576-43f1-8406-5a330dbcd8ee">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Udløber en frist i en weekend, på en helligdag, grundlovsdag, den 24. eller den 31. december, udstrækkes fristen til den førstkommende hverdag.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="idec6ffde2-b7b1-4d25-9561-4d511134f06e" localId="28">
+              <Explicatus>§ 28.</Explicatus>
+              <Stk id="id7683011b-afc7-431c-9621-ecfd29fb44e4">
+                <Exitus>
+                  <Linea>
+                    <Char>Når der i anden lov er fastsat særlige forældelsesfrister eller andre særlige bestemmelser om forældelse, finder nærværende lovs bestemmelser anvendelse, i den udstrækning andet ikke følger af den anden lov eller af forholdets særlige beskaffenhed.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+        <Kapitel id="idf3849790-1106-4ee2-87ae-718ec7e4083e" localId="9">
+          <Explicatus>Kapitel 9</Explicatus>
+          <Rubrica id="id464028c3-8272-4e1e-ad21-7dae9918df76">
+            <Linea>
+              <Char>Ikrafttræden m.v.</Char>
+            </Linea>
+          </Rubrica>
+          <ParagrafGruppe>
+            <Paragraf id="id522c753b-6e0e-444e-b15e-ce493e06dc8e" localId="29">
+              <Explicatus>§ 29.</Explicatus>
+              <Stk id="idbc9274ca-1dd0-4932-9a6d-149ad50f22b7">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven træder i kraft den 1. januar 2008.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idde07d07c-512a-42ea-8420-1c7c8d8789ae">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Fra lovens ikrafttræden ophæves Danske Lov 5-14-4 og lov nr. 274 af 22. december 1908 om forældelse af visse fordringer, jf. dog § 30, stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="ide1a4638f-5eac-47a6-9de3-ada3344db67d" localId="30">
+              <Explicatus>§ 30.</Explicatus>
+              <Stk id="idff97d0d5-3b66-4f7a-b55e-8bd8e92d5ab5">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven finder anvendelse også på tidligere stiftede fordringer, som ikke inden ikrafttrædelsesdagen er forældet efter de hidtil gældende regler, jf. dog stk. 2 og 4.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Forældelse indtræder dog tidligst den 1. januar 2011, medmindre fordringen inden dette tidspunkt ville være forældet såvel efter denne lovs bestemmelser som efter de hidtil gældende bestemmelser.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>I det sidstnævnte tilfælde anvendes det seneste tidspunkt for forældelsens indtræden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idb7e3320b-de90-42f0-b845-ec31ac6a51ab">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Indtil den 31. december 2017 er fristen efter lovens § 3, stk. 3, nr. 4, dog 20 år efter tidspunktet for fordringens stiftelse for fordringer på forholdsmæssigt afslag i købesummen vedrørende fast ejendom på grund af forurening af jord.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id85a365b9-b593-4439-9d42-312db0735c8d">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Afbrydelse af forældelse, der har fundet sted før lovens ikrafttræden, har virkning som afbrydelse efter denne lov, selv om den ikke er sket på den i loven foreskrevne måde.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idcaf932e2-509e-4be1-b6e4-8bc5db9283b4">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Lovens § 26, stk. 2, finder alene anvendelse på aftaler, der indgås eller forlænges efter lovens ikrafttræden.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+            <Paragraf id="id14a7b924-0153-49f1-bba2-b2cafac89b1e" localId="31">
+              <Explicatus>§ 31.</Explicatus>
+              <Stk id="idfa5e168f-42ce-41cb-a3d8-43429411c849">
+                <Exitus>
+                  <Linea>
+                    <Char>Loven gælder ikke for Færøerne og Grønland, men kan ved kongelig anordning sættes i kraft for disse landsdele med de afvigelser, som de særlige færøske og grønlandske forhold tilsiger.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </Paragraf>
+          </ParagrafGruppe>
+        </Kapitel>
+      </Afsnit>
+    </Bog>
+    <Ikraft id="id20b807c9-7edf-4395-a56e-bf27562bda4d">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 1336 af 19. december 2008 (Konsekvensændringer som følge af lov om inddrivelse af gæld til det offentlige)</Char>
+        </Linea>
+        <Nota id="id037704d5-6e0b-45bb-a1ff-29040078c115">
+          <Explicatus>1)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 18, stk. 4, og § 19, stk. 6, 2. pkt.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id516e8c36-1e92-4ab6-a277-9d53461fc3a1">
+        <Explicatus>§ 167</Explicatus>
+        <Stk id="id7ab3d816-2c1b-4565-9c42-7731f55fc1c1">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2009, jf. dog stk. 2.</Char>
+            </Linea>
+            <Linea>
+              <Char>§ 11 finder alene anvendelse på afgørelser om lønindeholdelse, der træffes efter lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id19b36024-77a7-4b6f-85e2-07cae02fab9d">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="idd36e8a7f-5786-4c74-ae7e-12aa727128dc">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 718 af 25. juni 2010 (Rekonstruktion m.v.)</Char>
+        </Linea>
+        <Nota id="id67ae88e5-f0a3-4207-b684-aa3da02da017">
+          <Explicatus>2)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 17, stk. 1, nr. 1 og 3, og stk. 3, § 20, stk. 3 og stk. 4, 2. pkt.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="idbf7603ed-daca-4667-8c6b-c7dbdc90ade8">
+        <Explicatus>§ 55</Explicatus>
+        <Stk id="id4dc5bd26-e654-451d-8868-9fa6999b5c30">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Justitsministeren fastsætter tidspunktet for lovens ikrafttræden.</Char>
+            </Linea>
+            <Nota id="id0cc3b84f-19c6-482a-9f90-63b4959915b9">
+              <Explicatus>3)</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Ved bekendtgørelse nr. 208 af 15. marts 2011 er det bestemt, at loven træder i kraft den 1. april 2011.</Char>
+                </Linea>
+              </Exitus>
+            </Nota>
+          </Exitus>
+        </Stk>
+        <Stk id="idec511b2e-0462-46ce-ac6e-9eadc7636c7a">
+          <Explicatus>Stk. 2-7.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id19676a35-8255-44c4-99f2-08c893189688">
+          <Explicatus>Stk. 8.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Afbrydelse af forældelse kan ske efter de hidtil gældende bestemmelser i forældelseslovens §§ 17 og 20, hvis begæring om åbning af tvangsakkordforhandling er indgivet inden lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id4887b846-53be-4675-a958-ca84ad643c11">
+          <Explicatus>Stk. 9-10.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id316f043b-35b2-41b0-9cd7-30befef8ccd5">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 421 af 10. maj 2011 (Forældelse af fordringer på erstatning eller godtgørelse i anledning af en erhvervssygdom)</Char>
+        </Linea>
+        <Nota id="id0cb32e7e-bfdc-4083-878f-ee591b013fdd">
+          <Explicatus>4)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 3, stk. 3, nr. 1, og stk. 4.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id9cd66a7b-7a21-4651-8586-f4253e002e59">
+        <Explicatus>§ 2</Explicatus>
+        <Stk id="id1868667f-f857-499e-88d7-09b271fbfc4c">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende.</Char>
+            </Linea>
+            <Nota id="id84f879ac-9c48-4534-8bc8-3d48664875b3">
+              <Explicatus>5)</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen i Lovtidende fandt sted den 11. maj 2011.</Char>
+                </Linea>
+              </Exitus>
+            </Nota>
+          </Exitus>
+        </Stk>
+        <Stk id="idd676e213-53b5-4fb3-ab87-72ec36991539">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven finder anvendelse også på tidligere stiftede fordringer, som ikke inden lovens ikrafttræden er forældet efter de hidtil gældende regler.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="ided08c18a-8215-493d-8de8-624082b416a8">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven finder endvidere anvendelse på fordringer, som i perioden fra den 1. januar 2011 til lovens ikrafttræden er forældet efter de hidtil gældende regler, således at spørgsmål om forældelse skal afgøres efter de regler, der gælder efter denne lovs ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="idf403ad6a-cf2e-4472-8a20-4379ff5044ca">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 1622 af 26. december 2013 (Forældelse af udestående selskabsindskud)</Char>
+        </Linea>
+        <Nota id="id08084c50-d8a3-493e-b16a-371215127be3">
+          <Explicatus>6)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 2 a og § 3, stk. 3, nr. 2-4.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="ided9d3d0d-acb9-4e90-a55b-f126c5b6addf">
+        <Explicatus>§ 2</Explicatus>
+        <Stk id="ide2ccef51-5af0-4c64-aadf-0f8e4b158e2f">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2014.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idf224fe4c-7301-40fe-bc91-9036f48a9e0c">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven finder tillige anvendelse på fordringer, der er stiftet før lovens ikrafttræden, medmindre forældelse efter de hidtil gældende regler er indtrådt før lovens ikrafttræden.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+    <Ikraft id="id3b373e31-884b-4aad-a947-dbc874e7d5bf">
+      <Exitus>
+        <Linea>
+          <Char>Lov nr. 1500 af 23. december 2014 (Hurtig afslutning i visse klagesager, omkostningsgodtgørelse i retssager, dækningsrækkefølgen for underholdsbidrag, restanceforebyggelse, momsregistrering af visse virksomheder, forbedret inddrivelse af restancer til det offentlige m.v.)</Char>
+        </Linea>
+        <Nota id="id8102f781-7923-4ba4-890c-3215b12cbf2b">
+          <Explicatus>7)</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Lovændringen vedrører § 18, stk. 4, og § 19, stk. 6.</Char>
+            </Linea>
+          </Exitus>
+        </Nota>
+        <Linea>
+          <Char>indeholder følgende ikrafttrædelses- og overgangsbestemmelse:</Char>
+        </Linea>
+      </Exitus>
+      <IkraftCentreretParagraf id="id455c612b-4180-4e78-9bad-a97a8df4e1c4">
+        <Explicatus>§ 7</Explicatus>
+        <Stk id="iddf753daa-1882-4785-8358-95d083567187">
+          <Explicatus>Stk. 1.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>Loven træder i kraft den 1. januar 2015, jf. dog stk. 2 og 3.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id2855590c-1f49-4021-9825-cbc39cccb39e">
+          <Explicatus>Stk. 2.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="idfd109fb8-82f2-4758-8690-cb60fdca7ecc">
+          <Explicatus>Stk. 3.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>§ 5 træder i kraft den 1. marts 2015.</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+        <Stk id="id4d0030bc-f497-468c-b7d6-c12701fab1dc">
+          <Explicatus>Stk. 4-7.</Explicatus>
+          <Exitus>
+            <Linea>
+              <Char>(Udelades)</Char>
+            </Linea>
+          </Exitus>
+        </Stk>
+      </IkraftCentreretParagraf>
+    </Ikraft>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="ide35ef1f3-1dd2-410c-8f22-835ee5ba3c49">
+    <UnderskriftStedDato id="ide35ef1f3-1dd2-410c-8f22-835ee5ba3c49" />
+    <Underskriver id="ide35ef1f3-1dd2-410c-8f22-835ee5ba3c49" />
+  </UnderskriftGruppe>
+</Dokument>

@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id38d4516e-9ecd-4efe-9ed3-2add634b346d" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2022/05/17/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id597276e3-35b8-45b8-87b1-97889c113305">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20240155605</AccessionNumber>
+    <DocumentId>CQ003034</DocumentId>
+    <UniqueDocumentId>246696</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om værdiansættelse af aktiver og passiver, herunder forsikringsmæssige hensættelser, for gruppe 1-forsikringsselskaber m.v.</DocumentTitle>
+    <Year>2024</Year>
+    <DiesSigni>2024-12-06</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2024-12-16</StartDate>
+    <EndDate REFid="submit_1">2026-05-14</EndDate>
+    <Status>Valid</Status>
+    <Number>1556</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2024-12-16</DiesEdicti>
+    <EuReferences>32009L0335</EuReferences>
+    <EuReferences>32009L0138</EuReferences>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20260046129</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2026-04-26</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om forsikringsvirksomhed i tværgående pensionskasser, livsforsikringsselskaber og skadesforsikringsselskaber m.v. (lov om forsikringsvirksomhed)</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Morten Bødskov</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Julie Sonne</Signature>
+    <PlaceOfSignature>Erhvervsministeriet</PlaceOfSignature>
+    <JournalNumber>Erhvervsmin.,\nFinanstilsynet, j.nr. 24-019103</JournalNumber>
+    <Ministry>Erhvervsministeriet</Ministry>
+    <AdministrativeAuthority>Finanstilsynet</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="ide8071e99-916c-47db-b679-a60c567eedc3">
+    <Titel id="id61193e3e-b6fb-42c1-8e0f-ccc556ce8d0e">
+      <Linea>
+        <Char>Bekendtgørelse om værdiansættelse af aktiver og passiver, herunder forsikringsmæssige hensættelser, for gruppe 1-forsikringsselskaber m.v.</Char>
+      </Linea>
+      <Nota id="id1c8b9297-9c3a-4ceb-b8fd-eb0210158ee9" formaNo="EU">
+        <Explicatus>1)</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2009/138/EF af 25. november 2009 om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II), EU-tidende 2009, nr. L 335, side 1, og Europa-Parlamentets og Rådets direktiv 2014/51/EU af 16. april 2014 om ændring af direktiv 2003/71/EF og 2009/138/EF samt forordning (EF) nr. 1060/2009, (EU) nr. 1094/2010 og (EU) nr. 1095/2010 for så vidt angår de beføjelser, der er tillagt den europæiske tilsynsmyndighed (Den Europæiske Tilsynsmyndighed for Forsikrings- og Arbejdsmarkedspensionsordninger) og den europæiske tilsynsmyndighed (Den Europæiske Værdipapirtilsynsmyndighed), EU-Tidende 2014, nr. L 153, side 1.</Char>
+          </Linea>
+        </Exitus>
+      </Nota>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id84b8ccec-a1e6-4e72-a7c9-badf74490b5e">
+    <Indledning id="idcbf67945-5b4f-4119-a311-22ba6b153528">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 123, stk.2, § 158, stk. 5, og § 316, stk. 1, i lov nr. 718 af 13. juni 2023 om forsikringsvirksomhed fastsættes og fastsættes efter bemyndigelse:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="idaa881496-f710-478e-827f-059a75ad6b59" localId="1">
+      <Kapitel id="idf73169f9-9e3b-4f36-88f4-743a23c0922e" localId="1">
+        <ParagrafGruppe>
+          <Rubrica id="idf487514b-f7c5-4bfd-afc3-55ed869fbd67">
+            <Linea>
+              <Char formaChar="Italic">Anvendelsesområde</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id9015bf2a-f03b-4e90-ade1-f2f94c674a55" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id363571b3-7215-4e55-b1e4-0cd648c16ad7">
+              <Exitus>
+                <Linea>
+                  <Char>Denne bekendtgørelse finder anvendelse for gruppe 1-forsikringsselskaber og koncerner eller grupper omfattet af § 166, stk. 1 og 2, i lov om forsikringsvirksomhed.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id3835fd7b-fd59-4c0d-9874-9405b77b7e33">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Værdiansættelse af aktiver og passiver, herunder forsikringsmæssige hensættelser, skal ud over reglerne i artikel 7-61 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II) foretages i overensstemmelse med bestemmelserne i denne bekendtgørelse.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id0766e691-a53d-4713-9e47-1080d7116661">
+            <Linea>
+              <Char formaChar="Italic">Værdiansættelse af aktiver og passiver</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="ida6dcf4f6-d777-4991-afd5-0f12197c582f" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id47eceedf-5ef9-4f2e-8b9f-a884adde1ca1">
+              <Exitus>
+                <Linea>
+                  <Char>Et gruppe 1-forsikringsselskab skal værdiansætte dets aktiver i overensstemmelse med artikel 7-16 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II), til det beløb, som aktiverne kan handles for mellem uafhængige, vidende og samtykkende parter på markedsvilkår.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idc2d017c3-7962-4919-a4dc-c1735cf43a7f">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Et gruppe 1-forsikringsselskab skal værdiansætte dets passiver i overensstemmelse med artikel 7-16 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II), til det beløb, som passiverne kan overføres eller afvikles for mellem uafhængige, vidende og samtykkende parter på markedsvilkår.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id2e293523-4030-40bd-949b-8bd6206e275b">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Ved værdiansættelse af passiver skal gruppe 1-forsikringsselskabet ikke foretage justering for at tage hensyn til forsikringsselskabets egen kreditværdighed.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id62edf37e-8432-4214-a05e-2f79f45e2760">
+            <Linea>
+              <Char formaChar="Italic">Værdiansættelse af forsikringsmæssige hensættelser</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id7feab1c9-dca5-4158-b930-826a912da6e0" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id61895579-dd04-429a-a72b-aa618b85234d">
+              <Exitus>
+                <Linea>
+                  <Char>Værdien af de forsikringsmæssige hensættelser skal afspejle det beløb, gruppe 1-forsikringsselskabet skulle betale, hvis det på tidspunktet for værdiansættelsen skulle overdrage forsikringsforpligtelserne til et andet forsikringsselskab.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id93c5eb50-b453-49b3-9af7-f4fbb9ca578a">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Værdiansættelsen af de forsikringsmæssige hensættelser skal tage udgangspunkt i og være i overensstemmelse med oplysninger fra de finansielle markeder og almindelige tilgængelige oplysninger om forsikringsrisici.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idd490a35a-b568-43a4-84f3-69c47fb9860a">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>De forsikringsmæssige hensættelser skal værdiansættes på forsigtig, troværdig og objektiv vis.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="ide3edf44e-572b-4ef2-a949-369b05a50eb6" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id392f207b-06cf-4f2f-b6b0-b254b79726d4">
+              <Exitus>
+                <Linea>
+                  <Char>De forsikringsmæssige hensættelser skal værdiansættes som summen af et bedste skøn og en risikomargen, jf. stk. 2-6.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id367ac1b1-6c87-47ad-8d8f-6ed4283c9d9b">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Det bedste skøn skal, i overensstemmelse med artikel 17-18, 28-36, 43-54 og 60 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II), afspejle det sandsynlighedsvægtede gennemsnit af fremtidige betalingsstrømme, hvor der tages hensyn til den forventede nutidsværdi af de fremtidige betalingsstrømme beregnet ved hjælp af den relevante risikofri rentekurve.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id2f0d50e2-de20-4aa8-a03c-2c02021895f4">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Beregningen af det bedste skøn skal baseres på ajourførte og troværdige oplysninger og realistiske antagelser og foretages ved hjælp af passende, anvendelige og relevante aktuarmæssige og statistiske metoder i overensstemmelse med artikel 22-27 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II).</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idb3eec22c-3582-478e-a83e-7163e3e6913d">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Fremskrivningen af betalingsstrømme, der benyttes ved beregningen af det bedste skøn skal tage hensyn til den likviditetstilførsel og det likviditetsforbrug, der er nødvendig for at honorere forsikringsforpligtelserne frem til afløb.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idd3ea36cc-f5d1-494a-82af-f0094db9756f">
+              <Explicatus>Stk. 5.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Det bedste skøn skal beregnes brutto, dvs. uden fradrag af beløb, der kan tilbagekræves i henhold til genforsikringsaftaler og aftaler med ISPV᾽er.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Disse beløb beregnes særskilt i overensstemmelse med § 8.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id5e1bc57e-1a43-465f-ad51-8fd18f689b2a">
+              <Explicatus>Stk. 6.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Risikomargen beregnes i overensstemmelse med artikel 37-39, 58 og 59 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II), på en måde, der gør det muligt at sikre, at værdien af de forsikringsmæssige hensættelser svarer til det beløb, som et gruppe 1-forsikringsselskab kan forventes at kræve for at overtage og honorere forsikringsforpligtelserne.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idaa602a84-3a7c-4843-979e-5bfabe3867bf">
+              <Explicatus>Stk. 7.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>For fremtidige betalingsstrømme, der er forbundet med forsikringsforpligtelserne, og som kan replikeres ved hjælp af finansielle instrumenter, for hvilke der findes en pålidelig og observerbar markedsværdi, bestemmes værdien af de forsikringsmæssige hensættelser, på basis af markedsværdien af disse finansielle instrumenter, i overensstemmelse med artikel 40 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II).</Char>
+                </Linea>
+                <Linea>
+                  <Char>I dette tilfælde beregnes det bedste skøn og risikomargen ikke særskilt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id70a3a77b-e335-47a4-a8f0-98313c40f9b0">
+              <Explicatus>Stk. 8.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Risikomargen beregnes med udgangspunkt i omkostningerne forbundet med at stille et kapitalgrundlag svarende til det opgjorte solvenskapitalkrav til rådighed for forsikringsforpligtelserne frem til afløb.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id56683327-83cb-4b26-bd29-85b414f3103c">
+              <Explicatus>Stk. 9.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Har Finanstilsynet stillet krav om et kapitaltillæg i medfør af § 278, stk. 1, nr. 1, i lov om forsikringsvirksomhed, skal kapitaltillægget ikke indgå i beregningen af risikomargen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id52fe15d2-31a2-4172-9dc8-f62afb7388c9" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="id9b914871-fc1f-462c-a078-8faa9a561491">
+              <Exitus>
+                <Linea>
+                  <Char>Et gruppe 1-forsikringsselskab skal ved beregningen af det bedste skøn, jf. § 4, stk. 2, anvende den risikofrie rentekurve uden nogen matchtilpasning eller volatilitetsjustering, som fastlægges og offentliggøres af Den europæiske Tilsynsmyndighed for forsikrings- og Arbejdsmarkedspensionsordninger (EIOPA) for hver relevant valuta mindst hvert kvartal i henhold til artikel 77e, stk. 1, litra a, i Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II).</Char>
+                </Linea>
+                <Linea>
+                  <Char>Hvis gruppe 1-forsikringsselskabet har opnået tilladelse til at anvende en matchtilpasning eller en volatilitetsjustering af den risikofrie rentekurve, jf. bekendtgørelse om den risikofrie rentekurve, matchtilpasning og volatilitetsjustering for gruppe 1-forsikringsselskaber, skal matchtilpasningen eller volatilitetsjusteringen indgå i den risikofrie rentekurve til værdiansættelse af det bedste skøn.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idc13ade7c-ad99-454e-bf0b-d0d3d19defc0">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Såfremt Kommissionen vedtager den risikofrie rentekurve efter proceduren i artikel 77e, stk. 2, i Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II), skal forsikringsselskabet anvende disse tekniske oplysninger ved beregningen af det bedste skøn.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id68636daf-f30b-4938-ac15-fdaf199b26da" localId="6">
+            <Explicatus>§ 6.</Explicatus>
+            <Stk id="id1ab6d65b-db04-4cc8-be65-f75017d46eab">
+              <Exitus>
+                <Linea>
+                  <Char>Foruden bestemmelserne i § 4, skal gruppe 1-forsikringsselskabet tage hensyn til følgende elementer ved værdiansættelsen af de forsikringsmæssige hensættelser:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id92095a4e-d5ad-4d0e-b82a-4e16403547f3">
+                <Index>
+                  <Indentatio id="id7e78ceee-aa87-4ad7-8ea3-a452820dc2db" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Alle udgifter forbundet med honoreringen af forsikringsforpligtelserne.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id612bf1bf-67b8-49e2-a6e9-75b1fa93db16" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Inflation, inklusiv inflationseffekten for udgifter og erstatningskrav.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id35181741-8e1a-4870-90f0-98f9e715e544" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Alle betalinger til forsikringstagere og begunstigede, inklusive de fremtidige diskretionære bonusbeløb, som gruppe 1-forsikringsselskabet forventer at tilskrive, uanset om disse betalinger skyldes en aftalegaranti eller ej, medmindre betalingerne falder under definitionen af overskudskapital.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id8cb7b294-3f03-4be5-bbe5-aacc080958bc" localId="7">
+            <Explicatus>§ 7.</Explicatus>
+            <Stk id="id87fb4e50-1689-456e-a876-c690ecf1efb8">
+              <Exitus>
+                <Linea>
+                  <Char>Ved værdiansættelsen af de forsikringsmæssige hensættelser skal gruppe 1-forsikringsselskabet tage hensyn til værdien af finansielle garantier og eventuelle optioner indeholdt i forsikringsaftalerne.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id872b08b6-7e64-4cef-b684-5f75218bb136">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Alle antagelser om sandsynligheden for, at forsikringstagerne vil udnytte deres aftalebestemte optioner skal være realistiske og baseret på aktuelle og troværdige oplysninger.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Antagelserne skal enten eksplicit eller implicit tage hensyn til de potentielle følger af fremtidige ændringer i de finansielle og ikke-finansielle vilkår for udnyttelsen af disse optioner.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idabd7c0cf-4a03-4dd5-9b44-24d168b4d343">
+            <Linea>
+              <Char formaChar="Italic">Segmentering</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id3d666277-ca9e-4312-b4ae-8b80e8878a9e" localId="8">
+            <Explicatus>§ 8.</Explicatus>
+            <Stk id="id9b13d703-6d17-4bbb-9b96-2bc4d1557a78">
+              <Exitus>
+                <Linea>
+                  <Char>Et gruppe 1-forsikringsselskab skal ved beregningen af forsikringsmæssige hensættelser segmentere forsikringsforpligtelserne i homogene risikogrupper, der mindst fører til en opdeling efter brancher i overensstemmelse med artikel 55 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II).</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="ide9b70205-7860-4eb5-b0f8-dc625d5098fd">
+            <Linea>
+              <Char formaChar="Italic">Beløb, der kan tilbagekræves i henhold til genforsikringsaftaler og ISPV`er</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id6600e450-c84b-4a88-948f-ec654c1a3ebd" localId="9">
+            <Explicatus>§ 9.</Explicatus>
+            <Stk id="iddae162b9-573e-4d04-a928-4e9002839d0b">
+              <Exitus>
+                <Linea>
+                  <Char>Ved beregningen af beløb, der kan tilbagekræves i henhold til genforsikringsaftaler og aftaler med ISPV᾽er, jf. artikel 41, 42, 57 og 61 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II), skal gruppe 1-forsikringsselskabet overholde bestemmelserne i §§ 2-8 og tage hensyn til forskellen i tidspunktet for tilbagebetalinger og tidspunktet for direkte betalinger.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id6c71254f-8324-4d55-a18d-68d07ac76188">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Beregningen efter stk. 1 justeres for at tage hensyn til forventede tab som følge af misligholdelse fra modpartens side.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Justeringen skal bygge på en vurdering af sandsynligheden for misligholdelse og det gennemsnitlige tab som følge af misligholdelse.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idf5a43d0f-adb9-4c35-907f-c5244b5265a1">
+            <Linea>
+              <Char formaChar="Italic">Datakvalitet og anvendelse af approksimative størrelser</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id3493d4a4-583a-4e8b-a1c9-528ccb043982" localId="10">
+            <Explicatus>§ 10.</Explicatus>
+            <Stk id="idc97a586e-bcae-4644-a01f-705b8e97dbe6">
+              <Exitus>
+                <Linea>
+                  <Char>Et gruppe 1-forsikringsselskab skal have retningslinjer og forretningsgange til sikring af, at de data, der benyttes til beregningen af de forsikringsmæssige hensættelser er hensigtsmæssige, komplette og nøjagtige i overensstemmelse med artikel 19 i Kommissionens delegerede forordning (EU) 2015/35 af 10. oktober 2014 om supplerende regler til Europa-Parlamentets og Rådets direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II).</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id6ff27876-70c1-46ec-8a87-de2214718e73">
+            <Linea>
+              <Char formaChar="Italic">Sammenligning med hidtidige erfaringer</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id605be366-6a91-4783-9f17-2f416f32354f" localId="11">
+            <Explicatus>§ 11.</Explicatus>
+            <Stk id="id23fec9f7-30e4-459b-8d57-c35675fca151">
+              <Exitus>
+                <Linea>
+                  <Char>Et gruppe 1-forsikringsselskab skal have retningslinjer og forretningsgange til sikring af, at det bedste skøn og de antagelser, der ligger til grund for beregningen af det bedste skøn, regelmæssigt sammenlignes med hidtidige erfaringer.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ided4572db-e387-471a-b869-dd8c63c7c569">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Såfremt en sammenligning mellem bedste skøn og hidtidige erfaringer viser systematiske forskelle, skal gruppe 1-forsikringsselskabet foretage de nødvendige justeringer af de aktuarmæssige metoder og antagelser, der benyttes.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="ide13979f8-fd33-4b64-8f5e-d2308fb75c10">
+            <Linea>
+              <Char formaChar="Italic">Koncerner og grupper</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idf3e5bbde-966d-4bec-8185-8480e247d21d" localId="12">
+            <Explicatus>§ 12.</Explicatus>
+            <Stk id="idb6f827bc-7117-42d0-b0c5-f9d0a744f915">
+              <Exitus>
+                <Linea>
+                  <Char>§§ 2-11 finder tilsvarende anvendelse for virksomheder omfattet af § 166, stk. 1 eller 2, i lov om forsikringsvirksomhed ved værdiansættelse af aktiver og passiver, herunder forsikringsmæssige hensættelser, for koncernen eller gruppen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idc812efa4-6db6-4aee-825c-0ed2d6ee891e">
+            <Linea>
+              <Char formaChar="Italic">Straffebestemmelser</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idb1da9b61-5881-4588-b907-e3afaef2dbd1" localId="13">
+            <Explicatus>§ 13.</Explicatus>
+            <Stk id="idc8703e9f-4d3c-41e7-802f-70bd04b5ec23">
+              <Exitus>
+                <Linea>
+                  <Char>Overtrædelse af §§ 2-9, § 10, stk. 1, samt §§ 11 og 12 straffes med bøde.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id1a852387-9702-4a31-bd49-cb39ab21de91">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Der kan pålægges selskaber m.v. (juridiske personer) strafansvar efter reglerne i straffelovens kapitel 5.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id06d0bb60-883d-4eae-8774-5e715bbcf88d">
+            <Linea>
+              <Char formaChar="Italic">Ikrafttræden</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id2a4af284-9d1c-47ec-a262-4c93cb5e6985" localId="14">
+            <Explicatus>§ 14.</Explicatus>
+            <Stk id="id6a337c93-4cc9-496f-8dc2-9d8074e25561">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2025.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id5fd89532-9729-460c-b4be-4c6c7c63c8d6">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelse nr. 1279 af 29. november 2017 om værdiansættelse af aktiver og passiver, herunder forsikringsmæssige hensættelser, for gruppe 1-forsikringsselskaber m.v. ophæves.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id6fae0481-b6c8-48c9-9267-187379933350">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id231f529e-6f5a-4548-b07a-2fec29a551ab" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id1f792b65-d0ec-4081-a361-f8823f98325e">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20210226005</AccessionNumber>
+    <DocumentId>DG000250</DocumentId>
+    <UniqueDocumentId>226505</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om regulering af forsikringsdækning i henhold til færdselsloven</DocumentTitle>
+    <Year>2021</Year>
+    <DiesSigni>2021-12-02</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2021-12-02</StartDate>
+    <EndDate REFid="submit_1">2026-06-23</EndDate>
+    <Status>Valid</Status>
+    <Number>2260</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2021-12-02</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20260011829</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2026-01-12</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af færdselsloven</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Stefan Søsted</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Frederik Sundgaard Land</Signature>
+    <PlaceOfSignature>Færdselsstyrelsen</PlaceOfSignature>
+    <JournalNumber>Transportmin.,\nFærdselsstyrelsen, j.nr. 2021-111126 </JournalNumber>
+    <Ministry>By-, Land- og Transportministeriet</Ministry>
+    <AdministrativeAuthority>Færdselsstyrelsen</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="id3eaae562-5ec4-4b0e-bcaf-fa2f281735b6">
+    <Titel id="id4d0304ce-c086-4418-a225-0edcd7b09c52">
+      <Linea>
+        <Char>Bekendtgørelse om regulering af forsikringsdækning i henhold til færdselsloven</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="idb2bda870-4d5f-40aa-81d2-b3052eee217a">
+    <Indledning id="id151f2ac7-b5aa-42ac-8901-1559a77a39ba">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 105, stk. 3, i færdselsloven, jf. lovbekendtgørelse nr. 1710 af 13. august 2021, fastsættes efter bemyndigelse i henhold til § 3, stk. 1, i bekendtgørelse nr. 1520 af 13. december 2019 om Færdselsstyrelsens opgaver, beføjelser og klageadgang:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="idfb38392d-4675-4799-a901-eb3ff24a0b47" localId="1">
+      <Kapitel id="id5a52f2ff-fe4e-4fdb-8424-45efcfce35b0" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id3aebf2cf-9aa7-423a-bbb9-cc2e39ce5534" localId="1">
+            <Explicatus>§ 1. </Explicatus>
+            <Stk id="idd7ba95f4-4020-4ff5-af26-389c4677d553">
+              <Exitus>
+                <Linea>
+                  <Char>Med virkning for skader, der indtræder i perioden fra 1. januar 2022 – 31. december 2022, udgør de i lovens § 105, stk. 2, nævnte beløb henholdsvis 132 mio. kr. og 26 mio. kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idd22f252f-bb76-4d01-a64f-d41942c54385" localId="2">
+            <Explicatus>§ 2. </Explicatus>
+            <Stk id="id4dcd0a72-0558-44ad-89c1-ec482760f805">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2022.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id0f7bb07c-6b2b-43b5-9a6a-f089b293cadc">
+    <UnderskriftStedDato id="iddaeef4aa-1ccd-49a7-ab0f-5417f776704b" />
+    <Underskriver id="id556e8be5-adc9-42f1-8141-ee5ccbdbac1f" />
+  </UnderskriftGruppe>
+</Dokument>
